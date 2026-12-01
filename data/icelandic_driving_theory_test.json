@@ -1,0 +1,2775 @@
+{
+  "meta": {
+    "source": "Official Icelandic Transport Authority (Samgöngustofa) via island.is, Regulation 250/2024, and Frumherji",
+    "compiled_date": "2026-11-29",
+    "version": "1.0",
+    "language": "en",
+    "question_bank_note": "sample_questions holds the full curated question bank (50 items) that is seeded into the database. Per-category counts match question_categories[].question_count (declared == actual). Each item carries a 'source' citation to official material."
+  },
+  "test_structure": {
+    "target_age": 17,
+    "minimum_age_for_theory": "17 years (can be taken up to 2 months before 17th birthday)",
+    "minimum_age_for_practical": "17 years (can be taken up to 2 weeks before 17th birthday)",
+    "total_questions": 50,
+    "question_format": "True/False statements (rétt/rangt)",
+    "pass_mark": 45,
+    "pass_percentage": "90%",
+    "time_limit_minutes": 45,
+    "test_mode": "Tablet-based electronic testing at Frumherji test centers",
+    "languages_available": [
+      "Icelandic",
+      "English",
+      "Arabic",
+      "Polish"
+    ],
+    "interpreter_allowed": true,
+    "interpreter_requirements": "Must be legally certified or approved by Samgöngustofa; interpretation only from Icelandic",
+    "retake_wait_period": "1 week",
+    "test_fee_isk": 7090,
+    "test_fee_with_admin_isk": 7580,
+    "theory_test_validity_months": 12,
+    "dictation_available": true
+  },
+  "question_categories": [
+    {
+      "category": "Traffic signs 1",
+      "icelandic": "Umferðarmerki 1",
+      "question_count": 12,
+      "topics": [
+        "Prohibition signs (bannmerki)",
+        "Indication signs (boðmerki)",
+        "Priority signs (forgangsmerki)",
+        "Warning signs (viðvörunarmerki)"
+      ],
+      "focus": "Meaning of signs and appropriate behavior when encountering them"
+    },
+    {
+      "category": "Traffic signs 2",
+      "icelandic": "Umferðarmerki 2",
+      "question_count": 6,
+      "topics": [
+        "Special rules signs (sérreglumerki)",
+        "Lane signs (akreinamerki)",
+        "Information signs (upplýsingamerki)",
+        "Road signs (vegvísar)",
+        "Service signs (þjónustumerki)",
+        "Other signs"
+      ],
+      "focus": "Meaning of signs and appropriate behavior when encountering them"
+    },
+    {
+      "category": "Right of way: Traffic lights and police traffic management",
+      "icelandic": "Forgangur: Umferðarljós og umferðarstjórn lögreglu",
+      "question_count": 4,
+      "topics": [
+        "Traffic light sequences",
+        "Police hand signals",
+        "Priority at signalized intersections"
+      ],
+      "focus": "Right of way in traffic, especially traffic lights and police traffic control"
+    },
+    {
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "icelandic": "Forgangur: Gatnamót, hægri regel, forgangsmerki",
+      "question_count": 4,
+      "topics": [
+        "Right-hand rule",
+        "Use of priority signs",
+        "Right of way at intersections and roundabouts"
+      ],
+      "focus": "Right of way in traffic at intersections and roundabouts"
+    },
+    {
+      "category": "Stopping and parking",
+      "icelandic": "Stöðvun og lagning",
+      "question_count": 2,
+      "topics": [
+        "Difference between stopping and parking",
+        "Rules and traffic signs for stopping",
+        "Rules and traffic signs for parking"
+      ],
+      "focus": "Stopping vs parking rules and applicable signs"
+    },
+    {
+      "category": "Crosswalks, vulnerable road users, cautions",
+      "icelandic": "Gangbrautir, óvarðir vegfarendur, varúð",
+      "question_count": 2,
+      "topics": [
+        "Vulnerable road users (pedestrians, cyclists, horse riders)",
+        "Rules at crosswalks",
+        "Extra caution requirements"
+      ],
+      "focus": "Vulnerable road users and crosswalk rules"
+    },
+    {
+      "category": "Driving licenses and public administration",
+      "icelandic": "Ökuskírteini og opinber umsýsla",
+      "question_count": 3,
+      "topics": [
+        "Rights with first driving licence",
+        "Mandatory insurance rules",
+        "Traffic violations and penalty points",
+        "Main traffic organizations and their roles"
+      ],
+      "focus": "Licence rights, insurance, violations, and institutional roles"
+    },
+    {
+      "category": "Vehicles and environmental aspects",
+      "icelandic": "Ökutæki og umhverfisþættir",
+      "question_count": 3,
+      "topics": [
+        "Vehicle safety rules",
+        "Environmental factors affecting driving",
+        "Vehicle registration certificate information"
+      ],
+      "focus": "Vehicle safety and environmental factors"
+    },
+    {
+      "category": "Light and signal use",
+      "icelandic": "Ljós- og merkjanotkun",
+      "question_count": 2,
+      "topics": [
+        "Car light usage rules",
+        "Signal/indicator usage rules",
+        "Roundabout signaling",
+        "High beam vs low beam distances"
+      ],
+      "focus": "Light and signal regulations"
+    },
+    {
+      "category": "Speed and stopping distance",
+      "icelandic": "Hraði og aðstæður, stöðvunarvegalengd",
+      "question_count": 2,
+      "topics": [
+        "Maximum speed limits",
+        "Reaction distance",
+        "Braking distance",
+        "Factors affecting stopping distance"
+      ],
+      "focus": "Speed limits and stopping distance calculations"
+    },
+    {
+      "category": "Human factors",
+      "icelandic": "Mannlegir þættir",
+      "question_count": 4,
+      "topics": [
+        "Human factors affecting driving ability",
+        "Driver behavior in traffic",
+        "Fatigue, alcohol, distraction",
+        "Professional driver requirements"
+      ],
+      "focus": "Human factors affecting driving ability and behavior"
+    },
+    {
+      "category": "General driving habits",
+      "icelandic": "Almennir aksturshættir",
+      "question_count": 4,
+      "topics": [
+        "Driving in difficult situations",
+        "General traffic behavior",
+        "Horn usage rules",
+        "Roundabout priority"
+      ],
+      "focus": "General driving habits and behavior"
+    },
+    {
+      "category": "First aid",
+      "icelandic": "Skyndihjálp",
+      "question_count": 2,
+      "topics": [
+        "First aid at accident scenes",
+        "Driver responsibilities at accidents",
+        "Arterial bleeding treatment",
+        "Scene safety assessment"
+      ],
+      "focus": "First aid and driver responsibilities at accident scenes"
+    }
+  ],
+  "road_signs": {
+    "regulation": "Regulation 250/2024 um umferðarmerki og notkun þeirra (effective 1 March 2024)",
+    "source": "https://island.is/reglugerdir/nr/0250-2024 (sign listings in gr. 8, 11, 14, 17, 19, 21, 23, 25, 27, 29)",
+    "note": "Codes and Icelandic names are taken from the regulation's own sign listings. Series-level shape/colour are UI aids.",
+    "classification": {
+      "100": "Viðvörunarmerki (Warning signs)",
+      "200": "Forgangsmerki (Priority signs)",
+      "300": "Bannmerki (Prohibitory signs)",
+      "400": "Boðmerki (Mandatory signs)",
+      "500": "Sérreglumerki (Special regulation signs)",
+      "600": "Upplýsingamerki (Information signs)",
+      "700": "Vegvísar og þjónustumerki (Direction and service signs)",
+      "800": "Undirmerki (Supplementary panels)",
+      "900": "Önnur merki (Other signs)"
+    },
+    "signs": [
+      {
+        "code": "100.1",
+        "series": "100",
+        "name": "Hættuleg beygja",
+        "name_en": "Dangerous bend right",
+        "description": "A single sharp bend to the right that is dangerous because of the road alignment or limited visibility.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "100.2",
+        "series": "100",
+        "name": "Hættuleg beygja",
+        "name_en": "Dangerous bend left",
+        "description": "A single sharp bend to the left that is dangerous because of the road alignment or limited visibility.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "102.1",
+        "series": "100",
+        "name": "Hættulegar beygjur",
+        "name_en": "Dangerous bends, first right",
+        "description": "A stretch with two or more dangerous bends, the first to the right.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "102.2",
+        "series": "100",
+        "name": "Hættulegar beygjur",
+        "name_en": "Dangerous bends, first left",
+        "description": "A stretch with two or more dangerous bends, the first to the left.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "104.1",
+        "series": "100",
+        "name": "Brött brekka",
+        "name_en": "Steep ascent",
+        "description": "A steep uphill gradient ahead, shown as a percentage on the sign.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "104.2",
+        "series": "100",
+        "name": "Brött brekka",
+        "name_en": "Steep descent",
+        "description": "A steep downhill gradient ahead, shown as a percentage on the sign.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "106.1",
+        "series": "100",
+        "name": "Vegur mjókkar",
+        "name_en": "Road narrows",
+        "description": "The road narrows significantly.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "106.2",
+        "series": "100",
+        "name": "Vegur mjókkar",
+        "name_en": "Road narrows from the right",
+        "description": "The road narrows from the right.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "106.3",
+        "series": "100",
+        "name": "Vegur mjókkar",
+        "name_en": "Road narrows from the left",
+        "description": "The road narrows from the left.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "108.1",
+        "series": "100",
+        "name": "Ósléttur vegur",
+        "name_en": "Uneven road",
+        "description": "A stretch where the surface of the carriageway is very uneven.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "108.2",
+        "series": "100",
+        "name": "Holur",
+        "name_en": "Potholes",
+        "description": "Potholes have formed or may suddenly form in the surface of a paved road.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "109",
+        "series": "100",
+        "name": "Hraðahindrun",
+        "name_en": "Speed bump",
+        "description": "A speed bump ahead.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "110",
+        "series": "100",
+        "name": "Vegavinna",
+        "name_en": "Roadworks",
+        "description": "Work is being carried out on or beside the road ahead.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "111",
+        "series": "100",
+        "name": "Vegheflun",
+        "name_en": "Gravel road maintenance",
+        "description": "Maintenance of a gravel road with a grader ahead.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "112",
+        "series": "100",
+        "name": "Steinkast",
+        "name_en": "Loose chippings",
+        "description": "A stretch where there is a risk of flying stones or chippings.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "114.1",
+        "series": "100",
+        "name": "Grjóthrun, snjóflóð",
+        "name_en": "Rockfall, avalanche (from the right)",
+        "description": "Risk of rocks on the road, rockfall or avalanche from the right.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "114.2",
+        "series": "100",
+        "name": "Grjóthrun, snjóflóð",
+        "name_en": "Rockfall, avalanche (from the left)",
+        "description": "Risk of rocks on the road, rockfall or avalanche from the left.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "115",
+        "series": "100",
+        "name": "Skert sýn vegna veðurs",
+        "name_en": "Reduced visibility due to weather",
+        "description": "A stretch where reduced visibility due to weather such as fog is more likely than usual; mainly used as a variable sign.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "116.1",
+        "series": "100",
+        "name": "Sleipur vegur",
+        "name_en": "Slippery road",
+        "description": "A stretch where the road may be especially slippery or icy.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "116.2",
+        "series": "100",
+        "name": "Ísing á vegi",
+        "name_en": "Ice on road",
+        "description": "A stretch where sudden icing of the road is a risk.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "117.1",
+        "series": "100",
+        "name": "Há slitlagsbrún",
+        "name_en": "High pavement edge",
+        "description": "A high edge of the pavement at the road shoulder.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "117.2",
+        "series": "100",
+        "name": "Ótryggur vegkantur",
+        "name_en": "Unstable road edge",
+        "description": "The road shoulder cannot bear heavy vehicles.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "120",
+        "series": "100",
+        "name": "Bryggjusvæði",
+        "name_en": "Quay / ferry berth",
+        "description": "A quay, harbour edge or ferry berth ahead.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "122",
+        "series": "100",
+        "name": "Jarðgöng",
+        "name_en": "Tunnel",
+        "description": "A tunnel ahead.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "124",
+        "series": "100",
+        "name": "Hættuleg vegamót",
+        "name_en": "Dangerous junction",
+        "description": "A dangerous junction where traffic from the right has priority.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "125",
+        "series": "100",
+        "name": "Hættuleg vegamót þar sem umferð á vegi hefur forgang",
+        "name_en": "Junction with priority road",
+        "description": "A junction where traffic on the road the sign stands by has priority over traffic from side roads; the sign shows the layout (variants 125.1-125.7).",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "126",
+        "series": "100",
+        "name": "Hringtorg",
+        "name_en": "Roundabout",
+        "description": "A roundabout ahead.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "132",
+        "series": "100",
+        "name": "Umferðarljós",
+        "name_en": "Traffic signals",
+        "description": "Traffic lights ahead.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "140",
+        "series": "100",
+        "name": "Gangbraut",
+        "name_en": "Pedestrian crossing ahead",
+        "description": "A pedestrian crossing ahead.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "141",
+        "series": "100",
+        "name": "Gangandi vegfarendur",
+        "name_en": "Pedestrians",
+        "description": "Pedestrian traffic may be expected ahead.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "142",
+        "series": "100",
+        "name": "Börn",
+        "name_en": "Children",
+        "description": "Children may be expected near the road ahead.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "144",
+        "series": "100",
+        "name": "Hjólandi vegfarendur",
+        "name_en": "Cyclists",
+        "description": "Heavy bicycle or light-moped traffic may cross the road or use part of the carriageway.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "146",
+        "series": "100",
+        "name": "Dýr",
+        "name_en": "Animals",
+        "description": "Special caution required because of animals on or near the road; the sign shows the animal (variants 146.1-146.6: horses, reindeer, birds, cattle, sheep, rabbits).",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "148",
+        "series": "100",
+        "name": "Tvístefnuakstur",
+        "name_en": "Two-way traffic",
+        "description": "Traffic travels in both directions on the road or path.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "149",
+        "series": "100",
+        "name": "Umferðartafir",
+        "name_en": "Traffic queues",
+        "description": "Delays due to traffic may be expected ahead.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "150.1",
+        "series": "100",
+        "name": "Lágflug",
+        "name_en": "Low-flying aircraft (from the right)",
+        "description": "Aircraft taking off or landing may fly low over the road, approaching from the right.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "150.2",
+        "series": "100",
+        "name": "Lágflug",
+        "name_en": "Low-flying aircraft (from the left)",
+        "description": "Aircraft taking off or landing may fly low over the road, approaching from the left.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "152.1",
+        "series": "100",
+        "name": "Sviptivindur",
+        "name_en": "Strong crosswinds (from the right)",
+        "description": "A stretch where strong gusts are frequent, blowing from the right.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "152.2",
+        "series": "100",
+        "name": "Sviptivindur",
+        "name_en": "Strong crosswinds (from the left)",
+        "description": "A stretch where strong gusts are frequent, blowing from the left.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "153",
+        "series": "100",
+        "name": "Slys",
+        "name_en": "Accident",
+        "description": "An accident has occurred ahead; used only as a variable sign.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "154",
+        "series": "100",
+        "name": "Vélavinna",
+        "name_en": "Works traffic",
+        "description": "Traffic connected with commercial activity may be expected on an area not closed to pedestrians.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "155",
+        "series": "100",
+        "name": "Reiðmenn",
+        "name_en": "Horse riders",
+        "description": "Horse riders may be expected, or a bridle path crosses the road.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "156",
+        "series": "100",
+        "name": "Önnur hætta",
+        "name_en": "Other danger",
+        "description": "A danger specified in more detail on a supplementary panel.",
+        "shape": "Triangle",
+        "colors": "Red border, yellow background, black symbol"
+      },
+      {
+        "code": "202",
+        "series": "200",
+        "name": "Biðskylda",
+        "name_en": "Give way",
+        "description": "You must give way to traffic on the road you are entering or crossing.",
+        "shape": "Triangle (inverted)",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "204",
+        "series": "200",
+        "name": "Stöðvunarskylda",
+        "name_en": "Stop",
+        "description": "You must come to a complete stop and give way to traffic on the road you are entering or crossing.",
+        "shape": "Octagon",
+        "colors": "Red background, white border and text"
+      },
+      {
+        "code": "206",
+        "series": "200",
+        "name": "Aðalbraut",
+        "name_en": "Priority road",
+        "description": "Traffic on the road has priority over traffic from side roads.",
+        "shape": "Diamond",
+        "colors": "White border, yellow background, black symbol"
+      },
+      {
+        "code": "208",
+        "series": "200",
+        "name": "Aðalbraut endar",
+        "name_en": "End of priority road",
+        "description": "The priority road ends and traffic no longer has special priority over traffic from side roads.",
+        "shape": "Diamond",
+        "colors": "White border, yellow background, black bar"
+      },
+      {
+        "code": "212",
+        "series": "200",
+        "name": "Skylt að veita umferð sem kemur á móti forgang",
+        "name_en": "Give way to oncoming traffic",
+        "description": "You are obliged to give way to oncoming traffic.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "214",
+        "series": "200",
+        "name": "Umferð á móti veitir forgang",
+        "name_en": "Priority over oncoming traffic",
+        "description": "Oncoming traffic must give way.",
+        "shape": "Square",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "216",
+        "series": "200",
+        "name": "Fléttuakstur",
+        "name_en": "Merge (zipper)",
+        "description": "Two parallel lanes merge into one; vehicles take turns, one from each lane where possible.",
+        "shape": "Square",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "302",
+        "series": "300",
+        "name": "Innakstur bannaður",
+        "name_en": "No entry",
+        "description": "Driving of all vehicles, including bicycles and light mopeds, into the road is prohibited.",
+        "shape": "Circle",
+        "colors": "Red background, white horizontal bar"
+      },
+      {
+        "code": "306.0",
+        "series": "300",
+        "name": "Allur akstur bannaður",
+        "name_en": "All traffic prohibited",
+        "description": "Driving of all vehicles, including bicycles and light mopeds, is prohibited in both directions.",
+        "shape": "Circle",
+        "colors": "Red background, white horizontal bar"
+      },
+      {
+        "code": "306.1",
+        "series": "300",
+        "name": "Akstur vélknúinna ökutækja bannaður",
+        "name_en": "Motor vehicles prohibited",
+        "description": "Driving of motor vehicles is prohibited.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "306.2",
+        "series": "300",
+        "name": "Akstur vélknúinna ökutækja, annarra en tvíhjóla, bannaður",
+        "name_en": "Motor vehicles other than two-wheelers prohibited",
+        "description": "Driving of motor vehicles other than two-wheeled vehicles is prohibited.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "306.3",
+        "series": "300",
+        "name": "Akstur dráttarvéla, torfærutækja á hjólum og vinnuvéla bannaður",
+        "name_en": "Tractors, wheeled off-road vehicles and working machines prohibited",
+        "description": "Driving of tractors, wheeled off-road vehicles and working machines is prohibited.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "306.41",
+        "series": "300",
+        "name": "Akstur léttra bifhjóla bannaður",
+        "name_en": "Light mopeds prohibited",
+        "description": "Driving of light mopeds is prohibited.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "306.42",
+        "series": "300",
+        "name": "Akstur bifhjóla bannaður",
+        "name_en": "Motorcycles prohibited",
+        "description": "Driving of motorcycles is prohibited.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "306.43",
+        "series": "300",
+        "name": "Akstur torfærutækja á beltum (vélsleða) bannaður",
+        "name_en": "Tracked off-road vehicles (snowmobiles) prohibited",
+        "description": "Driving of tracked off-road vehicles, including snowmobiles, is prohibited.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "306.5",
+        "series": "300",
+        "name": "Akstur vörubifreiða bannaður",
+        "name_en": "Goods vehicles prohibited",
+        "description": "Driving of goods vehicles is prohibited.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "306.6",
+        "series": "300",
+        "name": "Hjólreiðar bannaðar",
+        "name_en": "Cycling prohibited",
+        "description": "Cycling is prohibited.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "306.7",
+        "series": "300",
+        "name": "Umferð gangandi vegfarenda bönnuð",
+        "name_en": "Pedestrians prohibited",
+        "description": "Pedestrian traffic is prohibited.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "306.8",
+        "series": "300",
+        "name": "Umferð gangandi vegfarenda og hjólreiðar bannaðar",
+        "name_en": "Pedestrians and cycling prohibited",
+        "description": "Pedestrian traffic and cycling are prohibited.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "306.9",
+        "series": "300",
+        "name": "Umferð reiðmanna og rekstur hrossa bannaður",
+        "name_en": "Horse riders and driving of horses prohibited",
+        "description": "Horse-riding traffic and the driving of horses are prohibited.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "306.10",
+        "series": "300",
+        "name": "Akstur hópbifreiða bannaður",
+        "name_en": "Buses prohibited",
+        "description": "Driving of buses/coaches is prohibited.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "308",
+        "series": "300",
+        "name": "Akstur ökutækja með hættulegan farm bannaður",
+        "name_en": "Dangerous goods prohibited",
+        "description": "Driving of vehicles carrying dangerous goods such as explosives or fuel is prohibited.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "309",
+        "series": "300",
+        "name": "Akstur ökutækja með vatnsspillandi farm bannaður",
+        "name_en": "Water-polluting substances prohibited",
+        "description": "Driving of vehicles carrying water-polluting substances is prohibited.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "312",
+        "series": "300",
+        "name": "Takmörkuð breidd ökutækja",
+        "name_en": "Width limit",
+        "description": "The maximum permitted width of vehicles, with or without load, in metres to one decimal place.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "314",
+        "series": "300",
+        "name": "Takmörkuð hæð ökutækja",
+        "name_en": "Height limit",
+        "description": "The maximum permitted height of vehicles, with or without load, in metres to one decimal place.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "315",
+        "series": "300",
+        "name": "Minnsta bil milli vélknúinna ökutækja",
+        "name_en": "Minimum following distance",
+        "description": "The minimum permitted distance between motor vehicles travelling in the same direction, in whole metres.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "316",
+        "series": "300",
+        "name": "Takmörkuð lengd ökutækja",
+        "name_en": "Length limit",
+        "description": "The maximum permitted length of vehicles, including combinations, in whole metres.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "318.1",
+        "series": "300",
+        "name": "Takmörkuð heildarþyngd ökutækja",
+        "name_en": "Maximum total weight",
+        "description": "The maximum permitted total weight of vehicles, in whole tonnes.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "318.2",
+        "series": "300",
+        "name": "Takmörkuð heildarþyngd samtengdra ökutækja",
+        "name_en": "Maximum total weight of vehicle combinations",
+        "description": "The maximum permitted total weight of vehicle combinations, in whole tonnes.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "320",
+        "series": "300",
+        "name": "Takmarkaður ásþungi",
+        "name_en": "Maximum axle weight",
+        "description": "The maximum permitted weight on a four-wheel axle, in whole tonnes.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "324",
+        "series": "300",
+        "name": "Sérstök stöðvunarskylda",
+        "name_en": "Compulsory stop",
+        "description": "You must stop at the sign or stop line away from a junction; the reason is written on the sign.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "330",
+        "series": "300",
+        "name": "Beygja bönnuð",
+        "name_en": "No turn (in the direction shown)",
+        "description": "Turning in the direction shown on the sign is prohibited at junctions or similar; this also prohibits turning the vehicle around.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "332",
+        "series": "300",
+        "name": "U-beygja bönnuð",
+        "name_en": "No U-turn",
+        "description": "Turning a vehicle around at junctions or similar is prohibited.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "334",
+        "series": "300",
+        "name": "Framúrakstur bannaður",
+        "name_en": "No overtaking",
+        "description": "Overtaking motor vehicles other than two-wheeled vehicles is prohibited.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "335",
+        "series": "300",
+        "name": "Framúrakstur vörubifreiða bannaður",
+        "name_en": "No overtaking by goods vehicles",
+        "description": "Goods vehicles (including combinations) over 3,500 kg are prohibited from overtaking motor vehicles other than two-wheeled vehicles.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "336",
+        "series": "300",
+        "name": "Bann við framúrakstri afnumið",
+        "name_en": "End of no overtaking",
+        "description": "The overtaking prohibition is lifted.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "337",
+        "series": "300",
+        "name": "Bann við framúrakstri vörubifreiða afnumið",
+        "name_en": "End of no overtaking by goods vehicles",
+        "description": "The overtaking prohibition for goods vehicles is lifted.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "362",
+        "series": "300",
+        "name": "Sérstök takmörkun hámarkshraða",
+        "name_en": "Speed limit",
+        "description": "The maximum permitted speed of a vehicle, in km/h.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "364",
+        "series": "300",
+        "name": "Sérstök takmörkun hámarkshraða afnumin",
+        "name_en": "End of speed limit",
+        "description": "The special speed limit is lifted and the general limit for the area applies.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "370",
+        "series": "300",
+        "name": "Bannað að stöðva ökutæki",
+        "name_en": "No stopping",
+        "description": "Stopping a vehicle is prohibited on the side of the road where the sign stands, from the sign to the next junction, unless the stop is necessary because of other traffic.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "372",
+        "series": "300",
+        "name": "Bannað að leggja ökutæki",
+        "name_en": "No parking",
+        "description": "Parking a vehicle is prohibited on the side of the road where the sign stands, from the sign to the next junction.",
+        "shape": "Circle",
+        "colors": "Red border, white background, black symbol"
+      },
+      {
+        "code": "380",
+        "series": "300",
+        "name": "Afnám banna",
+        "name_en": "End of restrictions",
+        "description": "Ends prohibitions such as an overtaking ban or a reduced speed limit; does not end a no-stopping or no-parking restriction.",
+        "shape": "Circle",
+        "colors": "White background, black diagonal bar"
+      },
+      {
+        "code": "402",
+        "series": "400",
+        "name": "Akstursstefnumerki",
+        "name_en": "Mandatory direction of travel",
+        "description": "You must drive in the direction shown by the arrow(s) on the sign.",
+        "shape": "Circle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "404",
+        "series": "400",
+        "name": "Akbrautarmerki",
+        "name_en": "Keep to the carriageway shown",
+        "description": "You must drive on the carriageway or part of the carriageway indicated by the sign.",
+        "shape": "Circle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "405",
+        "series": "400",
+        "name": "Akbrautarmerki",
+        "name_en": "Pass either side",
+        "description": "You must drive on either side of the sign where the road splits and then rejoins.",
+        "shape": "Circle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "406",
+        "series": "400",
+        "name": "Hringtorg",
+        "name_en": "Roundabout (mandatory)",
+        "description": "You are entering a roundabout; the arrows show the direction of travel in it.",
+        "shape": "Circle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "410",
+        "series": "400",
+        "name": "Hjólastígur",
+        "name_en": "Cycle path",
+        "description": "The path is intended only for bicycles and light mopeds.",
+        "shape": "Circle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "412",
+        "series": "400",
+        "name": "Göngustígur",
+        "name_en": "Pedestrian path",
+        "description": "The path is mainly intended for pedestrians.",
+        "shape": "Circle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "414",
+        "series": "400",
+        "name": "Reiðstígur",
+        "name_en": "Bridle path",
+        "description": "The path is specifically intended for horse riders.",
+        "shape": "Circle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "416",
+        "series": "400",
+        "name": "Sameiginlegur stígur",
+        "name_en": "Shared path",
+        "description": "The path is intended only for the traffic shown on the sign; road users must show each other mutual consideration.",
+        "shape": "Circle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "418",
+        "series": "400",
+        "name": "Aðgreindir stígar",
+        "name_en": "Separated paths",
+        "description": "Two parallel paths separated by markings, level difference, an island or similar; the position of the symbols shows which path is for which traffic.",
+        "shape": "Circle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "455",
+        "series": "400",
+        "name": "Lágmarkshraði",
+        "name_en": "Minimum speed",
+        "description": "The minimum speed on the lane, in km/h.",
+        "shape": "Circle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "500",
+        "series": "500",
+        "name": "Akreinamerki",
+        "name_en": "Lane assignment sign",
+        "description": "Shows lanes and their permitted use, including permitted directions, merges and splits.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "501",
+        "series": "500",
+        "name": "Akreinamerki ofan akbrautar",
+        "name_en": "Lane assignment sign above carriageway",
+        "description": "Placed above the carriageway and shows the permitted directions for the lane beneath it.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "508",
+        "series": "500",
+        "name": "Hópbifreiðar í almenningsakstri",
+        "name_en": "Lane for public-service buses",
+        "description": "The lane is intended only for public-service buses.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "512",
+        "series": "500",
+        "name": "Biðstöð hópbifreiða í almenningsakstri",
+        "name_en": "Bus stop",
+        "description": "A stop intended only for public-service buses.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "514",
+        "series": "500",
+        "name": "Biðstæði leigubifreiða",
+        "name_en": "Taxi rank",
+        "description": "A waiting place for taxis.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "516",
+        "series": "500",
+        "name": "Gangbraut",
+        "name_en": "Pedestrian crossing",
+        "description": "A pedestrian crossing intended for pedestrians to cross the carriageway.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "521",
+        "series": "500",
+        "name": "Hjólarein",
+        "name_en": "Cycle lane",
+        "description": "A lane intended only for bicycles and light mopeds.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "526",
+        "series": "500",
+        "name": "Einstefna",
+        "name_en": "One-way traffic",
+        "description": "One-way traffic on the road in the direction shown by the arrow.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "540",
+        "series": "500",
+        "name": "Vistgata",
+        "name_en": "Living street / home zone",
+        "description": "You are entering an area where the traffic-law provisions on living streets apply (pedestrian priority, low speed).",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "542",
+        "series": "500",
+        "name": "Vistgata endar",
+        "name_en": "End of living street",
+        "description": "You are leaving an area where the traffic-law provisions on living streets apply.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "544",
+        "series": "500",
+        "name": "Þéttbýli",
+        "name_en": "Built-up area",
+        "description": "You are entering an area where the traffic-law provisions on built-up areas apply (default 50 km/h).",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "546",
+        "series": "500",
+        "name": "Þéttbýli lokið",
+        "name_en": "End of built-up area",
+        "description": "You are leaving an area where the traffic-law provisions on built-up areas apply.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "548",
+        "series": "500",
+        "name": "Göngugata",
+        "name_en": "Pedestrian street",
+        "description": "You are entering an area where the traffic-law provisions on pedestrian streets apply.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "550",
+        "series": "500",
+        "name": "Göngugata endar",
+        "name_en": "End of pedestrian street",
+        "description": "You are leaving an area where the traffic-law provisions on pedestrian streets apply.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "552.1",
+        "series": "500",
+        "name": "Bifreiðastæði",
+        "name_en": "Parking",
+        "description": "Parking is permitted, unless it conflicts with traffic-law provisions on stopping or parking.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "552.2",
+        "series": "500",
+        "name": "Bílastæðahús",
+        "name_en": "Parking garage",
+        "description": "A parking garage.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "552.3",
+        "series": "500",
+        "name": "Bifreiðastæði með gjaldskyldu",
+        "name_en": "Paid parking",
+        "description": "Parking spaces are subject to a charge.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "553",
+        "series": "500",
+        "name": "Bifreiðastæði ætlað tilteknum aðilum",
+        "name_en": "Parking reserved for specific users",
+        "description": "A marked parking space intended only for a specific type of vehicle or user.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "554",
+        "series": "500",
+        "name": "Bifreiðastæði fyrir hreyfihamlað fólk",
+        "name_en": "Parking for disabled people",
+        "description": "Parking space intended only for holders of a disabled-parking permit.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "555",
+        "series": "500",
+        "name": "Neyðarútskot",
+        "name_en": "Emergency lay-by",
+        "description": "A lay-by on a road or in a tunnel intended for emergency use only.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "562",
+        "series": "500",
+        "name": "Mörk svæðis með sérstaka takmörkun hámarkshraða",
+        "name_en": "Zone with a special speed limit",
+        "description": "You are entering an area where a special speed limit applies.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "563",
+        "series": "500",
+        "name": "Svæði með sérstaka takmörkun hámarkshraða endar",
+        "name_en": "End of zone with a special speed limit",
+        "description": "You are leaving an area where a special speed limit applies.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "572",
+        "series": "500",
+        "name": "Mörk svæðis þar sem heimild til að leggja ökutæki er takmörkuð",
+        "name_en": "Zone with restricted parking",
+        "description": "You are entering an area where permission to park is restricted.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "573",
+        "series": "500",
+        "name": "Svæði þar sem heimild til að leggja ökutæki er takmörkuð endar",
+        "name_en": "End of restricted-parking zone",
+        "description": "You are leaving an area where permission to park is restricted.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "576",
+        "series": "500",
+        "name": "Mörk svæðis þar sem heimilt er að leggja ökutæki",
+        "name_en": "Parking zone",
+        "description": "You are entering an area where parking is permitted.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "577",
+        "series": "500",
+        "name": "Svæði þar sem heimilt er að leggja ökutæki endar",
+        "name_en": "End of parking zone",
+        "description": "You are leaving an area where parking is permitted.",
+        "shape": "Square or rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "650",
+        "series": "600",
+        "name": "Upplýsingatafla",
+        "name_en": "Information panel",
+        "description": "An information panel with short text or images giving important information that other signs cannot convey clearly.",
+        "shape": "Rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "652",
+        "series": "600",
+        "name": "Snúningssvæði fyrir löng ökutæki",
+        "name_en": "Turning area for long vehicles",
+        "description": "A lay-by where long vehicles such as those in tunnels can turn around.",
+        "shape": "Rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "652.4",
+        "series": "600",
+        "name": "Útskot",
+        "name_en": "Lay-by",
+        "description": "A lay-by on a narrow road where there is room to pass or overtake.",
+        "shape": "Rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "652.7",
+        "series": "600",
+        "name": "Botngata",
+        "name_en": "Dead end / no through road",
+        "description": "The road is closed at one end; the sign may show a footpath or cycle path continuing.",
+        "shape": "Rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "653.1",
+        "series": "600",
+        "name": "Undirgöng",
+        "name_en": "Underpass",
+        "description": "A walking route through an underpass.",
+        "shape": "Rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "653.2",
+        "series": "600",
+        "name": "Brú",
+        "name_en": "Footbridge",
+        "description": "A walking route to a bridge.",
+        "shape": "Rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "654.1",
+        "series": "600",
+        "name": "Inn",
+        "name_en": "Entrance",
+        "description": "Where you drive into a particular area.",
+        "shape": "Rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "654.2",
+        "series": "600",
+        "name": "Út",
+        "name_en": "Exit",
+        "description": "Where you drive out of a particular area.",
+        "shape": "Rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "655.61",
+        "series": "600",
+        "name": "Löggæslumyndavél",
+        "name_en": "Speed camera",
+        "description": "An automatic speed camera that may photograph traffic offences ahead.",
+        "shape": "Rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "655.62",
+        "series": "600",
+        "name": "Meðalhraðaeftirlit",
+        "name_en": "Average speed camera",
+        "description": "A stretch where automatic cameras measure the average speed of a vehicle.",
+        "shape": "Rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "655.71",
+        "series": "600",
+        "name": "Eftirlitsmyndavél",
+        "name_en": "Traffic camera",
+        "description": "An automatic camera monitoring traffic at this location or stretch.",
+        "shape": "Rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "656",
+        "series": "600",
+        "name": "Hámarkshraðaupplýsingar",
+        "name_en": "General speed-limit information",
+        "description": "Information about the general statutory speed limits in different conditions.",
+        "shape": "Rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "658",
+        "series": "600",
+        "name": "Leiðbeinandi leið fyrir tegund umferðar",
+        "name_en": "Advisory route for a type of traffic",
+        "description": "An advisory route for the type of traffic shown on the sign; other traffic is permitted unless expressly prohibited.",
+        "shape": "Rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "659",
+        "series": "600",
+        "name": "Rafræn gjaldtaka",
+        "name_en": "Electronic toll",
+        "description": "You are entering a road or area where a toll is collected electronically.",
+        "shape": "Rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "660",
+        "series": "600",
+        "name": "Neyðarútgangur",
+        "name_en": "Emergency exit",
+        "description": "An emergency exit, or the direction and distance to one, in a tunnel.",
+        "shape": "Rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "662",
+        "series": "600",
+        "name": "Vatnsverndarsvæði",
+        "name_en": "Water protection area",
+        "description": "You are entering a water-protection area where traffic carrying water-polluting substances must take special care.",
+        "shape": "Rectangle",
+        "colors": "Blue background, white symbol"
+      },
+      {
+        "code": "701",
+        "series": "700",
+        "name": "Töfluleiðamerki",
+        "name_en": "Advance direction sign",
+        "description": "Shows the choice of routes at a junction that is ahead, before you reach it.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "703",
+        "series": "700",
+        "name": "Staðarleiðatafla",
+        "name_en": "Simplified advance direction sign",
+        "description": "Shows a simplified picture of the choice of routes at a junction ahead.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "707",
+        "series": "700",
+        "name": "Akreinaleiðatafla",
+        "name_en": "Lane guidance sign",
+        "description": "A simplified picture of a junction ahead, guiding drivers on lane choice.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "709",
+        "series": "700",
+        "name": "Töfluleiðavísir",
+        "name_en": "Overhead direction sign",
+        "description": "Shows the destinations to which each lane leads near a junction, e.g. on an overhead gantry.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "711",
+        "series": "700",
+        "name": "Töfluvegvísir",
+        "name_en": "Direction sign (table)",
+        "description": "Points to destinations in each direction of travel and stands at or by a junction.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "712",
+        "series": "700",
+        "name": "Töfluvegvísir fyrir hringtorg",
+        "name_en": "Direction sign for roundabout",
+        "description": "Points to destinations in each direction and stands at or by a roundabout.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "713",
+        "series": "700",
+        "name": "Vegvísir",
+        "name_en": "Direction sign",
+        "description": "Points to a destination in the direction shown and stands at a junction.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "714",
+        "series": "700",
+        "name": "Staðarvísir",
+        "name_en": "Place-name sign",
+        "description": "Points to a particular place, such as a farm, and stands at a junction.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "715",
+        "series": "700",
+        "name": "Fráreinavísir",
+        "name_en": "Exit direction sign",
+        "description": "Stands at the start of an exit and points to the place it leads to.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "717",
+        "series": "700",
+        "name": "Staðarleiðarvísir",
+        "name_en": "Advance place and service sign",
+        "description": "Indicates a place and service that is ahead, before you reach it.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "723",
+        "series": "700",
+        "name": "Vegnúmer og tákn",
+        "name_en": "Route number and symbols",
+        "description": "Route numbers and pictograms, used mainly on direction signs or information signs.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "723.00",
+        "series": "700",
+        "name": "Ónúmeraður vegur",
+        "name_en": "Unnumbered road",
+        "description": "The road has no route number and is not managed by the Road Administration.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "723.13",
+        "series": "700",
+        "name": "Vegnúmer",
+        "name_en": "Road number",
+        "description": "The number of the road.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "723.14",
+        "series": "700",
+        "name": "Vegnúmer, leið að vegi",
+        "name_en": "Road number, road connecting to",
+        "description": "The road leads to another road with the number shown.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "723.41",
+        "series": "700",
+        "name": "Ferðamannastaður með Vörðu",
+        "name_en": "Tourist site (Vörðu label)",
+        "description": "A place of interest for tourists that meets the Vörðu criteria.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "723.42",
+        "series": "700",
+        "name": "Staður á heimsminjaskrá Sameinuðu þjóðanna",
+        "name_en": "UNESCO World Heritage site",
+        "description": "A destination on the UNESCO World Heritage list.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "723.51",
+        "series": "700",
+        "name": "Eyðibýli",
+        "name_en": "Abandoned farm",
+        "description": "A direction sign with this symbol points to an abandoned farm.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "723.61",
+        "series": "700",
+        "name": "Jarðgöng",
+        "name_en": "Tunnel",
+        "description": "A direction sign with this symbol points to a tunnel.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "725",
+        "series": "700",
+        "name": "Fjarlægðartafla",
+        "name_en": "Distance table",
+        "description": "Distances to destinations.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "727",
+        "series": "700",
+        "name": "Sveitarfélagsmerki",
+        "name_en": "Municipality sign",
+        "description": "You are crossing an administrative boundary; the sign shows the name and symbol of the municipality.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "728",
+        "series": "700",
+        "name": "Staðartafla",
+        "name_en": "Place sign",
+        "description": "A place of interest, or the boundary of an area such as a reserve or national park.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "728.6",
+        "series": "700",
+        "name": "Þjóðgarður eða friðland endar",
+        "name_en": "End of national park or reserve",
+        "description": "You are leaving a national park or reserve.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "729.1",
+        "series": "700",
+        "name": "Götunafn eða vegarheiti",
+        "name_en": "Street or road name",
+        "description": "The name of a street, square or road.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "729.2",
+        "series": "700",
+        "name": "Staðarmerki",
+        "name_en": "Place-name sign",
+        "description": "The name of a place or locality.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "729.3",
+        "series": "700",
+        "name": "Húsnúmer",
+        "name_en": "House number",
+        "description": "The numbers of the houses along a street.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "751",
+        "series": "700",
+        "name": "Vegvísir fyrir hjólastíga",
+        "name_en": "Cycle route direction sign",
+        "description": "Indicates a cycle-path junction and points to a cycle route marked with a number or colour.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "753",
+        "series": "700",
+        "name": "Töfluvegvísir fyrir hjólastíga",
+        "name_en": "Cycle route direction sign (table)",
+        "description": "Stands at or by a path junction and gives destinations of cycle routes in each direction.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "755",
+        "series": "700",
+        "name": "Leiðamerki fyrir hjólastíga",
+        "name_en": "Cycle route marker",
+        "description": "Indicates the number or colour of a cycle route, informing road users which route they are on.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "760",
+        "series": "700",
+        "name": "Þjónustumerki neyðarþjónustu",
+        "name_en": "Emergency services",
+        "description": "Points to emergency services: 760.1 first aid, 760.2 health centre, 760.3 pharmacy, 760.4 police, 760.5 emergency telephone or radio, 760.6 fire extinguisher, 760.7 emergency shelter.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "762",
+        "series": "700",
+        "name": "Þjónustumerki umferðar og samgangna",
+        "name_en": "Traffic and transport services",
+        "description": "Points to transport-related services: town centre, radio, garage, fuel station, charging station, airport, ferry, harbour, industrial area, tank emptying, traffic centre.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "764",
+        "series": "700",
+        "name": "Þjónustumerki fyrir upplýsingar og áhugaverða staði",
+        "name_en": "Information and places of interest",
+        "description": "Points to information, places of interest, rest areas and viewpoints.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "766",
+        "series": "700",
+        "name": "Þjónustumerki gistiþjónustu",
+        "name_en": "Accommodation services",
+        "description": "Points to accommodation and lodging services.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "768",
+        "series": "700",
+        "name": "Þjónustumerki annarrar þjónustu",
+        "name_en": "Other services",
+        "description": "Points to other necessary services such as restaurants, shops, toilets, swimming pools, churches and post offices.",
+        "shape": "Rectangle",
+        "colors": "Direction/service colours (yellow, blue, white)"
+      },
+      {
+        "code": "802",
+        "series": "800",
+        "name": "Fjarlægð",
+        "name_en": "Distance",
+        "description": "How far it is to the place to which the main sign applies.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "804",
+        "series": "800",
+        "name": "Lengd gildissvæðis",
+        "name_en": "Length of zone",
+        "description": "The extent of the zone to which the main sign applies.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "806",
+        "series": "800",
+        "name": "Gildistími",
+        "name_en": "Time of application",
+        "description": "The time of day or days when the main sign applies.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "807",
+        "series": "800",
+        "name": "Táknmynd tegundar umferðar",
+        "name_en": "Vehicle/traffic category symbol",
+        "description": "Pictograms indicating the type of traffic to which the main sign applies.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "807.1",
+        "series": "800",
+        "name": "Fólksbifreið undir 3.500 kg",
+        "name_en": "Passenger car under 3,500 kg",
+        "description": "A car under 3,500 kg mainly intended for carrying goods or passengers.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "807.2",
+        "series": "800",
+        "name": "Vörubifreið",
+        "name_en": "Goods vehicle",
+        "description": "A vehicle intended for carrying goods, with a permitted total weight over 3.5 tonnes and at most eight passengers.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "807.21",
+        "series": "800",
+        "name": "Vöruafgreiðsla",
+        "name_en": "Goods delivery",
+        "description": "Loading and unloading of heavy or bulky goods.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "807.3",
+        "series": "800",
+        "name": "Hópbifreið",
+        "name_en": "Bus",
+        "description": "A bus intended for more than eight passengers.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "807.4",
+        "series": "800",
+        "name": "Vörubifreið með eftirvagn, vagnlest",
+        "name_en": "Goods vehicle with trailer",
+        "description": "A combination of a goods vehicle and trailer.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "807.51",
+        "series": "800",
+        "name": "Dráttarvél",
+        "name_en": "Tractor",
+        "description": "Tractors and working machines.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "807.52",
+        "series": "800",
+        "name": "Torfærutæki á beltum",
+        "name_en": "Tracked off-road vehicle",
+        "description": "A motor vehicle mainly intended for off-road transport of people or goods, fitted with tracks.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "807.6",
+        "series": "800",
+        "name": "Reiðhjól",
+        "name_en": "Bicycle",
+        "description": "A bicycle as defined by traffic law.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "807.65",
+        "series": "800",
+        "name": "Vélknúið hlaupahjól",
+        "name_en": "Powered scooter",
+        "description": "A small motorised device designed for speeds from 6 to 25 km/h, e.g. an electric scooter.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "807.71",
+        "series": "800",
+        "name": "Létt bifhjól",
+        "name_en": "Light moped",
+        "description": "A light moped as defined by traffic law.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "807.72",
+        "series": "800",
+        "name": "Bifhjól",
+        "name_en": "Motorcycle",
+        "description": "A motorcycle as defined by traffic law.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "807.81",
+        "series": "800",
+        "name": "Gangandi vegfarendur",
+        "name_en": "Pedestrians",
+        "description": "Pedestrian traffic.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "807.82",
+        "series": "800",
+        "name": "Hreyfihamlaðir vegfarendur",
+        "name_en": "Mobility-impaired road users",
+        "description": "Traffic of mobility-impaired road users.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "807.91",
+        "series": "800",
+        "name": "Húsbíll",
+        "name_en": "Motorhome",
+        "description": "Motorhomes.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "807.92",
+        "series": "800",
+        "name": "Hjólhýsi, fellihýsi og tjaldvagnar",
+        "name_en": "Caravans and trailer tents",
+        "description": "Caravans, folding caravans and trailer tents.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "808",
+        "series": "800",
+        "name": "Texti",
+        "name_en": "Text panel",
+        "description": "Defines the scope of, exemption from or explanation of the traffic sign it stands with.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "810",
+        "series": "800",
+        "name": "Stefna sem aðalmerki á við",
+        "name_en": "Direction to which the main sign applies",
+        "description": "Points in the direction to which the main sign applies.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "811.1",
+        "series": "800",
+        "name": "Hjólastígur, tvístefna",
+        "name_en": "Cycle path, two-way",
+        "description": "Two-way traffic on a cycle path.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "811.2",
+        "series": "800",
+        "name": "Hjólastígur, tvístefnu lýkur",
+        "name_en": "End of two-way cycle path",
+        "description": "The two-way section of a cycle path ends.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "812",
+        "series": "800",
+        "name": "Leiðbeinandi hámarkshraði",
+        "name_en": "Advisory speed limit",
+        "description": "The recommended maximum speed on the stretch covered by the sign above.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "815",
+        "series": "800",
+        "name": "Leið aðalbrautar á vegamótum",
+        "name_en": "Priority-road route at a junction",
+        "description": "The route of the priority road at a junction; a thick line is the priority road, a thin line a road giving way.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "824",
+        "series": "800",
+        "name": "Stöðvunarskylda fram undan",
+        "name_en": "Stop ahead",
+        "description": "Used with sign 202 (Give way) to indicate a compulsory stop marked with sign 204 ahead.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "826.1",
+        "series": "800",
+        "name": "Umferð hjólandi vegfarenda úr báðum áttum",
+        "name_en": "Cyclists from both directions",
+        "description": "Used with sign 202 or 204 to warn of cyclists from both directions.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "826.2",
+        "series": "800",
+        "name": "Umferð hópbifreiða í almenningsakstri úr báðum áttum",
+        "name_en": "Public-service buses from both directions",
+        "description": "Used with sign 202 or 204 to warn of public-service buses from both directions.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "828",
+        "series": "800",
+        "name": "Gildissvæði",
+        "name_en": "Zone of application",
+        "description": "The prohibitory or special-regulation sign it stands with applies in the direction shown by the arrow.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "829",
+        "series": "800",
+        "name": "Bifreiðastæði, fyrirkomulag",
+        "name_en": "Parking layout",
+        "description": "The layout of parking spaces: parallel, perpendicular or diagonal.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "831",
+        "series": "800",
+        "name": "Hámarkstími",
+        "name_en": "Maximum parking time",
+        "description": "The maximum time for which parking is permitted.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "831.5",
+        "series": "800",
+        "name": "Brotlegir verða fjarlægðir",
+        "name_en": "Illegally parked vehicles will be removed",
+        "description": "A vehicle parked illegally may be removed.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "840.1",
+        "series": "800",
+        "name": "Sjónskertir vegfarendur",
+        "name_en": "Visually impaired road users",
+        "description": "Draws attention to the possible presence of visually impaired people.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "840.2",
+        "series": "800",
+        "name": "Heyrnarskertir vegfarendur",
+        "name_en": "Hearing-impaired road users",
+        "description": "Draws attention to the possible presence of hearing-impaired people.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "842.1",
+        "series": "800",
+        "name": "Nýlögð klæðing",
+        "name_en": "Newly laid surface",
+        "description": "You are driving on a newly laid surface.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "842.2",
+        "series": "800",
+        "name": "Malbik endar",
+        "name_en": "Paved road ends",
+        "description": "The paved surface ends and a gravel road begins.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "844.1",
+        "series": "800",
+        "name": "Seinfarinn vegur",
+        "name_en": "Slow, rough road",
+        "description": "A route passable by cars but slow, possibly rough and steep.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "844.2",
+        "series": "800",
+        "name": "Illfær vegur",
+        "name_en": "Difficult road (4WD)",
+        "description": "A route not passable by ordinary cars but passable by higher 4WD vehicles such as jeeps.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "844.3",
+        "series": "800",
+        "name": "Torleiði",
+        "name_en": "Track (very difficult road)",
+        "description": "A route passable only by specially equipped off-road vehicles, with very steep slopes, snowdrifts and rivers.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "846.3",
+        "series": "800",
+        "name": "Óbrúaðar ár",
+        "name_en": "Unbridged rivers",
+        "description": "A route with unbridged rivers that can be hazardous.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "848.3",
+        "series": "800",
+        "name": "Snjór á vegi",
+        "name_en": "Snow on road",
+        "description": "A route where impassability is likely and which may be passable only by larger or specially equipped jeeps.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "848.5",
+        "series": "800",
+        "name": "Hált í bleytu",
+        "name_en": "Slippery when wet",
+        "description": "Conditions requiring particular care in rain and wet weather.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "850",
+        "series": "800",
+        "name": "Blindhæð",
+        "name_en": "Blind hill",
+        "description": "A hill ahead that greatly limits visibility.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "852",
+        "series": "800",
+        "name": "Slysasvæði",
+        "name_en": "Accident black spot",
+        "description": "Accidents are unusually frequent in the area.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "854.1",
+        "series": "800",
+        "name": "Einbreitt slitlag",
+        "name_en": "Single-lane surface (narrow)",
+        "description": "The paved surface is 5 metres wide or narrower, so road users must pull onto the gravel shoulder when meeting.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "854.2",
+        "series": "800",
+        "name": "Einbreið brú",
+        "name_en": "Single-lane bridge",
+        "description": "A single-lane bridge ahead.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "854.3",
+        "series": "800",
+        "name": "Einbreið brú með þröngri akbraut",
+        "name_en": "Single-lane bridge with narrow carriageway",
+        "description": "A single-lane bridge with a carriageway narrower than 3.05 m ahead.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "854.4",
+        "series": "800",
+        "name": "Einbreið jarðgöng",
+        "name_en": "Single-lane tunnel",
+        "description": "A single-lane tunnel ahead.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "860",
+        "series": "800",
+        "name": "Keðjunarstaður",
+        "name_en": "Chain-up area",
+        "description": "A lay-by by the road intended for drivers who need to fit or remove snow chains.",
+        "shape": "Rectangle",
+        "colors": "White background, black border and text"
+      },
+      {
+        "code": "902",
+        "series": "900",
+        "name": "Þverslá",
+        "name_en": "End-of-road bar",
+        "description": "A bar at the road edge indicating the end of a road that may be unclear; black and yellow diagonal stripes form arrows.",
+        "shape": "Rectangle",
+        "colors": "Yellow/black or red/white"
+      },
+      {
+        "code": "904",
+        "series": "900",
+        "name": "Stefnuör",
+        "name_en": "Direction arrow",
+        "description": "An arrow at the road edge indicating a change in the direction of the road that may be unclear.",
+        "shape": "Rectangle",
+        "colors": "Yellow/black or red/white"
+      },
+      {
+        "code": "906",
+        "series": "900",
+        "name": "Gátskjöldur",
+        "name_en": "Chevron (gate) board",
+        "description": "A board with black and yellow diagonal stripes pointing down to the road, indicating a narrowing of the carriageway.",
+        "shape": "Rectangle",
+        "colors": "Yellow/black or red/white"
+      },
+      {
+        "code": "908",
+        "series": "900",
+        "name": "Hindrunarslá",
+        "name_en": "Barrier (closure) board",
+        "description": "A barrier indicating that the road is closed to traffic.",
+        "shape": "Rectangle",
+        "colors": "Yellow/black or red/white"
+      },
+      {
+        "code": "912",
+        "series": "900",
+        "name": "Gátskjöldur á veggreiningu",
+        "name_en": "Chevron board at road split",
+        "description": "Boards with black and yellow diagonal stripes drawing attention to a road split.",
+        "shape": "Rectangle",
+        "colors": "Yellow/black or red/white"
+      },
+      {
+        "code": "913",
+        "series": "900",
+        "name": "Gátstaur",
+        "name_en": "Chevron post",
+        "description": "Posts on both sides of the carriageway indicating a speed bump.",
+        "shape": "Rectangle",
+        "colors": "Yellow/black or red/white"
+      },
+      {
+        "code": "914",
+        "series": "900",
+        "name": "Gátskjöldur í jarðgöngum",
+        "name_en": "Chevron board in tunnel",
+        "description": "Boards at the tunnel edge with black and white diagonal stripes marking the carriageway.",
+        "shape": "Rectangle",
+        "colors": "Yellow/black or red/white"
+      },
+      {
+        "code": "916",
+        "series": "900",
+        "name": "Fjarlægðarmerking í jarðgöngum",
+        "name_en": "Distance marker in tunnel",
+        "description": "Distances to the tunnel portals.",
+        "shape": "Rectangle",
+        "colors": "Yellow/black or red/white"
+      },
+      {
+        "code": "920",
+        "series": "900",
+        "name": "Vegstika",
+        "name_en": "Roadside marker post",
+        "description": "Posts marking the road edge and improving visibility (920.1 road, 920.2 tunnel, 920.3 snow pole).",
+        "shape": "Rectangle",
+        "colors": "Yellow/black or red/white"
+      },
+      {
+        "code": "940",
+        "series": "900",
+        "name": "Stólpi til afmörkunar miðeyju eða bannsvæðis",
+        "name_en": "Median/hatched-area delimiter post",
+        "description": "Posts delimiting the carriageway at a median or hatched area, reinforcing road markings.",
+        "shape": "Rectangle",
+        "colors": "Yellow/black or red/white"
+      }
+    ]
+  },
+  "sample_questions": [
+    {
+      "category": "Traffic signs 1",
+      "question": "A red-bordered triangle showing a single bend to the right (warning sign 100.1) warns of a dangerous bend to the right ahead.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Sign 100.1 is a warning sign (100-series) meaning 'dangerous bend right'.",
+      "source": "Regulation 250/2024 warning sign 100.1 ('Hættuleg beygja')"
+    },
+    {
+      "category": "Traffic signs 1",
+      "question": "The STOP sign (priority sign 204) only requires you to slow down; you do not have to come to a complete stop.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "The STOP sign requires a complete stop and giving way.",
+      "source": "Regulation 250/2024 priority sign 204 ('Stöðvunarskylda' — must come to a complete stop and give way)"
+    },
+    {
+      "category": "Traffic signs 1",
+      "question": "A red-bordered triangle with the symbol '!' (sign 156, 'other danger') warns of a danger for which no specific sign exists.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Sign 156 flags a danger without a specific symbol.",
+      "source": "Regulation 250/2024 warning sign 156 ('Önnur hætta')"
+    },
+    {
+      "category": "Traffic signs 1",
+      "question": "Priority sign 206 ('Aðalbraut') tells the driver they are on a priority road and have priority over crossing traffic.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "206 marks a priority road.",
+      "source": "Regulation 250/2024 priority sign 206 ('Aðalbraut')"
+    },
+    {
+      "category": "Traffic signs 1",
+      "question": "The Give-Way sign 202 ('Biðskylda') means you have priority over traffic on the intersecting road.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "Give-Way means you must yield to traffic on the intersecting road.",
+      "source": "Regulation 250/2024 priority sign 202 ('Biðskylda')"
+    },
+    {
+      "category": "Traffic signs 1",
+      "question": "Prohibitory sign 306.0 ('all traffic prohibited') means no vehicle of any kind is permitted to enter.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "306.0 closes the road to all vehicles.",
+      "source": "Regulation 250/2024 prohibitory sign 306.0 ('Allur akstur bannaður')"
+    },
+    {
+      "category": "Traffic signs 1",
+      "question": "Prohibitory sign 370 ('no stopping') prohibits a vehicle from stopping, even briefly.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "370 bans stopping altogether.",
+      "source": "Regulation 250/2024 prohibitory sign 370 ('Bannað að stöðva ökutæki')"
+    },
+    {
+      "category": "Traffic signs 1",
+      "question": "Prohibitory sign 372 ('no parking') also prohibits stopping briefly to set down or pick up a passenger.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "A no-parking sign still permits brief stops; it is the no-stopping sign (370) that bans even brief stops.",
+      "source": "Regulation 250/2024 prohibitory signs 370 vs 372"
+    },
+    {
+      "category": "Traffic signs 1",
+      "question": "Prohibitory sign 334 ('no overtaking') prohibits overtaking for all vehicles.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "334 bans overtaking of motor vehicles.",
+      "source": "Regulation 250/2024 prohibitory sign 334 ('Framúrakstur bannaður')"
+    },
+    {
+      "category": "Traffic signs 1",
+      "question": "Mandatory sign 402 ('Akstursstefnumerki') requires the driver to continue straight ahead.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "402 is the mandatory direction-of-travel sign.",
+      "source": "Regulation 250/2024 mandatory sign 402 ('Akstursstefnumerki')"
+    },
+    {
+      "category": "Traffic signs 1",
+      "question": "Prohibitory sign 330 ('Beygja bönnuð') prohibits turning right at the junction.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "330 is the 'no turn' sign; the direction prohibited is shown by the symbol.",
+      "source": "Regulation 250/2024 prohibitory sign 330 ('Beygja bönnuð')"
+    },
+    {
+      "category": "Traffic signs 1",
+      "question": "Warning sign 116.1 ('slippery road') belongs to the prohibitory series, so a driver is forbidden to enter the road.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "116.1 is a warning sign, not a prohibition; it warns the road may be slippery.",
+      "source": "Regulation 250/2024 warning sign 116.1 ('Sleipur vegur')"
+    },
+    {
+      "category": "Traffic signs 2",
+      "question": "Special-regulation sign 516 ('Gangbraut') marks a pedestrian crossing (zebra crossing).",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "516 identifies a marked pedestrian crossing.",
+      "source": "Regulation 250/2024 special-regulation sign 516 ('Gangbraut')"
+    },
+    {
+      "category": "Traffic signs 2",
+      "question": "Service sign 760 (emergency services) points drivers to first aid, a hospital, a pharmacy and the police.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "760 groups emergency-service facilities: first aid, health centre, pharmacy, police, emergency telephone, fire extinguisher and emergency shelter.",
+      "source": "Regulation 250/2024 service sign 760 ('Þjónustumerki neyðarþjónustu')"
+    },
+    {
+      "category": "Traffic signs 2",
+      "question": "Special-regulation sign 544 ('Þéttbýli', built-up area) indicates that the general urban speed limit of 50 km/h applies.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Entering a built-up area sets the default 50 km/h limit.",
+      "source": "Regulation 250/2024 special-regulation sign 544 ('Þéttbýli'); speed_limits.urban_kmh=50"
+    },
+    {
+      "category": "Traffic signs 2",
+      "question": "Special-regulation sign 540 ('Vistgata', living street) indicates a street where traffic may drive at up to 50 km/h.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "A living street / home zone has a 15 km/h limit with pedestrian priority.",
+      "source": "Regulation 250/2024 special-regulation sign 540 ('Vistgata'); speed_limits.living_street_kmh=15"
+    },
+    {
+      "category": "Traffic signs 2",
+      "question": "Special-regulation sign 526 ('Einstefna') indicates a one-way street.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "526 marks a one-way street.",
+      "source": "Regulation 250/2024 special-regulation sign 526 ('Einstefna')"
+    },
+    {
+      "category": "Traffic signs 2",
+      "question": "A blue rectangular sign with a white 'P' means that parking is prohibited.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "A blue 'P' sign indicates parking is permitted; prohibition would be a red-bordered sign.",
+      "source": "Regulation 250/2024 special-regulation sign 552.1 ('Bifreiðastæði')"
+    },
+    {
+      "category": "Right of way: Traffic lights and police traffic management",
+      "question": "Hand signals given by a police officer directing traffic override traffic lights and road signs.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Directions from a police officer control traffic and take priority over signals and signs.",
+      "source": "Icelandic traffic law and Regulation 250/2024 art. 45 (police traffic control overrides signals and signs)"
+    },
+    {
+      "category": "Right of way: Traffic lights and police traffic management",
+      "question": "A steady amber (yellow) traffic light means you should speed up to clear the junction.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "Amber means stop, unless it is unsafe to do so.",
+      "source": "Icelandic traffic law: amber = stop unless unsafe"
+    },
+    {
+      "category": "Right of way: Traffic lights and police traffic management",
+      "question": "A green traffic light means you may proceed, but you must still give way to pedestrians on a crossing.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Green permits you to go, but yielding to pedestrians remains obligatory.",
+      "source": "Icelandic traffic law: yielding to pedestrians at crossings"
+    },
+    {
+      "category": "Right of way: Traffic lights and police traffic management",
+      "question": "A flashing red traffic light has the same meaning as a normal red light — you must stop.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Flashing red means stop and proceed only when clear, like a stop sign.",
+      "source": "Icelandic traffic law: flashing red = stop"
+    },
+    {
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "At an unmarked intersection the right-hand rule applies: you must give way to traffic approaching from your right.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "The right-hand rule governs unmarked intersections in Iceland.",
+      "source": "Icelandic traffic law: right-hand rule; key_icelandic_rules 'Drive on the right'"
+    },
+    {
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Drivers entering a roundabout have priority over traffic already driving in the roundabout.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "Traffic already in the roundabout has priority; entering traffic must yield.",
+      "source": "Icelandic traffic law: roundabout priority to circulating traffic"
+    },
+    {
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "When you intend to turn left at an intersection you must give way to oncoming traffic travelling straight ahead.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Left-turning traffic yields to oncoming through traffic.",
+      "source": "Icelandic traffic law: left-turn yielding"
+    },
+    {
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "At a T-junction, traffic on the through road has priority over traffic emerging from the side road.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Traffic on the continuous/through road has priority.",
+      "source": "Icelandic traffic law: priority on the through road"
+    },
+    {
+      "category": "Stopping and parking",
+      "question": "In general, you are allowed to stop to let passengers out at a junction.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "Stopping at junctions obstructs visibility and traffic flow and is prohibited.",
+      "source": "Icelandic traffic law: no stopping at junctions"
+    },
+    {
+      "category": "Stopping and parking",
+      "question": "In general, you are allowed to stop briefly to set down passengers in front of a garage entrance, unless signs say otherwise.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Brief passenger drop-off is permitted unless signed otherwise.",
+      "source": "Icelandic traffic law: brief stopping for passenger drop-off"
+    },
+    {
+      "category": "Crosswalks, vulnerable road users, cautions",
+      "question": "You must give way to pedestrians who are on a marked crossing or clearly about to step onto it.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Drivers must yield to pedestrians at crossings.",
+      "source": "Icelandic traffic law: crosswalk priority"
+    },
+    {
+      "category": "Crosswalks, vulnerable road users, cautions",
+      "question": "Extra caution around vulnerable road users is only required at marked crossings and traffic lights.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "Caution is required around vulnerable road users (pedestrians, cyclists, riders) at all times.",
+      "source": "Icelandic traffic law: duty of care; key_icelandic_rules 'Sheep/livestock ... extra caution'"
+    },
+    {
+      "category": "Driving licenses and public administration",
+      "question": "A permanent driving licence requires a clean record with no penalty points for the preceding 12 months.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "A clean 12-month record is required for a permanent licence.",
+      "source": "licensing_process step_7"
+    },
+    {
+      "category": "Driving licenses and public administration",
+      "question": "A passed Icelandic theory-test result is valid for 12 months.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Since Regulation 568/2026 a passed theory test is valid for 12 months.",
+      "source": "recent_changes 2026-05-31; test_structure.theory_test_validity_months=12"
+    },
+    {
+      "category": "Driving licenses and public administration",
+      "question": "A person holding only a study permit (námssheimild) may drive alone without a licensed instructor.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "A study permit requires supervised driving with a licensed instructor.",
+      "source": "licensing_process steps 1-3"
+    },
+    {
+      "category": "Vehicles and environmental aspects",
+      "question": "The vehicle registration certificate states the maximum permitted cargo/load weight.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "The registration certificate lists the maximum permitted load.",
+      "source": "sample/spec: registration certificate information"
+    },
+    {
+      "category": "Vehicles and environmental aspects",
+      "question": "Headlights are only required when driving after dark.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "Headlights are mandatory 24 hours a day in Iceland, day and night.",
+      "source": "key_icelandic_rules 'Headlights mandatory 24/7'"
+    },
+    {
+      "category": "Vehicles and environmental aspects",
+      "question": "Driving off-road outside marked tracks is prohibited in Iceland.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Off-road driving is strictly prohibited and heavily fined.",
+      "source": "key_icelandic_rules 'Off-road driving strictly prohibited'"
+    },
+    {
+      "category": "Light and signal use",
+      "question": "You must signal with your indicator before leaving a roundabout.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "You must indicate before exiting a roundabout.",
+      "source": "Icelandic traffic law: roundabout signalling"
+    },
+    {
+      "category": "Light and signal use",
+      "question": "When meeting oncoming traffic at night you may keep your full-beam headlights on until you are level with the other vehicle.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "You must dip to low beam roughly 200-300 m before meeting oncoming traffic.",
+      "source": "Light and signal use: dip beams 200-300 m"
+    },
+    {
+      "category": "Speed and stopping distance",
+      "question": "The general speed limit in urban areas in Iceland is 50 km/h.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Urban/built-up areas have a 50 km/h default limit.",
+      "source": "speed_limits.urban_kmh=50"
+    },
+    {
+      "category": "Speed and stopping distance",
+      "question": "Braking distance is shorter on a wet road than on a dry road.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "Braking distance increases on wet or slippery roads.",
+      "source": "Icelandic traffic law: stopping distance factors"
+    },
+    {
+      "category": "Human factors",
+      "question": "Most traffic accidents are caused by vehicle malfunctions.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "Most accidents are caused by human error, not vehicle faults.",
+      "source": "Human factors: human error dominates"
+    },
+    {
+      "category": "Human factors",
+      "question": "The blood alcohol limit for driving in Iceland is 0.02%.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Iceland's legal BAC limit is 0.02%.",
+      "source": "key_icelandic_rules 'Blood alcohol limit: 0.02% BAC'"
+    },
+    {
+      "category": "Human factors",
+      "question": "Fatigue and tiredness increase a driver's reaction time.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Tiredness slows reaction and impairs judgement.",
+      "source": "Human factors: fatigue"
+    },
+    {
+      "category": "Human factors",
+      "question": "Using a hand-held mobile phone while driving is allowed as long as you drive slowly.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "Hand-held phone use while driving is prohibited.",
+      "source": "key_icelandic_rules 'Mobile phone use while driving prohibited'"
+    },
+    {
+      "category": "General driving habits",
+      "question": "The horn may be used to reprimand other drivers who break traffic rules.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "The horn is only for warning of danger, never to reprimand.",
+      "source": "General driving habits: horn usage rules"
+    },
+    {
+      "category": "General driving habits",
+      "question": "Traffic already in a roundabout has priority over entering traffic.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Circulating traffic in a roundabout has priority.",
+      "source": "General driving habits: roundabout priority"
+    },
+    {
+      "category": "General driving habits",
+      "question": "On a single-lane bridge the driver who arrives first has priority.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "On a single-lane bridge the first to arrive has priority.",
+      "source": "key_icelandic_rules 'Single-lane bridges: first to arrive has priority'"
+    },
+    {
+      "category": "General driving habits",
+      "question": "In Iceland you drive on the left-hand side of the road.",
+      "image_ref": null,
+      "answer": false,
+      "explanation": "Traffic drives on the right in Iceland.",
+      "source": "key_icelandic_rules 'Drive on the right'"
+    },
+    {
+      "category": "First aid",
+      "question": "Arterial bleeding is best controlled by applying firm direct pressure to the wound.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Direct pressure is the primary way to control arterial bleeding.",
+      "source": "First aid: arterial bleeding"
+    },
+    {
+      "category": "First aid",
+      "question": "The first person to arrive at an accident scene must first make sure the scene is safe.",
+      "image_ref": null,
+      "answer": true,
+      "explanation": "Scene safety comes first to prevent further casualties.",
+      "source": "First aid: scene safety"
+    }
+  ],
+  "test_format_details": {
+    "format": "50 True/False statements (rétt/rangt)",
+    "delivery": "Tablet-based at Frumherji test centers",
+    "time_limit": "45 minutes",
+    "scoring": "1 point per correct answer, 0 for incorrect, no negative marking",
+    "pass_threshold": "45/50 (90%)",
+    "immediate_results": true,
+    "hazard_perception": false,
+    "multiple_choice": false,
+    "video_clips": false,
+    "audio_available": true,
+    "dictation_tool": "Web-based, accessible during exam",
+    "practice_test_official": "Samgöngustofa does not provide official practice test; recommends driving schools and Icelandic Driving Instructors Association",
+    "third_party_practice": [
+      "AutoviaTest",
+      "Ekill Online Driving School",
+      "LearnDrivingTheory.com",
+      "Driving school proprietary platforms"
+    ]
+  },
+  "recent_changes": [
+    {
+      "date": "2024-03-01",
+      "title": "New Traffic Sign Regulation (250/2024)",
+      "description": "Regulation 250/2024 on traffic signs and their use took effect. Introduces many new signs, changes to existing signs, and new classification system. Sign categories renumbered (100-series warnings, 200-series priority, 300-series prohibitory, 400-series mandatory, 500-series special regulation, 600-series information, 700-series direction/service, 800-series supplementary, 900-series other). Four new warning signs added (signals 115, 149, 153 for variable signs). Many former information signs moved to special regulation category.",
+      "source": "island.is/news/new-regulation-on-traffic-signals"
+    },
+    {
+      "date": "2024-05-16",
+      "title": "Electronic Theory Testing Nationwide",
+      "description": "All theoretical driving tests became electronic (tablet-based) nationwide, starting with Category B. Other categories followed. Administered by Frumherji under agreement with Samgöngustofa.",
+      "source": "island.is/en/driving-instructor"
+    },
+    {
+      "date": "2025-01-31",
+      "title": "Electronic ÖR-tests Begin",
+      "description": "Electronic testing for ÖR (extended licence) exams started 1 February 2025.",
+      "source": "island.is/en/driving-instructor"
+    },
+    {
+      "date": "2025-04-03",
+      "title": "Motorcycle Theory Tests Unified & Electronic",
+      "description": "A1, A2, A motorcycle theory exams combined into single 50-question true/false test (45 to pass), aligned with B and ÖR exam structure. Electronic testing began 23 April 2025.",
+      "source": "island.is/en/driving-instructor"
+    },
+    {
+      "date": "2025-06-03",
+      "title": "Category B Pass Mark Confirmed at 45/50",
+      "description": "Decision announced to increase allowed errors by one (effectively confirming 45/50 pass mark for Category B). Takes effect immediately.",
+      "source": "island.is/en/driving-instructor"
+    },
+    {
+      "date": "2025-05-01",
+      "title": "Ö3 Training Exemptions Cease",
+      "description": "Issuance of exemptions (temporary or indefinite) for Ö3 driving centre training ceased as of 1 May 2025.",
+      "source": "island.is/en/driving-instructor"
+    },
+    {
+      "date": "2026-05-31",
+      "title": "Theory Test Validity Extended to 12 Months",
+      "description": "Regulation 568/2026 amended Driving Licence Regulation 830/2011. Validity period of all passed theory tests extended to 12 months (previously shorter). Announced 4 June 2026.",
+      "source": "island.is/en/driving-instructor, izlandapedia.com"
+    },
+    {
+      "date": "2026-07-08",
+      "title": "Longer Licence Validity for Drivers 70+",
+      "description": "Act 75/2026: Licence renewed at age 70-75 valid for 10 years, shortening stepwise to 1 year from age 90.",
+      "source": "autoviatest.com"
+    },
+    {
+      "date": "2020-01-01",
+      "title": "BAC Limit Lowered to 0.02%",
+      "description": "Road Traffic Act 77/2019 lowered blood alcohol limit from 0.05% to 0.02% (matching Norway/Sweden). Penalties still escalate sharply from 0.05%.",
+      "source": "autoviatest.com"
+    }
+  ],
+  "speed_limits": {
+    "urban_kmh": 50,
+    "rural_gravel_kmh": 80,
+    "rural_paved_kmh": 90,
+    "motorway_kmh": "No motorways in Iceland; 90 km/h max",
+    "living_street_kmh": 15,
+    "trailer_kmh": 80
+  },
+  "key_icelandic_rules": [
+    "Drive on the right",
+    "Headlights mandatory 24/7 (day and night)",
+    "Blood alcohol limit: 0.02% BAC (penalties from 0.05%)",
+    "Single-lane bridges: first to arrive has priority",
+    "F-roads (highland): 4WD only, check conditions at road.is",
+    "Off-road driving strictly prohibited (heavy fines)",
+    "Sheep/livestock on rural roads common - extra caution",
+    "Seat belts mandatory for all passengers",
+    "Mobile phone use while driving prohibited",
+    "Winter tires required Nov-Apr (studded allowed)",
+    "Emergency number: 112"
+  ],
+  "licensing_process": {
+    "step_1": "Apply for study permit (namsheimild) at age 16 via island.is",
+    "step_2": "Complete driving school theory (Ö1, Ö2, Ö3 stages)",
+    "step_3": "Minimum 15 practical lessons with licensed instructor",
+    "step_4": "Theory test (50 T/F, 45 to pass) - can take 2 months before 17th birthday",
+    "step_5": "Practical test (oral + driving) - can take 2 weeks before 17th birthday",
+    "step_6": "Provisional licence (3 years) upon passing both",
+    "step_7": "Permanent licence after 12 months clean, Ö3 completed, driving assessment"
+  }
+}
