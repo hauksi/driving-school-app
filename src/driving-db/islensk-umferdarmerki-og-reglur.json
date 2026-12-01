@@ -1,0 +1,1600 @@
+{
+  "skjal": "Íslensk umferðarmerki og umferðarreglur",
+  "utgafa": "1.0",
+  "fjoldi": 177,
+  "faerslur": [
+    {
+      "id": "100.1",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Hættuleg beygja (til hægri)",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Svört beygjuör vísar til hægri.",
+      "merking": "Fram undan er stök beygja sem er hættuleg vegna legu vegarins eða skertrar vegsýnar.",
+      "daemi": "Krappa beygja á fjallvegi þar sem ekki sést vel fram á veginn; draga úr hraða fyrir beygjuna.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "100.2",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Hættuleg beygja (til vinstri)",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Svört beygjuör vísar til vinstri.",
+      "merking": "Sama og 100.1 en beygjan er til vinstri.",
+      "daemi": "Beygja út af þjóðvegi inn á hliðarveg til vinstri.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "102",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Hættulegar beygjur",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Krókuð ör sýnir tvo eða fleiri hlykki í röð.",
+      "merking": "Fram undan er vegarkafli með tveimur eða fleiri hættulegum beygjum í röð.",
+      "daemi": "Fjallvegur með mörgum krappum beygjum; aka hægt og sparlega.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "104",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Brött brekka",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Skilti með hallaprósentu (t.d. 8%).",
+      "merking": "Fram undan er brött brekka; hallinn kemur fram í prósentum. Upp (104.1) eða niður (104.2).",
+      "daemi": "Niður bratta brekku; nota hægri gír og dreifingu.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "106",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Vegur mjókkar",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Tvær lóðréttar línur sem dragast saman.",
+      "merking": "Vegur mjókkar verulega fram undan. 106.1 hið almenna, 106.2 frá hægri, 106.3 frá vinstri.",
+      "daemi": "Akbrautin verður aðeins ein breidd; gæta þarf hliðarbils við mótandi umferð.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "108.1",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Ósléttur vegur",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Öldótt tákn á gulum grunni.",
+      "merking": "Fram undan er vegarkafli með miklum ójöfnum í yfirborði akbrautar.",
+      "daemi": "Óslétt slitlag; draga úr hraða.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "108.2",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Holur",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Tákn með holum í vegyfirborði.",
+      "merking": "Fram undan er kafli þar sem holur hafa eða geta skyndilega myndast í bundnu slitlagi.",
+      "daemi": "Vegur sem bólgnaði í frostaköflum; hætta á skemmdum á hjólbörðum.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "109",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Hraðahindrun",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Bogi/hryggur á gulum grunni.",
+      "merking": "Fram undan er hraðahindrun á akbraut.",
+      "daemi": "Akstur um hraðahindrun í hverfi; draga úr hraða.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "110",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Vegavinna",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Maður með skóflu.",
+      "merking": "Fram undan eru framkvæmdir á eða við veg.",
+      "daemi": "Viðhaldsvinna á þjóðvegi; aka hægt fram hjá vinnusvæðinu.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "111",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Vegheflun",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Veghefill (grader).",
+      "merking": "Fram undan er unnið að viðhaldi malarvegar með veghefli.",
+      "daemi": "Malarvegur í viðhaldi; hætta á lausu grjóti.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "112",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Steinkast",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Steinar stökkva frá hjóli.",
+      "merking": "Fram undan er kafli þar sem hætta er á steinkasti.",
+      "daemi": "Nýlagður malarvegur; halda fjarlægð frá bíl á undan.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "114",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Grjóthrun og snjóflóð",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Klettur/grjót hrynur niður.",
+      "merking": "Fram undan er hætta á grjóti á vegi, grjóthruni eða snjóflóði. Stefna tákns sýnir hrunátt.",
+      "daemi": "Við kletta utan þéttbýlis; gæta að grjóti á akbraut.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "115",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Skert sýn vegna veðurs",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Þokutákn.",
+      "merking": "Fram undan er kafli þar sem líkur á skertri vegsýn vegna veðurs, svo sem þoku, eru meiri en almennt. Aðallega notað sem breytilegt merki.",
+      "daemi": "Þétt þoka yfir heiði; lækka hraða og kveikja ljós.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "116.1",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Sleipur vegur",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Bíll með skriðfar.",
+      "merking": "Fram undan er kafli þar sem sérstök hætta er á að vegur sé mjög sleipur eða háll.",
+      "daemi": "Blautt eða kalt í veðri; auka fjarlægð og aka varlega.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "116.2",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Ísing á vegi",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Snjókorn/frost.",
+      "merking": "Fram undan er kafli þar sem hætta er á óvæntri ísingu á vegi.",
+      "daemi": "Vetraraðstæður; hætta á hálku í skugga.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "117.1",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Há slitlagsbrún",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Kantur slitlags.",
+      "merking": "Há brún slitlags við vegöxl getur valdið skaða.",
+      "daemi": "Vegur þar sem slitlag er hærra en vegöxl; gæta þess að fara ekki út af.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "117.2",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Ótryggur vegkantur",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Brún sem gefur sig.",
+      "merking": "Vegkantur ber ekki þung ökutæki.",
+      "daemi": "Mjúkur vegöxl utan þéttbýlis; forðast að aka út á kanti.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "120",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Bryggjusvæði",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Bátur/bryggja.",
+      "merking": "Fram undan er bryggja, hafnarkantur eða ferjulægi.",
+      "daemi": "Akstur að ferjubryggju; hætta vegna gangandi og lausra bíla.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "122",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Jarðgöng",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Göngmunnur.",
+      "merking": "Fram undan eru jarðgöng.",
+      "daemi": "Akstur inn í göng; kveikja ljós og vera á varðbergi.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "124",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Hættuleg vegamót",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Kross með þykkri línu.",
+      "merking": "Fram undan eru hættuleg vegamót þar sem umferð frá hægri hefur forgang.",
+      "daemi": "Vegamót með skertri sýn; gæta hægri reglu.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "125",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Hættuleg vegamót þar sem umferð á vegi hefur forgang",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Kross/kvíslað tákn.",
+      "merking": "Fram undan eru vegamót þar sem umferð á vegi sem merkið stendur við hefur forgang gagnvart hliðarvegum.",
+      "daemi": "Aðalvegur með hliðarvegum; aka áfram en fylgjast með hliðarvegum.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "126",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Hringtorg",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Þrír örvar í hring.",
+      "merking": "Fram undan er hringtorg.",
+      "daemi": "Nálgast hringtorg; veita þeim sem eru í torginu forgang.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "132",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Umferðarljós",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Þrír punktar í ljósi.",
+      "merking": "Fram undan eru umferðarljós.",
+      "daemi": "Akstur að ljósastýrðum gatnamótum; búast við stöðvun.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "140",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Gangbraut",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Fótgangandi á gönguleið.",
+      "merking": "Fram undan er gangbraut.",
+      "daemi": "Göngubraut við skóla; veita gangandi forgang.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "141",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Gangandi vegfarendur",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Fótgangandi á ferð.",
+      "merking": "Fram undan má búast við umferð gangandi vegfarenda.",
+      "daemi": "Miðbær; margir gangandi yfir götuna.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "142",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Börn",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Tveir krakkar á ferð.",
+      "merking": "Fram undan má búast við börnum við veg; sérstök aðgát.",
+      "daemi": "Við leikskóla eða skóla; aka mjög varlega.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "144",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Hjólandi vegfarendur",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Hjól.",
+      "merking": "Fram undan má búast við mikilli umferð reiðhjóla og/eða léttra bifhjóla sem fara þvert yfir veg eða nota hluta akbrautar.",
+      "daemi": "Hjólastígur þverar veg; gæta hliðarbils.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "146",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Dýr",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Skissa af dýri.",
+      "merking": "Nauðsynleg sérstök aðgát vegna dýra á eða við veg. Sýnt er það dýr sem varað er við (hestar, hreindýr, fuglar, nautgripir, sauðfé, kanínur).",
+      "daemi": "Sauðfé á eða við veg á sumrin; draga úr hraða.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "148",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Tvístefnuakstur",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Tvær örvar í gagnstæðar áttir.",
+      "merking": "Umferð er í báðar áttir eftir vegi eða stíg.",
+      "daemi": "Eftir einstefnu eða aðrein; búast við mótandi umferð.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "149",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Umferðartafir",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Röð bíla.",
+      "merking": "Fram undan má vænta tafa vegna umferðar.",
+      "daemi": "Ruslatími eða stórviðburður; búast við bið.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "150",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Lágflug",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Þota.",
+      "merking": "Fram undan er svæði þar sem loftfar sem hefur sig til flugs eða lendir kann að fljúga lágt yfir veg.",
+      "daemi": "Vegur nálægt flugvelli; gæta að hávaða og athygli.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "152",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Sviptivindur",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Vindpípa/bylgja.",
+      "merking": "Fram undan er svæði þar sem miklir sviptivindar eru tíðir. Táknið sýnir ríkjandi vindátt.",
+      "daemi": "Vegur yfir opið svæði þar sem vindhviður verða; halda stíft á stýri.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "153",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Slys",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Bílar í árekstri.",
+      "merking": "Fram undan hefur orðið slys. Notað eingöngu sem breytilegt merki.",
+      "daemi": "Við slysstað; draga úr hraða og sýna aðgát.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "154",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Vélavinna",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Vinnuvél.",
+      "merking": "Fram undan má búast við umferð tengdri atvinnustarfsemi á svæði sem ekki er lokað fyrir gangandi.",
+      "daemi": "Vinnusvæði í höfn eða á athafnasvæði.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "155",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Reiðmenn",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Hestur og knapi.",
+      "merking": "Fram undan má búast við umferð reiðmanna eða að reiðstígur þveri veg.",
+      "daemi": "Reiðstígur þverar þjóðveg.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "156",
+      "flokkur": "Viðvörunarmerki",
+      "heiti": "Önnur hætta",
+      "lysing": "Þríhyrningslaga skilti með rauðum ramma, gulum grunni og svörtu tákni sem sýnir hættuna. Upphrópunarmerki (!).",
+      "merking": "Önnur hætta sem nánar er tilgreind á undirmerki.",
+      "daemi": "Sérstök hætta á staðnum; lesið undirmerkið.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "202",
+      "flokkur": "Forgangsmerki",
+      "heiti": "Biðskylda",
+      "lysing": "Öfugur þríhyrningur með rauðum ramma og hvítum grunni.",
+      "merking": "Ökumanni ber að veita umferð á vegi sem ekið er inn á eða yfir forgang.",
+      "daemi": "Inn á aðalveg úr hliðarvegi; stöðva ef þarf og veita forgang.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "204",
+      "flokkur": "Forgangsmerki",
+      "heiti": "Stöðvunarskylda",
+      "lysing": "Átthyrningur með rauðum grunni og hvítum texta (STOP).",
+      "merking": "Ökumanni ber skilyrðislaust að nema staðar og veita umferð á vegi sem ekið er inn á eða yfir forgang.",
+      "daemi": "Hættuleg vegamót með skertri sýn; stöðva alveg áður en ekið er út.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "206",
+      "flokkur": "Forgangsmerki",
+      "heiti": "Aðalbraut",
+      "lysing": "Tígull með hvítum ramma og gulum grunni.",
+      "merking": "Umferð á vegi hefur forgang gagnvart umferð af hliðarvegum.",
+      "daemi": "Ekið eftir aðalvegi; halda áfram en fylgjast með hliðarvegum.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "208",
+      "flokkur": "Forgangsmerki",
+      "heiti": "Aðalbraut endar",
+      "lysing": "Tígull með gulum grunni og svörtum ramma/rönd.",
+      "merking": "Aðalbraut endar og umferð á vegi hefur ekki lengur sérstakan forgang gagnvart hliðarvegum.",
+      "daemi": "Aðalbrautinni lýkur; gæta hægri reglu áfram.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "212",
+      "flokkur": "Forgangsmerki",
+      "heiti": "Skylt að veita umferð sem kemur á móti forgang",
+      "lysing": "Hringur með rauðum ramma, hvítum grunni og tveimur örvum (rauð/svört).",
+      "merking": "Ökumanni er skylt að veita umferð sem kemur á móti forgang, t.d. við þrengingu.",
+      "daemi": "Einbreið brú; bíða meðan mótandi bíll kemur yfir.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "214",
+      "flokkur": "Forgangsmerki",
+      "heiti": "Umferð á móti veitir forgang",
+      "lysing": "Blár ferningur með hvítum örvum.",
+      "merking": "Umferð á móti veitir þér forgang.",
+      "daemi": "Einbreið þrenging þar sem þú hefur forgang fram hjá.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "216",
+      "flokkur": "Forgangsmerki",
+      "heiti": "Fléttuakstur",
+      "lysing": "Blár ferningur með hvítu fléttutákni.",
+      "merking": "Tvær samhliða akreinar renna saman í eina; eitt ökutæki fer í senn af hvorri akrein eftir því sem við verður komið.",
+      "daemi": "Akrein sameinast í vegavinnu; skiptast á að aka inn.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "302",
+      "flokkur": "Bannmerki",
+      "heiti": "Innakstur bannaður",
+      "lysing": "Rauður hringur með hvítum láréttum röndum.",
+      "merking": "Akstur allra ökutækja inn á veg er bannaður, þar með talin reiðhjól og létt bifhjól.",
+      "daemi": "Einstefnugata; óheimilt að aka inn gagnstætt.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "306.0",
+      "flokkur": "Bannmerki",
+      "heiti": "Allur akstur bannaður",
+      "lysing": "Rauður hringur með hvítum röndum.",
+      "merking": "Akstur allra ökutækja í báðar áttir er bannaður; gangandi má teyma reiðhjól.",
+      "daemi": "Gata lokuð báðum megin.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "306.1",
+      "flokkur": "Bannmerki",
+      "heiti": "Akstur vélknúinna ökutækja bannaður",
+      "lysing": "Rauður hringur, hvítur grunnur, bíll í svörtu.",
+      "merking": "Akstur vélknúinna ökutækja er bannaður.",
+      "daemi": "Stígur eingöngu fyrir gangandi og hjólandi.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "306.5",
+      "flokkur": "Bannmerki",
+      "heiti": "Akstur vörubifreiða bannaður",
+      "lysing": "Rauður hringur með vörubíl.",
+      "merking": "Akstur vörubifreiða er bannaður.",
+      "daemi": "Þung umferð hvergi leyfð í miðbæ.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "306.6",
+      "flokkur": "Bannmerki",
+      "heiti": "Hjólreiðar bannaðar",
+      "lysing": "Rauður hringur með hjóli.",
+      "merking": "Hjólreiðar eru bannaðar.",
+      "daemi": "Göngugata þar sem ekki má hjóla.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "306.7",
+      "flokkur": "Bannmerki",
+      "heiti": "Umferð gangandi vegfarenda bönnuð",
+      "lysing": "Rauður hringur með fótgangandi.",
+      "merking": "Umferð gangandi vegfarenda er bönnuð.",
+      "daemi": "Akbraut í jarðgöngum þar sem gangandi er vísað að öðrum stíg.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "308",
+      "flokkur": "Bannmerki",
+      "heiti": "Akstur ökutækja með hættulegan farm bannaður",
+      "lysing": "Rauður hringur með 'sprengiefni'-tákni.",
+      "merking": "Akstur ökutækja með hættulegan farm, svo sem sprengiefni eða eldsneyti, er bannaður. Nánari takmörkun getur komið fram á undirmerki (ADR-flokkar).",
+      "daemi": "Jarðgöng eða miðbær þar sem flutningur hættulegs farms er bannaður.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "312",
+      "flokkur": "Bannmerki",
+      "heiti": "Takmörkuð breidd ökutækja",
+      "lysing": "Rauður hringur með tveimur lóðréttum örvum og tölustaf.",
+      "merking": "Mesta leyfilega breidd ökutækja, með eða án farms, í metrum með einum aukastaf.",
+      "daemi": "Þröng göng eða brú; breidd þín má ekki fara yfir töluna.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "314",
+      "flokkur": "Bannmerki",
+      "heiti": "Takmörkuð hæð ökutækja",
+      "lysing": "Rauður hringur með lóðréttri ör og tölustaf.",
+      "merking": "Mesta leyfilega hæð ökutækja í metrum með einum aukastaf.",
+      "daemi": "Undirgöng eða brú; hæð þín má ekki fara yfir töluna.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "315",
+      "flokkur": "Bannmerki",
+      "heiti": "Minnsta bil milli vélknúinna ökutækja",
+      "lysing": "Rauður hringur með tveimur bílum.",
+      "merking": "Minnsta leyfilega bil milli vélknúinna ökutækja sem ferðast í sömu átt, í heilum metrum.",
+      "daemi": "Jarðgöng; halda tilskildu bili.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "316",
+      "flokkur": "Bannmerki",
+      "heiti": "Takmörkuð lengd ökutækja",
+      "lysing": "Rauður hringur með láréttri ör og tölustaf.",
+      "merking": "Mesta leyfilega lengd ökutækja, þ.m.t. samtengdra ökutækja, í heilum metrum.",
+      "daemi": "Þröng beygja; langir bílar komast ekki.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "318.1",
+      "flokkur": "Bannmerki",
+      "heiti": "Takmörkuð heildarþyngd ökutækja",
+      "lysing": "Rauður hringur með tölustaf.",
+      "merking": "Mesta leyfilega heildarþyngd ökutækja í heilum tonnum; gildir um hvert ökutæki samtengdra ökutækja.",
+      "daemi": "Gamall eða veikur vegur; þungir bílar bannaðir.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "320",
+      "flokkur": "Bannmerki",
+      "heiti": "Takmarkaður ásþungi",
+      "lysing": "Rauður hringur með ás og tölustaf.",
+      "merking": "Mesta leyfilega þunga á ás með fjórum hjólum.",
+      "daemi": "Brú þar sem ásþungi er takmarkaður.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "324",
+      "flokkur": "Bannmerki",
+      "heiti": "Sérstök stöðvunarskylda",
+      "lysing": "Rauður hringur með texta neðst.",
+      "merking": "Stöðva skal ökutæki við merkið eða stöðvunarlínu, annars staðar en við vegamót; ástæðan er letruð á neðri hluta merkisins.",
+      "daemi": "Tollstöð eða vegabréfaskoðun; stöðva ætíð.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "330",
+      "flokkur": "Bannmerki",
+      "heiti": "Beygja bönnuð",
+      "lysing": "Rauður hringur með yfirstrikuðu beygjuör.",
+      "merking": "Óheimilt er að beygja í þá átt sem tilgreind er, þar með talið að snúa ökutæki við.",
+      "daemi": "Vegamót þar sem ekki má beygja til vinstri.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "332",
+      "flokkur": "Bannmerki",
+      "heiti": "U-beygja bönnuð",
+      "lysing": "Rauður hringur með yfirstrikuðu U-öri.",
+      "merking": "Óheimilt er að snúa ökutæki við á vegamótum eða við sambærilegar aðstæður.",
+      "daemi": "Gata þar sem ekki má snúa við.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "334",
+      "flokkur": "Bannmerki",
+      "heiti": "Framúrakstur bannaður",
+      "lysing": "Rauður hringur með tveimur bílum, sá vinstri rauður.",
+      "merking": "Óheimilt er að aka fram úr vélknúnum ökutækjum öðrum en tvíhjóla.",
+      "daemi": "Kafli með skertri vegsýn; bíða með framúrakstur.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "335",
+      "flokkur": "Bannmerki",
+      "heiti": "Framúrakstur vörubifreiða bannaður",
+      "lysing": "Rauður hringur með vörubíl og bíl.",
+      "merking": "Vörubifreiðum yfir 3.500 kg leyfðri heildarþyngd er óheimilt að aka fram úr vélknúnum ökutækjum öðrum en tvíhjóla.",
+      "daemi": "Hæð eða brött brekka þar sem vörubílar mega ekki fram úr.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "336",
+      "flokkur": "Bannmerki",
+      "heiti": "Bann við framúrakstri afnumið",
+      "lysing": "Hringur með gráum bílum slökktum.",
+      "merking": "Bann við framúrakstri er afnumið.",
+      "daemi": "Eftir bannkafla; heimilt að aka fram úr að nýju.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "362",
+      "flokkur": "Bannmerki",
+      "heiti": "Sérstök takmörkun hámarkshraða",
+      "lysing": "Rauður hringur með tölustaf í miðju.",
+      "merking": "Hæsti leyfilegi hraði ökutækis, hámarkshraði, í kílómetrum á klukkustund.",
+      "daemi": "Hraðaskilti 50 km/klst inni í hverfi; aka ekki hraðar.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "364",
+      "flokkur": "Bannmerki",
+      "heiti": "Sérstök takmörkun hámarkshraða afnumin",
+      "lysing": "Hringur, svört skástrik.",
+      "merking": "Sérstök takmörkun hámarkshraða er afnumin; almenn takmörkun svæðisins gildir.",
+      "daemi": "Lækkun hraða lokið; almennt hraðamark tekur við.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "370",
+      "flokkur": "Bannmerki",
+      "heiti": "Bannað að stöðva ökutæki",
+      "lysing": "Blár hringur með rauðum ramma og tveimur skálínum.",
+      "merking": "Bannað er að stöðva ökutæki þeim megin vegar sem merkið stendur, frá merkinu að næstu vegamótum, nema stöðvun sé nauðsynleg vegna annarrar umferðar.",
+      "daemi": "Við biðstöð eða á þröngum kafla; ekki má stöðva.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "372",
+      "flokkur": "Bannmerki",
+      "heiti": "Bannað að leggja ökutæki",
+      "lysing": "Blár hringur með rauðum ramma og einni skálínu.",
+      "merking": "Bannað er að leggja ökutæki þeim megin vegar sem merkið stendur, frá merkinu að næstu vegamótum.",
+      "daemi": "Gata í miðbæ; ekki má leggja í stæði.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "380",
+      "flokkur": "Bannmerki",
+      "heiti": "Afnám banna",
+      "lysing": "Hvítur hringur með svartri skálínu.",
+      "merking": "Afnemur bönn sem hafa verið sett, svo sem framúrakstursbann og lækkun hámarkshraða; afnemur ekki bann við stöðvun eða lagningu.",
+      "daemi": "Notað á framkvæmdasvæðum og við tímabundnar merkingar.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "402",
+      "flokkur": "Boðmerki",
+      "heiti": "Akstursstefnumerki",
+      "lysing": "Blár hringur með hvítri/hvítum örvum.",
+      "merking": "Ökumanni er skylt að aka í ákveðna akstursstefnu; aka í þá átt sem örin vísar.",
+      "daemi": "Vegamót þar sem einungis má beygja til hægri.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 17. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "404",
+      "flokkur": "Boðmerki",
+      "heiti": "Akbrautarmerki",
+      "lysing": "Blár hringur með tveimur skásettum hlutum.",
+      "merking": "Ökumanni ber að aka á þeirri akbraut eða þeim hluta akbrautar sem merkið vísar á.",
+      "daemi": "Vegur greinist; halda til þeirrar hliðar sem merkið sýnir.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 17. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "405",
+      "flokkur": "Boðmerki",
+      "heiti": "Akbrautarmerki (báðum megin)",
+      "lysing": "Blár hringur með ör niður sitt hvoru megin.",
+      "merking": "Ber að aka öðru hvorum megin við merkið þar sem vegur greinist í tvennt en kemur aftur saman.",
+      "daemi": "Eyja eða skilti í miðju; aka annarri hvorri hlið.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 17. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "406",
+      "flokkur": "Boðmerki",
+      "heiti": "Hringtorg",
+      "lysing": "Blár hringur með þremur hvítum örvum.",
+      "merking": "Ekið er inn á hringtorg; örvarnar sýna akstursstefnu í torginu.",
+      "daemi": "Innkeyrsla í hringtorg.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 17. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "410",
+      "flokkur": "Boðmerki",
+      "heiti": "Hjólastígur",
+      "lysing": "Blár hringur með hjóli.",
+      "merking": "Stígur er eingöngu ætlaður umferð reiðhjóla og léttra bifhjóla í flokki I.",
+      "daemi": "Sérstígur hjólandi.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 17. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "412",
+      "flokkur": "Boðmerki",
+      "heiti": "Göngustígur",
+      "lysing": "Blár hringur með fótgangandi.",
+      "merking": "Stígur er aðallega ætlaður umferð gangandi vegfarenda.",
+      "daemi": "Göngustígur meðfram vatni.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 17. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "414",
+      "flokkur": "Boðmerki",
+      "heiti": "Reiðstígur",
+      "lysing": "Blár hringur með hesti og knapa.",
+      "merking": "Stígur er sérstaklega ætlaður fyrir umferð reiðmanna á hestum.",
+      "daemi": "Reiðstígur í útjaðri borgar.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 17. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "416",
+      "flokkur": "Boðmerki",
+      "heiti": "Sameiginlegur stígur",
+      "lysing": "Blár hringur með tveimur tegundum táknmynda.",
+      "merking": "Stígur er eingöngu ætlaður þeirri umferð sem merkið sýnir; vegfarendur skulu sýna hver öðrum gagnkvæma tillitssemi.",
+      "daemi": "Gangandi og hjólandi deila stíg.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 17. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "418",
+      "flokkur": "Boðmerki",
+      "heiti": "Aðgreindir stígar",
+      "lysing": "Blár hringur með tveimur röðum tákna.",
+      "merking": "Tveir samhliða stígar aðgreindir með merkingu, hæðarmun eða eyju; staðsetning tákna sýnir hvor stígur er ætlaður hvorri tegund umferðar.",
+      "daemi": "Hjólastígur öðrum megin, göngustígur hinum.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 17. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "455",
+      "flokkur": "Boðmerki",
+      "heiti": "Lágmarkshraði",
+      "lysing": "Blár hringur með tölustaf.",
+      "merking": "Lágmarkshraði á viðkomandi akrein í kílómetrum á klukkustund; notað á akreinamerki.",
+      "daemi": "Hraðbraut þar sem hægfara umferð er óheimil á akrein.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 17. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "500",
+      "flokkur": "Sérreglumerki",
+      "heiti": "Akreinamerki",
+      "lysing": "Blár ferhyrningur með hvítum örvum sem sýna akreinar.",
+      "merking": "Sýna akreinar og heimila notkun þeirra, þ.m.t. í hvaða átt má aka, hvar akrein sameinast og hvar akreinar skiljast. Óheimilt er að nota akrein í aðra stefnu en gefin er til kynna.",
+      "daemi": "Vegamót með mörgum akreinum; veldu réttu akreinina í tíma.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "508",
+      "flokkur": "Sérreglumerki",
+      "heiti": "Rein hópbifreiða í almenningsakstri",
+      "lysing": "Blár ferhyrningur með 'BUS'.",
+      "merking": "Akrein er einungis ætluð hópbifreiðum í almenningsakstri.",
+      "daemi": "Strætisvagnarein í miðbæ.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "512",
+      "flokkur": "Sérreglumerki",
+      "heiti": "Biðstöð hópbifreiða í almenningsakstri",
+      "lysing": "Blár ferhyrningur með strætótákni.",
+      "merking": "Biðstöð sem eingöngu er ætluð hópbifreiðum í almenningsakstri.",
+      "daemi": "Strætisvagnastopp.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "514",
+      "flokkur": "Sérreglumerki",
+      "heiti": "Biðstæði leigubifreiða",
+      "lysing": "Blár ferhyrningur með 'TAXI'.",
+      "merking": "Biðstæði ætlað leigubifreiðum.",
+      "daemi": "Leigubílastopp við flugstöð.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "516",
+      "flokkur": "Sérreglumerki",
+      "heiti": "Gangbraut",
+      "lysing": "Blár ferningur með fótgangandi á gönguleið.",
+      "merking": "Gangbraut ætluð gangandi vegfarendum til að komast yfir akbraut. Ávallt skal nota hana ásamt yfirborðsmerkingu 1024.",
+      "daemi": "Gangbraut yfir akbraut.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "521",
+      "flokkur": "Sérreglumerki",
+      "heiti": "Hjólarein",
+      "lysing": "Blár ferhyrningur með hjóli.",
+      "merking": "Akrein eingöngu ætluð reiðhjólum og léttum bifhjólum í flokki I.",
+      "daemi": "Hjólarein meðfram götu.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "526",
+      "flokkur": "Sérreglumerki",
+      "heiti": "Einstefna",
+      "lysing": "Blár ferhyrningur með hvítri ör.",
+      "merking": "Einstefnuakstur á vegi í þá átt sem örin vísar.",
+      "daemi": "Einstefnugata í miðbæ.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "540",
+      "flokkur": "Sérreglumerki",
+      "heiti": "Vistgata",
+      "lysing": "Blár ferhyrningur með húsi og barni.",
+      "merking": "Ekið er inn á svæði þar sem ákvæði umferðarlaga um vistgötu gilda; aka hægt (að hámarki 15 km/klst.) og víkja fyrir gangandi.",
+      "daemi": "Íbúðahverfi þar sem börn leika sér.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "544",
+      "flokkur": "Sérreglumerki",
+      "heiti": "Þéttbýli",
+      "lysing": "Blár ferningur með nafni staðar.",
+      "merking": "Ekið er inn á svæði þar sem ákvæði umferðarlaga um þéttbýli gilda; almennur hámarkshraði er 50 km/klst.",
+      "daemi": "Innkeyrsla í bæ eða þorp.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "548",
+      "flokkur": "Sérreglumerki",
+      "heiti": "Göngugata",
+      "lysing": "Blár ferhyrningur með gangandi fólki.",
+      "merking": "Ekið er inn á svæði þar sem ákvæði umferðarlaga um göngugötu gilda; umferð vélknúinna ökutækja er almennt óheimil og hámarkshraði 10 km/klst. þar sem hún er heimil.",
+      "daemi": "Aðalverslunargata lokuð bílum.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "552.1",
+      "flokkur": "Sérreglumerki",
+      "heiti": "Bifreiðastæði",
+      "lysing": "Blár ferhyrningur með 'P'.",
+      "merking": "Bifreiðastæði; heimilt að leggja nema annað sé tekið fram.",
+      "daemi": "Almennt bílastæði við verslun.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "554",
+      "flokkur": "Sérreglumerki",
+      "heiti": "Bifreiðastæði fyrir hreyfihamlaða",
+      "lysing": "Blár ferningur með hjólastóli.",
+      "merking": "Stæði eingöngu ætlað handhöfum stæðiskorts fyrir hreyfihamlaða.",
+      "daemi": "Bílastæði við inngang; aðeins með kort.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "555",
+      "flokkur": "Sérreglumerki",
+      "heiti": "Neyðarútskot",
+      "lysing": "Blár ferningur með 'SOS' eða bráðatákni.",
+      "merking": "Útskot á vegi eða í jarðgöngum eingöngu ætlað neyðarnotkun.",
+      "daemi": "Bíll sem bilar í göngum; nota neyðarútskot.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "562",
+      "flokkur": "Sérreglumerki",
+      "heiti": "Mörk svæðis með sérstaka takmörkun hámarkshraða",
+      "lysing": "Blár ferningur með tölustaf.",
+      "merking": "Ekið er inn á svæði þar sem sérstök takmörkun hámarkshraða gildir.",
+      "daemi": "Hverfi með 30 km/klst. hámarkshraða.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "650",
+      "flokkur": "Upplýsingamerki",
+      "heiti": "Upplýsingatafla",
+      "lysing": "Blá tafla með texta eða myndum.",
+      "merking": "Tafla með stuttum texta eða myndum veitir mikilvægar upplýsingar sem ekki er hægt að gefa með öðrum merkjum.",
+      "daemi": "Upplýsingar um þjónustu, vegakerfi eða fjarlægðir á svæðinu.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 21. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "652.7",
+      "flokkur": "Upplýsingamerki",
+      "heiti": "Botngata",
+      "lysing": "Blár ferningur með 'T'.",
+      "merking": "Vegur er lokaður á öðrum enda og liggur ekki í gegn.",
+      "daemi": "Húsgata sem endar; engin leið í gegn.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 21. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "655.61",
+      "flokkur": "Upplýsingamerki",
+      "heiti": "Löggæslumyndavél",
+      "lysing": "Myndavéltákn.",
+      "merking": "Fyrir framan er sjálfvirk hraðamyndavél sem getur myndað umferðarlagabrot.",
+      "daemi": "Hraðamyndavél við þjóðveg.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 21. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "655.62",
+      "flokkur": "Upplýsingamerki",
+      "heiti": "Meðalhraðaeftirlit",
+      "lysing": "Myndavélatákn á kafla.",
+      "merking": "Kafli þar sem sjálfvirkar myndavélar mæla meðalhraða ökutækis.",
+      "daemi": "Löng jarðgöng með meðalhraðaeftirliti.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 21. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "656",
+      "flokkur": "Upplýsingamerki",
+      "heiti": "Hámarkshraðaupplýsingar",
+      "lysing": "Blá tafla með tölustöfum.",
+      "merking": "Upplýsingar um almenn lögboðin hraðamörk við mismunandi aðstæður.",
+      "daemi": "Upplýsingatafla við landamæri.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 21. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "658",
+      "flokkur": "Upplýsingamerki",
+      "heiti": "Leiðbeinandi leið fyrir tegund umferðar",
+      "lysing": "Blár ferningur með tákni.",
+      "merking": "Leiðbeinandi leið fyrir þá tegund umferðar sem sýnd er; önnur umferð er heimil nema hún sé sérstaklega bönnuð.",
+      "daemi": "Leiðbeinandi leið fyrir vörubíla um bæ.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 21. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "659",
+      "flokkur": "Upplýsingamerki",
+      "heiti": "Rafræn gjaldtaka",
+      "lysing": "Blár ferningur með gjaldtökutákni.",
+      "merking": "Ekið er inn á veg eða svæði þar sem gjald er innheimt rafrænt.",
+      "daemi": "Gjaldskyld göng eða brú.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 21. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "660",
+      "flokkur": "Upplýsingamerki",
+      "heiti": "Neyðarútgangur",
+      "lysing": "Grænn ferningur með útgangi.",
+      "merking": "Neyðarútgangur, eða stefna og fjarlægð að honum, í jarðgöngum.",
+      "daemi": "Hvernig komast út úr göngum í neyð.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 21. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "662",
+      "flokkur": "Upplýsingamerki",
+      "heiti": "Vatnsverndarsvæði",
+      "lysing": "Blár ferningur með vatnstákni.",
+      "merking": "Ekið er inn á vatnsverndarsvæði þar sem ökutæki með vatnsspillandi farm skulu sýna sérstaka varúð.",
+      "daemi": "Við vatnsból borgar.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 21. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "701",
+      "flokkur": "Vegvísar og þjónustumerki",
+      "heiti": "Töfluleiðamerki",
+      "lysing": "Stór ferhyrnd tafla með valmöguleikum.",
+      "merking": "Sýnir val á leiðum við vegamót sem er fram undan, áður en komið er að þeim.",
+      "daemi": "Yfirlit yfir akreinar og áfangastaði fyrir stórvegamót.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 23.-25. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "711",
+      "flokkur": "Vegvísar og þjónustumerki",
+      "heiti": "Töfluvegvísir",
+      "lysing": "Gul tafla með ör og staðarheitum.",
+      "merking": "Vísar á áfangastaði í hverja akstursátt og stendur við eða við vegamót.",
+      "daemi": "Vegvísir með fjarlægðum að bæ.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 23.-25. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "713",
+      "flokkur": "Vegvísar og þjónustumerki",
+      "heiti": "Vegvísir",
+      "lysing": "Gul örtafla með staðarheiti.",
+      "merking": "Vísar á áfangastað í þá átt sem sýnd er og stendur við vegamót.",
+      "daemi": "Ör inn á hliðarveg með nafni bæjar.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 23.-25. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "714",
+      "flokkur": "Vegvísar og þjónustumerki",
+      "heiti": "Staðarvísir",
+      "lysing": "Gul tafla með nafni staðar.",
+      "merking": "Vísar á tiltekinn stað, svo sem bóndabæ, og stendur við vegamót.",
+      "daemi": "Vísir að einstökum bæ.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 23.-25. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "723",
+      "flokkur": "Vegvísar og þjónustumerki",
+      "heiti": "Vegnúmer og tákn",
+      "lysing": "Tákn með vegnúmeri.",
+      "merking": "Vegnúmer og táknmyndir, aðallega notað á vegvísum og upplýsingaskiltum.",
+      "daemi": "Vegnúmer 1 á hringvegi.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 23.-25. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "725",
+      "flokkur": "Vegvísar og þjónustumerki",
+      "heiti": "Fjarlægðartafla",
+      "lysing": "Gul tafla með staðarheitum og km.",
+      "merking": "Fjarlægðir að áfangastöðum.",
+      "daemi": "Fjarlægð í næstu bæi.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 23.-25. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "727",
+      "flokkur": "Vegvísar og þjónustumerki",
+      "heiti": "Sveitarfélagsmerki",
+      "lysing": "Blá tafla með nafni og merki sveitarfélags.",
+      "merking": "Yfirferð yfir stjórnsýslumörk; taflan sýnir nafn og merki sveitarfélagsins.",
+      "daemi": "Inn í nýtt sveitarfélag.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 23.-25. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "728",
+      "flokkur": "Vegvísar og þjónustumerki",
+      "heiti": "Staðartafla",
+      "lysing": "Tafla með nafni svæðis.",
+      "merking": "Áhugaverður staður eða mörk svæðis, svo sem friðlands eða þjóðgarðs.",
+      "daemi": "Mörk þjóðgarðs.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 23.-25. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "729.2",
+      "flokkur": "Vegvísar og þjónustumerki",
+      "heiti": "Staðarmerki",
+      "lysing": "Tafla með staðarheiti.",
+      "merking": "Nafn staðar eða staðarheitis.",
+      "daemi": "Bærinn nálgast.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 23.-25. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "760",
+      "flokkur": "Vegvísar og þjónustumerki",
+      "heiti": "Þjónustumerki neyðarþjónustu",
+      "lysing": "Hvítur ferningur með bláum ramma og tákni.",
+      "merking": "Vísar á neyðarþjónustu: 760.1 skyndihjálp, 760.2 heilsugæslu, 760.3 apótek, 760.4 lögreglu, 760.5 neyðarsíma, 760.6 slökkvitæki, 760.7 neyðarskýli.",
+      "daemi": "Tákn sýnir að apótek sé á næstu götu.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 23.-25. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "762",
+      "flokkur": "Vegvísar og þjónustumerki",
+      "heiti": "Þjónustumerki umferðar og samgangna",
+      "lysing": "Hvítur ferningur með tákni.",
+      "merking": "Vísar á þjónustu tengda samgöngum: miðbæ, útvarp, verkstæði, bensínstöð, hleðslustöð, flugvöll, ferju, höfn, iðnaðarsvæði o.fl.",
+      "daemi": "Tákn sýnir bensínstöð fram undan.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 23.-25. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "802",
+      "flokkur": "Undirmerki",
+      "heiti": "Fjarlægð",
+      "lysing": "Hvítur ferhyrningur með tölustaf.",
+      "merking": "Sýnir hversu langt er að þeim stað sem aðalmerkið á við.",
+      "daemi": "Skilti 202 með '300 m'.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 27. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "804",
+      "flokkur": "Undirmerki",
+      "heiti": "Lengd gildissvæðis",
+      "lysing": "Hvítur ferhyrningur.",
+      "merking": "Sýnir hversu langt gildissvæði aðalmerkis nær.",
+      "daemi": "Bannmerki með '2 km'.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 27. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "806",
+      "flokkur": "Undirmerki",
+      "heiti": "Gildistími",
+      "lysing": "Hvítur ferhyrningur með klukku/dögum.",
+      "merking": "Sýnir á hvaða tíma eða dögum aðalmerkið gildir.",
+      "daemi": "Bílastæðabann á vissum tímum.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 27. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "807",
+      "flokkur": "Undirmerki",
+      "heiti": "Táknmynd tegundar umferðar",
+      "lysing": "Ferhyrningur með tákni tegundar.",
+      "merking": "Táknmynd sem sýnir til hvaða tegundar umferðar aðalmerkið á við (t.d. fólksbifreið, vörubifreið, reiðhjól, gangandi).",
+      "daemi": "Merki sem á við vörubifreiðar yfir vissri þyngd.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 27. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "808",
+      "flokkur": "Undirmerki",
+      "heiti": "Texti",
+      "lysing": "Hvítur ferhyrningur með texta.",
+      "merking": "Skilgreinir gildissvið, undanþágu eða skýringu á aðalmerki.",
+      "daemi": "Undirmerki með skýringartexta.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 27. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "812",
+      "flokkur": "Undirmerki",
+      "heiti": "Leiðbeinandi hámarkshraði",
+      "lysing": "Hvítur ferhyrningur með tölustaf.",
+      "merking": "Ráðlagður hámarkshraði á þeim kafla sem merkið á við.",
+      "daemi": "Ráðlögð 60 km/klst. á kaflanum.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 27. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "824",
+      "flokkur": "Undirmerki",
+      "heiti": "Stöðvunarskylda fram undan",
+      "lysing": "Hvítur ferhyrningur með 'STOP'.",
+      "merking": "Notað með merki 202 til að vara við stöðvunarskyldu (merki 204) fram undan.",
+      "daemi": "Við undirbúning vegamóta með stöðvunarskyldu.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 27. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "844.2",
+      "flokkur": "Undirmerki",
+      "heiti": "Illfær vegur (4WD)",
+      "lysing": "Hvítur ferhyrningur með jeppa.",
+      "merking": "Leið sem fólksbílar komast ekki um en hærri fjórhjóladrifnir bílar.",
+      "daemi": "Fjallvegur fyrir jeppa.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 27. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "848.3",
+      "flokkur": "Undirmerki",
+      "heiti": "Snjór á vegi",
+      "lysing": "Hvítur ferhyrningur með snjótákni.",
+      "merking": "Leið þar sem vænta má ófærðar og er mögulega einungis fær stærri eða sérútbúnum jeppum.",
+      "daemi": "Hálendi á vetri.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 27. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "854.2",
+      "flokkur": "Undirmerki",
+      "heiti": "Einbreið brú",
+      "lysing": "Hvítur ferhyrningur með brú.",
+      "merking": "Fram undan er einbreið brú.",
+      "daemi": "Bíða þarf meðan mótandi bíll kemur yfir brúna.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 27. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "902",
+      "flokkur": "Önnur merki",
+      "heiti": "Þverslá",
+      "lysing": "Slá með svörtum og gulum skástrikum við vegarbrún.",
+      "merking": "Gefur til kynna enda vegar sem kann að vera óljós. Skástrikin mynda örvar sem sýna akstursstefnu.",
+      "daemi": "Vegur endar við girðingu.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 29. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "906",
+      "flokkur": "Önnur merki",
+      "heiti": "Gátskjöldur",
+      "lysing": "Skjöldur með skástrikum sem vísa niður.",
+      "merking": "Gátskjöldur (gate board) vekur athygli á þrengingu akbrautar.",
+      "daemi": "Skjöldur við vegþrengingu.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 29. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "908",
+      "flokkur": "Önnur merki",
+      "heiti": "Hindrunarslá",
+      "lysing": "Rauð/hvít slá.",
+      "merking": "Hindrun sem sýnir að vegur sé lokaður umferð.",
+      "daemi": "Vegloka vegna framkvæmda.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 29. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "913",
+      "flokkur": "Önnur merki",
+      "heiti": "Gátstaur",
+      "lysing": "Staurar sitt hvoru megin akbrautar.",
+      "merking": "Staurar sem merkja hraðahindrun.",
+      "daemi": "Hraðahindrun í hverfi.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 29. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "920",
+      "flokkur": "Önnur merki",
+      "heiti": "Vegstika",
+      "lysing": "Staur með endurskini.",
+      "merking": "Stikur sem merkja vegkant og auka sýnileika (920.1 vegur, 920.2 göng, 920.3 snjóstika).",
+      "daemi": "Endurskini á vegkanti í myrkri.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 29. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1000",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Brotin lína",
+      "lysing": "Brotin mið- eða deililína, stuttar línur og löng bil (1:3), hvít.",
+      "merking": "Skilur á milli akreina og merkir að aka megi yfir hana enda sé gætt varúðar.",
+      "daemi": "Á mjóum vegi þar sem framúrakstur er heimill að gættri varúð.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1002",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Hálfbrotin lína (varúðarlína)",
+      "lysing": "Hálfbrotin lína, langar línur og stutt bil (3:1).",
+      "merking": "Skilur á milli akreina og merkir að sýn fram á við sé of stutt fyrir hefðbundinn framúrakstur eða að aðrar hættur geri það að verkum að varhugavert sé að aka yfir hana.",
+      "daemi": "Nálgast vegamót eða beygju; ekki aka yfir nema í fyllstu varúð.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1004",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Óbrotin lína",
+      "lysing": "Óbrotin mið- eða deililína, hvít.",
+      "merking": "Skilur á milli akreina og merkir að óheimilt og hættulegt sé að aka yfir hana (frávik: 25. gr. umferðarlaga).",
+      "daemi": "Beygja eða blindhæð; bannað að aka yfir miðlínu til framúraksturs.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1006",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Tvöföld miðlína",
+      "lysing": "Tvær línur samhliða (brotnar/óbrotnar í ýmsum samsetningum).",
+      "merking": "Tvöfaldar miðlínur skilja á milli akreina; gilda sömu reglur um hvora línu og einstakar línur (brotin/óbrotin).",
+      "daemi": "Fjögurra akreina vegur með tvöfaldri miðlínu.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1010",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Stýrilína",
+      "lysing": "Lína með jöfnum línum og bilum (1:1), hvít.",
+      "merking": "Afmarkar akstursleið umferðar sem beygir á vegamótum eða þar sem önnur sérstök ástæða þykir til.",
+      "daemi": "Leiðbeinandi lína í gegnum flókin vegamót.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1012.1",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Brotin kantlína",
+      "lysing": "Brotin lína við brún akbrautar, hvít.",
+      "merking": "Markar brún akbrautar á mjóum vegi sem ekki er markaður með miðlínu eða þar sem ekki er brýn þörf á óbrotinni kantlínu.",
+      "daemi": "Vegur með bundnu slitlagi undir 5,5 m breidd.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1012.2",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Óbrotin kantlína",
+      "lysing": "Óbrotin lína við brún akbrautar, hvít.",
+      "merking": "Markar þann hluta akbrautar sem ætlaður er ökutækjum; óheimilt er að aka yfir hana nema brýna nauðsyn beri til enda sé gætt fyllstu varúðar.",
+      "daemi": "Vegur með vegöxl; halda bílnum innan línunnar.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1013.1",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Gul brotin kantlína",
+      "lysing": "Gul brotin lína við brún akbrautar.",
+      "merking": "Merkir að þar sé óheimilt að leggja ökutæki. Heimilt er að aka yfir gula brotna kantlínu enda sé gætt fyllstu varúðar.",
+      "daemi": "Til að afmarka lagningarbann með merki 372.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1013.2",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Gul óbrotin kantlína",
+      "lysing": "Gul óbrotin lína við brún akbrautar.",
+      "merking": "Merkir að þar sé óheimilt að stöðva eða leggja ökutæki. Óheimilt er að aka yfir hana nema nauðsyn beri til enda sé gætt fyllstu varúðar.",
+      "daemi": "Til að afmarka stöðvunarbann með merki 370.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1014",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Bannsvæði",
+      "lysing": "Svæði afmarkað með óbrotnum línum og skálínum (45°), hvít.",
+      "merking": "Svæði á vegi þar sem öll umferð ökutækja er bönnuð.",
+      "daemi": "Aðdragandi hindrunar eða beygjureinar; ekki aka inn á svæðið.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1020",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Stöðvunarlína",
+      "lysing": "Óbrotin lína þvert á akbraut, 300–600 mm breið.",
+      "merking": "Merkir að skylt er að stöðva áður en komið er að línunni, enda sé það gefið til kynna með merki 204 eða umferðarljósum.",
+      "daemi": "Við ljósastýrð vegamót; stöðva við línuna á rauðu/gulu.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1021",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Hjólabox",
+      "lysing": "Svæði framan við stöðvunarlínu með hjólatákni.",
+      "merking": "Hjólreiðamenn geta tekið sér stöðu á rauðu ljósi svo þeir séu betur sýnilegir annarri umferð.",
+      "daemi": "Ljósastýrð vegamót með hjólarein.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1022",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Biðskyldumerking",
+      "lysing": "Röð þríhyrninga þvert á akbraut.",
+      "merking": "Merkir að ökumanni beri að veita öðrum vegfarendum forgang; notuð með merki 202.",
+      "daemi": "Við biðskyldu á malarvegi eða bundnu slitlagi.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1024",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Gangbrautarmerking",
+      "lysing": "Samhliða rendur (zebra) eða tvær óbrotnar línur, hvítar.",
+      "merking": "Merkir að gangandi vegfarandi hefur forgang yfir akbraut nema annað sé gefið til kynna með umferðarljósum.",
+      "daemi": "Gangbraut við skóla eða verslun.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1026",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Hjólaþverun",
+      "lysing": "Tvær brotnar línur þvert yfir akbraut.",
+      "merking": "Merking yfir akbraut í framhaldi af hjólarein eða hjólastíg þar sem umferð er stýrt með umferðarljósum eða forgangsmerkjum.",
+      "daemi": "Hjólastígur þverar götuna við ljós.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1027.1",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Hraðahindrun (merking)",
+      "lysing": "Tvær raðir brotinna lína eða þríhyrningar (1027.11/1027.12).",
+      "merking": "Merking sem sýnir hraðahindrun á akbraut.",
+      "daemi": "Merking yfir hraðahindrun í hverfi.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1027.2",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Hvinrönd",
+      "lysing": "Upphleyptar þverrendur (4–6 mm) á akbraut.",
+      "merking": "Hljóðframkallandi merking sem veitir vegfaranda viðvörun, t.d. um lækkun hámarkshraða.",
+      "daemi": "Við aðkomu að þéttbýli eða þar sem malbik endar.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1034.1",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Stefnuör",
+      "lysing": "Hvít ör á akrein.",
+      "merking": "Gefur til kynna að akreinina eigi að nota til aksturs í þá átt sem örin vísar; skásett píla merkir að akrein endar.",
+      "daemi": "Fyrir framan vegamót með mörgum akreinum.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1034.2",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Akreinaör",
+      "lysing": "Hvít ör á ská á akrein.",
+      "merking": "Akreinaör sem vísar til hliðar gefur til kynna að viðkomandi akrein endar.",
+      "daemi": "Akrein sameinast annarri.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1035",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Hjólavísir",
+      "lysing": "Hjólatákn á vegi.",
+      "merking": "Gefur til kynna hjólaleið þar sem ekki eru sérstakir innviðir fyrir umferð hjólandi vegfarenda.",
+      "daemi": "Hjólaleið merkt á rólegri götum.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "1054",
+      "flokkur": "Yfirborðsmerkingar",
+      "heiti": "Áletrun fyrir hámarkshraða",
+      "lysing": "Tölustafur letraður á akbraut.",
+      "merking": "Áletrun sem sýnir hámarkshraða á vegyfirborði til að vekja athygli á hraðamarki.",
+      "daemi": "„50“ málað á veginn við aðkomu að hverfi.",
+      "heimild": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "REG-01",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Hægri regla",
+      "lysing": "Almenn forgangsregla á vegamótum margra vega.",
+      "merking": "Þar sem vegir skerast skal sá sem hefur hinn sér á hægri hönd veita honum forgang, nema annað leiði af sérreglum (t.d. umferðarljósum eða merkjum).",
+      "daemi": "Tveir bílar koma samtímis að jafnréttháum gatnamótum; sá vinstri veitir hinum forgang.",
+      "heimild": "Umferðarlög nr. 77/2019, 4. mgr. 26. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-02",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Vinstri beygja á vegamótum",
+      "lysing": "Gagnstæðum bílum sem báðir beygja til vinstri.",
+      "merking": "Tveir ökumenn sem koma úr gagnstæðum áttum og ætla báðir að beygja til vinstri skulu aka vinstra megin hvor fram hjá öðrum þegar þeir mætast, ef það er unnt án hættu eða óþæginda.",
+      "daemi": "Mætast á gatnamótum og báðir beygja til vinstri samtímis.",
+      "heimild": "Umferðarlög nr. 77/2019, 3. mgr. 19. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-03",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Hringtorg – forgangur",
+      "lysing": "Umferð í hringtorgi hefur forgang.",
+      "merking": "Ökumaður sem ekur að hringtorgi skal veita þeim sem eru í torginu forgang. Í hringtorgi með tveimur akreinum skal velja hægri akrein (ytri hring) ætli maður að aka út á fyrstu gatnamótum; sá á ytri hring veitir þeim á innri hring forgang út úr torginu.",
+      "daemi": "Innkeyrsla í hringtorg; veitt forgang fyrir bílum sem þegar eru í torginu.",
+      "heimild": "Umferðarlög nr. 77/2019, 6. mgr. 19. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-04",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Hraðamörk í þéttbýli – 50 km/klst.",
+      "lysing": "Almenn hraðatakmörkun.",
+      "merking": "Í þéttbýli má hámarksökuhraði ekki vera meiri en 50 km/klst., nema sérstakar ástæður mæli með hærri hraða og umferðarmerki gefi það til kynna.",
+      "daemi": "Akstur um íbúðahverfi þar sem ekkert sérstakt hraðaskilti er.",
+      "heimild": "Umferðarlög nr. 77/2019, 2. mgr. 37. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-05",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Hraðamörk utan þéttbýlis á malarvegi – 80 km/klst.",
+      "lysing": "Almenn hraðatakmörkun.",
+      "merking": "Utan þéttbýlis má hámarksökuhraði ekki vera meiri en 80 km/klst. á vegum með malarslitlagi, nema merki gefi annað til kynna.",
+      "daemi": "Malarvegur á landsbyggðinni.",
+      "heimild": "Umferðarlög nr. 77/2019, 3. mgr. 37. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-06",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Hraðamörk utan þéttbýlis á bundnu slitlagi – 90 km/klst.",
+      "lysing": "Almenn hraðatakmörkun.",
+      "merking": "Utan þéttbýlis má hámarksökuhraði ekki vera meiri en 90 km/klst. á vegum með bundnu slitlagi, nema merki gefi annað til kynna.",
+      "daemi": "Malbikaður þjóðvegur utan bæjar.",
+      "heimild": "Umferðarlög nr. 77/2019, 3. mgr. 37. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-07",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Hraðamörk – allt að 110 km/klst.",
+      "lysing": "Hærri hraðamörk á aðgreindum vegum.",
+      "merking": "Ákveða má hærri hraðamörk, þó ekki hærri en 110 km/klst., ef akstursstefnur eru aðgreindar og aðstæður leyfa.",
+      "daemi": "Aðgreindur hraðvegur með 110 km/klst. merki.",
+      "heimild": "Umferðarlög nr. 77/2019, 4. mgr. 37. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-08",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Vistgata – 15 km/klst.",
+      "lysing": "Sérstök hraðatakmörkun á vistgötu.",
+      "merking": "Um vistgötu ber að aka hægt og eigi hraðar en 15 km/klst. Heimilt er að dvelja og vera að leik þar, og ökumaður skal sýna gangandi vegfaranda sérstaka tillitssemi og víkja fyrir honum.",
+      "daemi": "Akstur um vistgötu í íbúðahverfi þar sem börn leika sér.",
+      "heimild": "Umferðarlög nr. 77/2019, 9. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-09",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Göngugata – 10 km/klst.",
+      "lysing": "Sérstök hraðatakmörkun á göngugötu.",
+      "merking": "Umferð vélknúinna ökutækja um göngugötu er almennt óheimil (með undanþágum). Þar sem akstur er heimill má aldrei aka hraðar en 10 km/klst. og ber að víkja fyrir gangandi.",
+      "daemi": "Vörubíll sem losar vörur á göngugötu á skilgreindum tíma.",
+      "heimild": "Umferðarlög nr. 77/2019, 10. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-10",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Hraði á afmörkuðum bifreiðastæðum – 15 km/klst.",
+      "lysing": "Sérstök hraðatakmörkun.",
+      "merking": "Á afmörkuðum bifreiðastæðum (t.d. bílastæðahúsum og stórum stæðum) skal hámarksökuhraði vera 15 km/klst.",
+      "daemi": "Akstur um bílastæðahús.",
+      "heimild": "Umferðarlög nr. 77/2019, 6. mgr. 37. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-11",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Ökuhraði miðaður við aðstæður",
+      "lysing": "Almenn skylda til hófs.",
+      "merking": "Ökuhraði skal jafnan miðaður við aðstæður með sérstöku tilliti til öryggis annarra: gerð og ástand vegar, veður, birtu, ástand ökutækis og umferðaraðstæður. Aka skal nægilega hægt m.a. við vegamót, gangbrautir, blindhæðir, við skólabifreið og nálægt gangandi og hjólandi.",
+      "daemi": "Blautt og hálft veður; lækka hraða þótt hraðamark leyfi meira.",
+      "heimild": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-12",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Hraði nálægt skólum og börnum",
+      "lysing": "Sérstök aðgát við börn.",
+      "merking": "Veghaldari skal í samráði við skólayfirvöld og lögreglu gera ráðstafanir til að vernda börn á leið til og frá skóla, og sérstök skylda hvílir á ökumanni að aka nægilega hægt nálægt gangandi vegfara, einkum ef barn er á ferð. Við skóla setja sveitarfélög gjarnan sérstök lægri hraðamörk (t.d. 30 km/klst.).",
+      "daemi": "Akstur fram hjá skóla á skólatíma; aka mjög varlega og fylgjast með börnum.",
+      "heimild": "Umferðarlög nr. 77/2019, 4. mgr. 4. gr. og k-lið 2. mgr. 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-13",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Öryggisbelti",
+      "lysing": "Skylda að nota öryggisbelti.",
+      "merking": "Hver sá sem situr í sæti bifreiðar sem búið er öryggisbelti skal nota beltið þegar bifreiðin er á ferð.",
+      "daemi": "Öll sæti í bíl; bæði fram og aftur.",
+      "heimild": "Umferðarlög nr. 77/2019, 1. mgr. 77. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-14",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Barnabílstóll – börn yngri en 135 cm",
+      "lysing": "Sérstakur öryggisbúnaður barna.",
+      "merking": "Ökumaður skal sjá um að barn undir 135 cm á hæð noti viðurkenndan barnabílstól, beltispúða eða annan sérstakan öryggis- og verndarbúnað sem hæfir stærð þess.",
+      "daemi": "Barn á leikskólaaldri í bíl; nota skal barnabílstól.",
+      "heimild": "Umferðarlög nr. 77/2019, 77. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-15",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Áfengismörk – 0,20‰",
+      "lysing": "Bann við akstri undir áhrifum áfengis.",
+      "merking": "Enginn má stjórna vélknúnu ökutæki undir áhrifum áfengis. Ef vínandamagn í blóði nemur 0,20‰ (0,1 mg í lítra útöndunarlofts) eða meira telst ökumaður ekki geta stjórnað ökutækinu örugglega. Neyta má hvorki áfengis né annarra örvandi/deyfandi efna við stjórn ökutækis.",
+      "daemi": "Einn drykkur getur valdið því að ökumaður er yfir mörkum; best er að aka ekki eftir neina neyslu.",
+      "heimild": "Umferðarlög nr. 77/2019, 48. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-16",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Bann við farsíma án handfrjáls búnaðar",
+      "lysing": "Truflun við akstur.",
+      "merking": "Stjórnanda ökutækis er við akstur óheimilt að nota farsíma, snjalltæki eða önnur raftæki sem truflað geta aksturinn, án handfrjáls búnaðar.",
+      "daemi": "Símtal í akstri; nota skal handfrjálsan búnað eða stoppa.",
+      "heimild": "Umferðarlög nr. 77/2019, 57. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-17",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Lágmarksaldur til að stjórna bifreið",
+      "lysing": "Skilyrði ökuskírteinis.",
+      "merking": "Veita má ökuskírteini þeim sem er fullra 17 ára og uppfyllir önnur skilyrði, m.a. hefur hlotið kennslu löggilts ökukennara og staðist próf.",
+      "daemi": "Nemandi tekur ökupróf um 17 ára aldur.",
+      "heimild": "Umferðarlög nr. 77/2019, 58. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-18",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Framúrakstur – hliðarbil 1,5 m",
+      "lysing": "Öryggisregla við framúrakstur á hjólandi.",
+      "merking": "Aka skal vinstra megin fram úr ökutæki (nema ef það beygir til vinstri). Sé ekið fram úr reiðhjóli eða léttu bifhjóli skal hliðarbil að lágmarki vera 1,5 metrar.",
+      "daemi": "Framúrakstur hjólandi á götunni; halda að minnsta kosti 1,5 m fjarlægð.",
+      "heimild": "Umferðarlög nr. 77/2019, 3. mgr. 23. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-19",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Bann við framúrakstri",
+      "lysing": "Framúrakstur bannaður á ákveðnum stöðum.",
+      "merking": "Eigi má aka fram úr rétt áður en komið er að vegamótum eða á þeim, né á eða við komu að gangbraut. Óheimilt er að aka fram úr vélknúnu ökutæki yfir óbrotna miðlínu eða þegar vegsýn er skert.",
+      "daemi": "Framúrakstur yfir heila miðlínu; bannað.",
+      "heimild": "Umferðarlög nr. 77/2019, 25. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-20",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Ökumaður í vegavinnu og bíll á undan",
+      "lysing": "Aðgæsluskylda við framúrakstur.",
+      "merking": "Þegar ökumaður verður þess var að ökumaður á eftir ætlar að aka fram úr vinstra megin skal hann aka eins langt til hægri og unnt er og gefa stefnumerki til hægri þegar óhætt er; hann má ekki auka hraðann eða torvelda framúraksturinn.",
+      "daemi": "Bíll á undan hleypir þér fram úr og heldur til hægri.",
+      "heimild": "Umferðarlög nr. 77/2019, 24. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-21",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Ökuljós ávallt tendruð",
+      "lysing": "Ljósanotkun.",
+      "merking": "Við akstur vélknúins ökutækis skulu lögboðin ökuljós ávallt vera tendruð. Við akstur reiðhjóla skulu ljós vera tendruð í rökkri, myrkri, ljósaskiptum og þegar birta er ófullnægjandi.",
+      "daemi": "Akstur á björtum sumardegi; ökuljós engu að síður kveikt.",
+      "heimild": "Umferðarlög nr. 77/2019, 34. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-22",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Stöðvun og lagning – bönn",
+      "lysing": "Hvar má ekki stöðva eða leggja.",
+      "merking": "Eigi má stöðva ökutæki eða leggja því: á gangbraut eða innan 5 m frá henni, á vegamótum eða innan 5 m frá þvervegi, þar sem skyggt er á merki eða ljós, í veggöngum eða á brú, við blindhæð/beygju þar sem vegsýn er skert, við óbrotna miðlínu, né á hringtorgi.",
+      "daemi": "Leggja bíl of nálægt gangbraut; bannað.",
+      "heimild": "Umferðarlög nr. 77/2019, 29. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-23",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Stöðvun á gangbraut bönnuð",
+      "lysing": "Aðgæsla gagnvart gangandi.",
+      "merking": "Ökumaður skal ekki nema staðar á gangbraut og skal aka þannig að hann valdi gangandi vegfaranda á gangbrautinni ekki hættu eða óþægindum; nema staðar ef nauðsynlegt er til að hleypa hinum gangandi yfir.",
+      "daemi": "Stöðvun í miðri gangbraut; bannað.",
+      "heimild": "Umferðarlög nr. 77/2019, 27. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-24",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Forgangur neyðarökutækja í forgangsakstri",
+      "lysing": "Forgangsakstur.",
+      "merking": "Ökumaður í forgangsakstri skal, þegar nauðsyn ber, nota sérstök ljós- eða hljóðmerki; aðrir vegfarendur skulu þá víkja úr vegi í tæka tíð og gæta varúðar. Lögregla getur víkið frá ákveðnum umferðarreglum ef brýna nauðsyn ber til.",
+      "daemi": "Slökkvibíll með blá ljós og hljóð; víkja úr vegi.",
+      "heimild": "Umferðarlög nr. 77/2019, 11. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-25",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Akstur hægra megin",
+      "lysing": "Hvar skal aka á vegi.",
+      "merking": "Ökumaður skal vera með ökutæki sitt eins langt til hægri og unnt er með tilliti til annarrar umferðar og aðstæðna. Á vegi með fleiri en einni akrein í sömu stefnu skal að jafnaði aka á hægri akrein og nota vinstri akrein til framúraksturs.",
+      "daemi": "Tveggja akreina vegur; halda hægri akrein nema fram úr sé ekið.",
+      "heimild": "Umferðarlög nr. 77/2019, 18. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-26",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Lágmarksfjarlægð milli ökutækja",
+      "lysing": "Þriggja sekúndna reglan.",
+      "merking": "Ökutæki á eftir öðru skal vera svo langt frá að ekki sé hætta á árekstri þótt ökutækið á undan stöðvist eða dragi úr hraða; að jafnaði skal taka eigi minna en þrjár sekúndur að aka bilið milli ökutækjanna.",
+      "daemi": "Halda 3 sekúndna bili í góðu veðri; auka í bleytu.",
+      "heimild": "Umferðarlög nr. 77/2019, 2. mgr. 18. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-27",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Utanvegaakstur bannaður í þéttbýli",
+      "lysing": "Verndun náttúru og aðstæðna.",
+      "merking": "Í þéttbýli má ekki í heimildarleysi aka, stöðva eða leggja vélknúnu ökutæki utan vega á svæði sem ekki er ætlað fyrir umferð vélknúinna ökutækja. (Víða er akstur utan vega og slóða jafnframt bannaður.)",
+      "daemi": "Ekki má aka bíl út á gras- eða mósvæði í bæ.",
+      "heimild": "Umferðarlög nr. 77/2019, 31. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-28",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Merkjagjöf – stefnuljós",
+      "lysing": "Skylda til að gefa stefnumerki.",
+      "merking": "Ökumaður skal með góðum fyrirvara gefa stefnumerki áður en hann beygir, ekur inn á/af frárein, skiptir um akrein, ekur fram úr, ekur út úr hringtorgi o.fl.",
+      "daemi": "Stefnuljós gefið í tæka tíð fyrir beygju.",
+      "heimild": "Umferðarlög nr. 77/2019, 33. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-29",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Umferðarljós – rautt og gult",
+      "lysing": "Fyrirmæli umferðarljósa.",
+      "merking": "Ökumanni er óheimilt að aka gegn rauðu ljósi; stöðva skal áður en komið er að stöðvunarlínu. Gult ljós eitt og sér merkir að nema skuli staðar, nema ökumaður sé það nálægt að stöðvun skapi hættu.",
+      "daemi": "Rautt ljós; stöðva við línuna.",
+      "heimild": "Umferðarlög nr. 77/2019, 7. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "REG-30",
+      "flokkur": "Umferðarreglur",
+      "heiti": "Forgangur gangandi við gönguþverun",
+      "lysing": "Skyldur gagnvart gangandi.",
+      "merking": "Ökumaður sem nálgast gönguþverun (t.d. gangbraut) þar sem umferð er ekki stýrt með ljósum skal aka þannig að hann valdi gangandi ekki hættu eða óþægindum og nema staðar ef nauðsynlegt er til að hleypa hinum gangandi yfir. Við beygju á gatnamótum má ökumaður ekki valda gangandi hættu.",
+      "daemi": "Beygja inn á götuna þar sem fólk er á gangbraut; veita gangandi forgang.",
+      "heimild": "Umferðarlög nr. 77/2019, 27. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    }
+  ]
+}
