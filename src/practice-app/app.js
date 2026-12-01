@@ -35,7 +35,7 @@
   var LS_STATS = 'okuprof.stats.v1';
   var LS_SETTINGS = 'okuprof.settings.v1';
 
-  var DEFAULT_SETTINGS = { count: 30, timeLimitMin: 45, passPct: 80, shuffleOptions: true };
+  var DEFAULT_SETTINGS = { count: 50, timeLimitMin: 45, passPct: 90, shuffleOptions: true };
 
   function store(key, value) {
     try {

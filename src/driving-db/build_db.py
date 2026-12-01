@@ -505,7 +505,7 @@ g("REG-14", "Barnabílstóll – börn yngri en 135 cm", "Sérstakur öryggisbú
   "Barn á leikskólaaldri í bíl; nota skal barnabílstól.", L.format("77. gr."))
 g("REG-15", "Áfengismörk – 0,20‰", "Bann við akstri undir áhrifum áfengis.",
   "Enginn má stjórna vélknúnu ökutæki undir áhrifum áfengis. Ef vínandamagn í blóði nemur 0,20‰ (0,1 mg í lítra útöndunarlofts) eða meira telst ökumaður ekki geta stjórnað ökutækinu örugglega. Neyta má hvorki áfengis né annarra örvandi/deyfandi efna við stjórn ökutækis.",
-  "Einn drykkur getur valdið því að ökumaður er yfir mörkum; best er að aka ekki eftir neina neyslu.", L.format("48. gr."))
+  "Einn drykkur getur valdið því að ökumaður er yfir mörkum; best er að aka ekki eftir neina neyslu.", L.format("49. gr."))
 g("REG-16", "Bann við farsíma án handfrjáls búnaðar", "Truflun við akstur.",
   "Stjórnanda ökutækis er við akstur óheimilt að nota farsíma, snjalltæki eða önnur raftæki sem truflað geta aksturinn, án handfrjáls búnaðar.",
   "Símtal í akstri; nota skal handfrjálsan búnað eða stoppa.", L.format("57. gr."))
