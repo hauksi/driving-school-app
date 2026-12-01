@@ -9,9 +9,10 @@ Backend í FastAPI + SQLModel + SQLite, framendi í React 19 + Vite (PWA).
 
 ```
 driving-school-app/          <- rót git-repos (þetta skjal er hér)
-├── src/                     <- ALLUR kóði
+├── src/                     <- ALLUR KÓÐI
 │   ├── backend/             FastAPI-þjónn, SQLModel-modell, seeding, gagnavinnsla
 │   ├── frontend/            React + Vite PWA (src/, public/, vite.config.js ...)
+│   ├── practice-app/        sjálfstætt HTML/CSS/JS æfingapróf (engin bygging, enginn bakendi)
 │   └── scripts/             stök prófunar-/athugunarskript frá þróun (ekki hluti af appinu)
 ├── data/                    gagnaskrár (ekki kóði)
 │   ├── icelandic_driving_theory_test.json          flokkar, spurningabanki, merkjasafn (uppspretta sannleika)
@@ -42,6 +43,17 @@ npm run dev        # þróunarþjónn
 npm run build      # framleiðslubygging í dist/
 npx vite preview --port 4173 --strictPort
 ```
+
+## Keyra æfingaprófið (`practice-app`)
+
+Sjálfstætt æfingapróf í hreinum HTML/CSS/JS – hvorki bakendi né byggingarskref.
+
+```bash
+cd src/practice-app
+npm run dev            # eða: opna index.html beint
+```
+
+Nánari lýsing, uppsetning og skjáskot: `src/practice-app/README.md`.
 
 ## Gagnavinnsla
 

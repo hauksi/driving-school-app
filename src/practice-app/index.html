@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="is">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b3d91">
+  <meta name="description" content="Æfingapróf fyrir íslenskt bóklegt ökupróf: spurningar, umferðarmerki og stigagjöf.">
+  <title>Ökupróf – æfingapróf</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b3d91'/%3E%3Ctext x='16' y='23' font-size='20' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3EÖ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Fara beint í efni</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <button class="brand" id="brandBtn" type="button">
+        <span class="brand-mark" aria-hidden="true">Ö</span>
+        <span class="brand-text">Ökupróf<small>æfingapróf</small></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Aðalvalmynd"></nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="app" tabindex="-1"></main>
+
+  <div class="sr-only" id="live" role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>
+        Æfingapróf byggt á <strong>200 spurningum</strong> og <strong>177 umferðarmerkjum og reglum</strong>
+        sem unnin eru úr opinberum heimildum (Reglugerð nr. 250/2024, Umferðarlög nr. 77/2019).
+        Efnið er frumsamið æfingarefni – ekki hið opinbera próf.
+      </p>
+      <p class="muted" id="footerMeta"></p>
+    </div>
+  </footer>
+
+  <!-- Gögn felld inn sem glugga-glærur svo appið virki líka af file:// án vefþjóns. -->
+  <script src="data/questions.js"></script>
+  <script src="data/signs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

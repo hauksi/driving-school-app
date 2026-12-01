@@ -1,0 +1,12 @@
+{
+  "name": "okuprof-practice-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Æfingapróf fyrir íslenskt bóklegt ökupróf – spurningar, umferðarmerki og stigagjöf.",
+  "scripts": {
+    "dev": "python3 -m http.server 5177",
+    "start": "python3 -m http.server 5177",
+    "build:data": "python3 build_data.py"
+  },
+  "license": "MIT"
+}
