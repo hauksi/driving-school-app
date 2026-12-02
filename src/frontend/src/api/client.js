@@ -23,12 +23,12 @@ api.interceptors.request.use(
 api.interceptors.response.use(
   (response) => response,
   (error) => {
+    // A 401 just means "not signed in" (or an expired token). Clear the stale
+    // token but stay on the page: ProtectedRoute and the auth modal handle the
+    // rest. Redirecting here bounced logged-out visitors from /practice and
+    // /exam straight back to the home page.
     if (error.response?.status === 401) {
       localStorage.removeItem('access_token')
-      // Only redirect if not already on login page
-      if (!window.location.pathname.includes('/login')) {
-        window.location.href = '/login'
-      }
     }
     return Promise.reject(error)
   }

@@ -61,12 +61,12 @@ export const formatDate = (dateString, options = {}) => {
     day: 'numeric',
     ...options,
   }
-  return new Date(dateString).toLocaleDateString(undefined, defaultOptions)
+  return new Date(dateString).toLocaleDateString('is-IS', defaultOptions)
 }
 
 // Format date time
 export const formatDateTime = (dateString) => {
-  return new Date(dateString).toLocaleString(undefined, {
+  return new Date(dateString).toLocaleString('is-IS', {
     year: 'numeric',
     month: 'short',
     day: 'numeric',
@@ -100,7 +100,7 @@ export const getErrorMessage = (error) => {
   if (error?.message) {
     return error.message
   }
-  return 'An unexpected error occurred'
+  return 'Óvænt villa kom upp'
 }
 
 // Local storage helpers

@@ -11,11 +11,11 @@ const Header = () => {
   const { isSidebarOpen } = useAppSelector((state) => state.ui)
 
   const navLinks = [
-    { path: '/', label: 'Home', icon: 'home' },
-    { path: '/practice', label: 'Practice', icon: 'book-open' },
-    { path: '/exam', label: 'Mock Exam', icon: 'clock' },
-    { path: '/progress', label: 'Progress', icon: 'bar-chart-2' },
-    { path: '/road-signs', label: 'Road Signs', icon: 'signpost' },
+    { path: '/', label: 'Forsíða', icon: 'home' },
+    { path: '/practice', label: 'Æfingar', icon: 'book-open' },
+    { path: '/exam', label: 'Prófæfing', icon: 'clock' },
+    { path: '/progress', label: 'Framvinda', icon: 'bar-chart-2' },
+    { path: '/road-signs', label: 'Umferðarmerki', icon: 'signpost' },
   ]
 
   const handleLogout = () => {
@@ -32,7 +32,7 @@ const Header = () => {
             <button
               className="lg:hidden p-2 rounded-lg hover:bg-secondary-100"
               onClick={() => dispatch({ type: 'ui/toggleSidebar' })}
-              aria-label="Toggle menu"
+              aria-label="Opna/loka valmynd"
             >
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 {isSidebarOpen ? (
@@ -43,12 +43,12 @@ const Header = () => {
               </svg>
             </button>
 
-            <Link to="/" className="flex items-center gap-2" aria-label="Home">
+            <Link to="/" className="flex items-center gap-2" aria-label="Forsíða">
               <svg className="w-8 h-8 text-primary-600" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z" />
               </svg>
               <span className="text-xl font-bold text-secondary-900 hidden sm:block">
-                Icelandic Driving Test
+                Ökupróf
               </span>
             </Link>
           </div>
@@ -84,7 +84,7 @@ const Header = () => {
                   onClick={handleLogout}
                   className="btn-ghost text-sm"
                 >
-                  Logout
+                  Skrá út
                 </button>
               </div>
             ) : (
@@ -93,13 +93,13 @@ const Header = () => {
                   onClick={() => dispatch(openModal('login'))}
                   className="btn-ghost text-sm hidden sm:block"
                 >
-                  Login
+                  Skrá inn
                 </button>
                 <button
                   onClick={() => dispatch(openModal('register'))}
                   className="btn-primary text-sm"
                 >
-                  Get Started
+                  Nýskráning
                 </button>
               </div>
             )}

@@ -14,15 +14,15 @@ router = APIRouter(prefix="/road-signs", tags=["Road Signs"])
 
 
 SERIES_NAMES = {
-    "100": "Warning Signs",
-    "200": "Priority Signs",
-    "300": "Prohibitory Signs",
-    "400": "Mandatory Signs",
-    "500": "Special Regulation Signs",
-    "600": "Information Signs",
-    "700": "Direction & Service Signs",
-    "800": "Supplementary Panels",
-    "900": "Other Signs",
+    "100": "Viðvörunarmerki",
+    "200": "Forgangsmerki",
+    "300": "Bannmerki",
+    "400": "Boðmerki",
+    "500": "Sérreglumerki",
+    "600": "Upplýsingamerki",
+    "700": "Vegvísar og þjónustumerki",
+    "800": "Undirmerki",
+    "900": "Önnur merki",
 }
 
 

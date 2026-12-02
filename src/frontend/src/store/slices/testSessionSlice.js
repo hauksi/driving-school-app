@@ -9,7 +9,7 @@ export const createTestSession = createAsyncThunk(
       const response = await api.post('/test-sessions', { category_id: categoryId, language })
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Failed to create test session')
+      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að hefja próf')
     }
   }
 )
@@ -21,7 +21,7 @@ export const fetchTestSession = createAsyncThunk(
       const response = await api.get(`/test-sessions/${sessionId}`)
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Failed to fetch test session')
+      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að sækja gögn')
     }
   }
 )
@@ -33,7 +33,7 @@ export const fetchUserTestSessions = createAsyncThunk(
       const response = await api.get('/test-sessions')
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Failed to fetch test sessions')
+      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að sækja gögn')
     }
   }
 )
@@ -45,7 +45,7 @@ export const updateTestSession = createAsyncThunk(
       const response = await api.put(`/test-sessions/${sessionId}`, data)
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Failed to update test session')
+      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að vista prófið')
     }
   }
 )
@@ -57,7 +57,7 @@ export const submitAnswer = createAsyncThunk(
       const response = await api.post('/attempts', { question_id: questionId, answer, session_id: sessionId })
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Failed to submit answer')
+      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að vista svarið')
     }
   }
 )

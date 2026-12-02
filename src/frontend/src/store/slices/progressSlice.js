@@ -9,7 +9,7 @@ export const fetchOverallProgress = createAsyncThunk(
       const response = await api.get('/progress')
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Failed to fetch progress')
+      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að sækja gögn')
     }
   }
 )
@@ -21,7 +21,7 @@ export const fetchCategoryProgress = createAsyncThunk(
       const response = await api.get(`/progress/category/${categoryId}`)
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Failed to fetch category progress')
+      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að sækja gögn')
     }
   }
 )
@@ -36,7 +36,7 @@ export const fetchUserAttempts = createAsyncThunk(
       const response = await api.get(`/attempts?${params.toString()}`)
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Failed to fetch attempts')
+      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að sækja gögn')
     }
   }
 )

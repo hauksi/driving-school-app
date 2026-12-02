@@ -10,9 +10,10 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
       manifest: {
-        name: 'Icelandic Driving Theory Test',
-        short_name: 'Driving Test',
-        description: 'Practice for the Icelandic driving theory test with questions, mock exams, and road sign reference',
+        name: 'Ökupróf – bóklegt próf',
+        short_name: 'Ökupróf',
+        lang: 'is',
+        description: 'Æfðu þig fyrir bóklega ökuprófið með spurningum, æfingaprófum og yfirliti yfir umferðarmerki',
         theme_color: '#0ea5e9',
         background_color: '#ffffff',
         display: 'standalone',
@@ -37,16 +38,16 @@ export default defineConfig({
         screenshots: [],
         shortcuts: [
           {
-            name: 'Practice Mode',
-            short_name: 'Practice',
-            description: 'Start a practice session',
+            name: 'Æfingar',
+            short_name: 'Æfing',
+            description: 'Hefja æfingu',
             url: '/practice',
             icons: [{ src: '/icon-192.png', sizes: '192x192' }]
           },
           {
-            name: 'Mock Exam',
-            short_name: 'Exam',
-            description: 'Take a timed mock exam',
+            name: 'Prófæfing',
+            short_name: 'Próf',
+            description: 'Taka tímasett æfingapróf',
             url: '/exam',
             icons: [{ src: '/icon-192.png', sizes: '192x192' }]
           }

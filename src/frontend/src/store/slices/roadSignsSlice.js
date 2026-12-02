@@ -15,7 +15,7 @@ export const fetchRoadSigns = createAsyncThunk(
       const response = await api.get(`/road-signs?${params.toString()}`)
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Failed to fetch road signs')
+      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að sækja gögn')
     }
   }
 )
@@ -27,7 +27,7 @@ export const fetchRoadSignSeries = createAsyncThunk(
       const response = await api.get('/road-signs/series')
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Failed to fetch road sign series')
+      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að sækja gögn')
     }
   }
 )
@@ -39,7 +39,7 @@ export const fetchRoadSign = createAsyncThunk(
       const response = await api.get(`/road-signs/${signId}`)
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Failed to fetch road sign')
+      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að sækja gögn')
     }
   }
 )

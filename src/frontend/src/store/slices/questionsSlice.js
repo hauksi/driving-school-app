@@ -9,7 +9,7 @@ export const fetchCategories = createAsyncThunk(
       const response = await api.get('/categories')
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Failed to fetch categories')
+      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að sækja gögn')
     }
   }
 )
@@ -26,14 +26,14 @@ export const fetchQuestions = createAsyncThunk(
       const response = await api.get(`/questions?${params.toString()}`)
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Failed to fetch questions')
+      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að sækja gögn')
     }
   }
 )
 
 export const fetchRandomQuestions = createAsyncThunk(
   'questions/fetchRandomQuestions',
-  async ({ category, count = 10, difficulty }, { rejectWithValue }) => {
+  async ({ category, count = 10, difficulty }, { rejectWithValue, getState }) => {
     try {
       const params = new URLSearchParams()
       if (category) params.append('category', category)
@@ -46,9 +46,23 @@ export const fetchRandomQuestions = createAsyncThunk(
       const randomPage = Math.floor(Math.random() * Math.ceil(total / count)) + 1
       params.append('page', randomPage)
       const response = await api.get(`/questions?${params.toString()}`)
-      return response.data
+      // The API returns a page in database order; shuffle it so each quiz
+      // differs, and attach the (Icelandic) category name, which the API
+      // does not include, for the quiz badge and the per-category results.
+      const names = Object.fromEntries(
+        (getState().questions.categories || []).map((c) => [c.id, c.name_icelandic])
+      )
+      const questions = [...response.data.questions]
+      for (let i = questions.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1))
+        ;[questions[i], questions[j]] = [questions[j], questions[i]]
+      }
+      return {
+        ...response.data,
+        questions: questions.map((q) => ({ ...q, category: q.category || names[q.category_id] })),
+      }
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Failed to fetch random questions')
+      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að sækja gögn')
     }
   }
 )
@@ -60,7 +74,7 @@ export const fetchQuestion = createAsyncThunk(
       const response = await api.get(`/questions/${questionId}`)
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Failed to fetch question')
+      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að sækja gögn')
     }
   }
 )

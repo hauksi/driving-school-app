@@ -1,0 +1,479 @@
+{
+  "_note": "Icelandic text for everything seed.py writes to the database. Keys: categories by English name, questions by index in sample_questions, road sign shapes/colors by English value. Road sign descriptions come from src/driving-db/islensk-umferdarmerki-og-reglur.json where a sign is listed there, otherwise from road_sign_descriptions below.",
+  "categories": {
+    "Traffic signs 1": {
+      "name": "Umferðarmerki 1",
+      "topics": [
+        "Bannmerki",
+        "Boðmerki",
+        "Forgangsmerki",
+        "Viðvörunarmerki"
+      ],
+      "focus": "Merking umferðarmerkja og rétt viðbrögð við þeim"
+    },
+    "Traffic signs 2": {
+      "name": "Umferðarmerki 2",
+      "topics": [
+        "Sérreglumerki",
+        "Akreinamerki",
+        "Upplýsingamerki",
+        "Vegvísar",
+        "Þjónustumerki",
+        "Önnur merki"
+      ],
+      "focus": "Merking umferðarmerkja og rétt viðbrögð við þeim"
+    },
+    "Right of way: Traffic lights and police traffic management": {
+      "name": "Forgangur: Umferðarljós og umferðarstjórn lögreglu",
+      "topics": [
+        "Röð umferðarljósa",
+        "Handabendingar lögreglu",
+        "Forgangur á ljósastýrðum gatnamótum"
+      ],
+      "focus": "Forgangur í umferð, einkum við umferðarljós og umferðarstjórn lögreglu"
+    },
+    "Right of way: Intersections, right-hand rule, priority signs": {
+      "name": "Forgangur: Gatnamót, hægri regla, forgangsmerki",
+      "topics": [
+        "Hægri reglan",
+        "Notkun forgangsmerkja",
+        "Forgangur á gatnamótum og í hringtorgum"
+      ],
+      "focus": "Forgangur í umferð á gatnamótum og í hringtorgum"
+    },
+    "Stopping and parking": {
+      "name": "Stöðvun og lagning",
+      "topics": [
+        "Munur á stöðvun og lagningu",
+        "Reglur og merki um stöðvun",
+        "Reglur og merki um lagningu"
+      ],
+      "focus": "Reglur um stöðvun og lagningu og merki sem gilda um þær"
+    },
+    "Crosswalks, vulnerable road users, cautions": {
+      "name": "Gangbrautir, óvarðir vegfarendur, varúð",
+      "topics": [
+        "Óvarðir vegfarendur (gangandi, hjólandi, ríðandi)",
+        "Reglur við gangbrautir",
+        "Sérstök varúðarskylda"
+      ],
+      "focus": "Óvarðir vegfarendur og reglur við gangbrautir"
+    },
+    "Driving licenses and public administration": {
+      "name": "Ökuskírteini og opinber umsýsla",
+      "topics": [
+        "Réttindi með bráðabirgðaskírteini",
+        "Reglur um skyldutryggingar",
+        "Umferðarlagabrot og punktakerfi",
+        "Helstu stofnanir umferðarmála og hlutverk þeirra"
+      ],
+      "focus": "Ökuréttindi, tryggingar, umferðarlagabrot og hlutverk stofnana"
+    },
+    "Vehicles and environmental aspects": {
+      "name": "Ökutæki og umhverfisþættir",
+      "topics": [
+        "Öryggisreglur ökutækja",
+        "Umhverfisþættir sem hafa áhrif á akstur",
+        "Upplýsingar í skráningarskírteini"
+      ],
+      "focus": "Öryggi ökutækja og umhverfisþættir"
+    },
+    "Light and signal use": {
+      "name": "Ljós- og merkjanotkun",
+      "topics": [
+        "Reglur um ljósanotkun",
+        "Reglur um stefnuljós",
+        "Stefnuljós í hringtorgum",
+        "Háu og lágu ljósin"
+      ],
+      "focus": "Reglur um ljós og stefnumerki"
+    },
+    "Speed and stopping distance": {
+      "name": "Hraði og aðstæður, stöðvunarvegalengd",
+      "topics": [
+        "Hámarkshraði",
+        "Viðbragðsvegalengd",
+        "Hemlunarvegalengd",
+        "Það sem hefur áhrif á stöðvunarvegalengd"
+      ],
+      "focus": "Hraðatakmörk og stöðvunarvegalengd"
+    },
+    "Human factors": {
+      "name": "Mannlegir þættir",
+      "topics": [
+        "Mannlegir þættir sem hafa áhrif á aksturshæfni",
+        "Hegðun ökumanna í umferð",
+        "Þreyta, áfengi og truflun",
+        "Kröfur til atvinnubílstjóra"
+      ],
+      "focus": "Mannlegir þættir sem hafa áhrif á aksturshæfni og hegðun"
+    },
+    "General driving habits": {
+      "name": "Almennir aksturshættir",
+      "topics": [
+        "Akstur við erfiðar aðstæður",
+        "Almenn hegðun í umferð",
+        "Notkun hljóðmerkis",
+        "Forgangur í hringtorgum"
+      ],
+      "focus": "Almennir aksturshættir og hegðun"
+    },
+    "First aid": {
+      "name": "Skyndihjálp",
+      "topics": [
+        "Skyndihjálp á slysstað",
+        "Skyldur ökumanns við slys",
+        "Slagæðablæðing",
+        "Mat á öryggi á vettvangi"
+      ],
+      "focus": "Skyndihjálp og skyldur ökumanns á slysstað"
+    }
+  },
+  "questions": [
+    {
+      "q": "Þríhyrningslaga merki með rauðum ramma sem sýnir staka beygju til hægri (viðvörunarmerki 100.1) varar við hættulegri beygju til hægri fram undan.",
+      "e": "Merki 100.1 er viðvörunarmerki (100-flokkur) og merkir „hættuleg beygja til hægri“."
+    },
+    {
+      "q": "Stöðvunarskyldumerkið (forgangsmerki 204) krefst þess aðeins að þú hægir á þér; þú þarft ekki að stöðva alveg.",
+      "e": "Stöðvunarskylda krefst þess að ökutæki sé stöðvað alveg og öðrum veittur forgangur."
+    },
+    {
+      "q": "Þríhyrningslaga merki með rauðum ramma og upphrópunarmerki (merki 156, „önnur hætta“) varar við hættu sem ekkert sérstakt merki er til um.",
+      "e": "Merki 156 gefur til kynna hættu sem á sér ekki sérstakt tákn."
+    },
+    {
+      "q": "Forgangsmerki 206 („Aðalbraut“) segir ökumanni að hann sé á aðalbraut og eigi forgang gagnvart umferð sem kemur úr hliðarvegum.",
+      "e": "Merki 206 auðkennir aðalbraut."
+    },
+    {
+      "q": "Biðskyldumerkið 202 („Biðskylda“) merkir að þú eigir forgang gagnvart umferð á veginum sem þú ekur inn á.",
+      "e": "Biðskylda merkir að þú verður að veita umferð á veginum sem þú ekur inn á forgang."
+    },
+    {
+      "q": "Bannmerki 306.0 („öll umferð bönnuð“) merkir að ekkert ökutæki má aka inn á veginn.",
+      "e": "Merki 306.0 lokar veginum fyrir allri umferð ökutækja."
+    },
+    {
+      "q": "Bannmerki 370 („bannað að stöðva ökutæki“) bannar að ökutæki sé stöðvað, jafnvel í stutta stund.",
+      "e": "Merki 370 bannar alla stöðvun."
+    },
+    {
+      "q": "Bannmerki 372 („bannað að leggja ökutæki“) bannar líka að stöðva stutta stund til að hleypa farþega inn eða út.",
+      "e": "Þar sem bannað er að leggja má samt stöðva stutta stund; það er merkið „bannað að stöðva“ (370) sem bannar jafnvel stutta stöðvun."
+    },
+    {
+      "q": "Bannmerki 334 („framúrakstur bannaður“) bannar öllum ökutækjum að aka fram úr.",
+      "e": "Merki 334 bannar framúrakstur vélknúinna ökutækja."
+    },
+    {
+      "q": "Boðmerki 402 („Akstursstefnumerki“) skyldar ökumann til að aka beint áfram.",
+      "e": "Merki 402 er boðmerki sem segir til um akstursstefnu."
+    },
+    {
+      "q": "Bannmerki 330 („Beygja bönnuð“) bannar að beygt sé til hægri á gatnamótunum.",
+      "e": "Merki 330 bannar beygju; táknið á merkinu sýnir í hvaða átt bannað er að beygja."
+    },
+    {
+      "q": "Viðvörunarmerki 116.1 („hálka“) tilheyrir bannmerkjum, svo ökumanni er óheimilt að aka inn á veginn.",
+      "e": "Merki 116.1 er viðvörunarmerki, ekki bannmerki; það varar við því að vegurinn geti verið háll."
+    },
+    {
+      "q": "Sérreglumerki 516 („Gangbraut“) auðkennir gangbraut (sebrabraut).",
+      "e": "Merki 516 auðkennir merkta gangbraut."
+    },
+    {
+      "q": "Þjónustumerki 760 (neyðarþjónusta) vísar ökumönnum á skyndihjálp, sjúkrahús, apótek og lögreglu.",
+      "e": "Merki 760 nær yfir neyðarþjónustu: skyndihjálp, heilsugæslu, apótek, lögreglu, neyðarsíma, slökkvitæki og neyðarskýli."
+    },
+    {
+      "q": "Sérreglumerki 544 („Þéttbýli“) gefur til kynna að almennur hámarkshraði í þéttbýli, 50 km/klst., gildi.",
+      "e": "Þegar ekið er inn í þéttbýli gildir almennur 50 km/klst. hámarkshraði."
+    },
+    {
+      "q": "Sérreglumerki 540 („Vistgata“) gefur til kynna götu þar sem aka má allt að 50 km/klst.",
+      "e": "Í vistgötu er hámarkshraði 15 km/klst. og gangandi vegfarendur eiga forgang."
+    },
+    {
+      "q": "Sérreglumerki 526 („Einstefna“) gefur til kynna einstefnugötu.",
+      "e": "Merki 526 auðkennir einstefnugötu."
+    },
+    {
+      "q": "Blátt ferhyrnt merki með hvítu „P“ merkir að bannað sé að leggja.",
+      "e": "Blátt P-merki merkir að heimilt sé að leggja; bann væri sýnt með merki með rauðum ramma."
+    },
+    {
+      "q": "Handabendingar lögreglumanns sem stjórnar umferð ganga framar umferðarljósum og umferðarmerkjum.",
+      "e": "Fyrirmæli lögreglu sem stjórnar umferð ganga framar ljósum og merkjum."
+    },
+    {
+      "q": "Stöðugt gult umferðarljós merkir að þú eigir að auka hraðann til að komast yfir gatnamótin.",
+      "e": "Gult ljós merkir að stöðva skuli, nema það sé ekki hægt með öruggum hætti."
+    },
+    {
+      "q": "Grænt umferðarljós merkir að þú megir aka áfram, en þú verður samt að veita gangandi vegfarendum á gangbraut forgang.",
+      "e": "Grænt ljós heimilar akstur, en áfram er skylt að víkja fyrir gangandi vegfarendum."
+    },
+    {
+      "q": "Blikkandi rautt umferðarljós hefur sömu merkingu og venjulegt rautt ljós – þú verður að stöðva.",
+      "e": "Blikkandi rautt ljós merkir að stöðva skuli og aka aðeins af stað þegar leiðin er greið, líkt og við stöðvunarskyldu."
+    },
+    {
+      "q": "Á ómerktum gatnamótum gildir hægri reglan: þú verður að veita umferð sem kemur frá hægri forgang.",
+      "e": "Hægri reglan gildir á ómerktum gatnamótum á Íslandi."
+    },
+    {
+      "q": "Ökumenn sem aka inn í hringtorg eiga forgang gagnvart umferð sem þegar ekur í hringtorginu.",
+      "e": "Umferð sem þegar er í hringtorginu á forgang; þeir sem aka inn í það verða að víkja."
+    },
+    {
+      "q": "Þegar þú ætlar að beygja til vinstri á gatnamótum verður þú að víkja fyrir umferð sem kemur á móti og ekur beint áfram.",
+      "e": "Sá sem beygir til vinstri víkur fyrir umferð sem kemur á móti og ekur beint áfram."
+    },
+    {
+      "q": "Á T-gatnamótum á umferð á gegnumakstursveginum forgang gagnvart umferð sem kemur úr hliðarveginum.",
+      "e": "Umferð á veginum sem heldur áfram á forgang."
+    },
+    {
+      "q": "Almennt er heimilt að stöðva á gatnamótum til að hleypa farþegum út.",
+      "e": "Stöðvun á gatnamótum skerðir útsýni og truflar umferð og er bönnuð."
+    },
+    {
+      "q": "Almennt er heimilt að stöðva stutta stund fyrir framan bílskúrsinnkeyrslu til að hleypa farþegum út, nema merki segi annað.",
+      "e": "Stutt stöðvun til að hleypa farþegum út er heimil nema annað sé gefið til kynna með merkjum."
+    },
+    {
+      "q": "Þú verður að veita gangandi vegfarendum forgang sem eru á merktri gangbraut eða eru greinilega á leið út á hana.",
+      "e": "Ökumönnum ber að víkja fyrir gangandi vegfarendum við gangbrautir."
+    },
+    {
+      "q": "Aðeins þarf að sýna óvörðum vegfarendum sérstaka varúð við merktar gangbrautir og umferðarljós.",
+      "e": "Sýna þarf óvörðum vegfarendum (gangandi, hjólandi og ríðandi) varúð alltaf."
+    },
+    {
+      "q": "Til að fá fullnaðarskírteini þarf ökumaður að hafa verið án refsipunkta síðustu 12 mánuði.",
+      "e": "Krafist er 12 mánaða ferils án refsipunkta til að fá fullnaðarskírteini."
+    },
+    {
+      "q": "Niðurstaða úr bóklegu ökuprófi sem þú stóðst gildir í 12 mánuði.",
+      "e": "Frá reglugerð nr. 568/2026 gildir staðið bóklegt próf í 12 mánuði."
+    },
+    {
+      "q": "Sá sem hefur aðeins námsheimild má aka einn án ökukennara.",
+      "e": "Námsheimild krefst þess að ekið sé undir leiðsögn ökukennara."
+    },
+    {
+      "q": "Í skráningarskírteini ökutækis kemur fram leyfð hámarksþyngd farms.",
+      "e": "Í skráningarskírteininu er tilgreind leyfð hámarkshleðsla."
+    },
+    {
+      "q": "Aðeins er skylt að hafa ökuljós kveikt þegar ekið er í myrkri.",
+      "e": "Á Íslandi er skylt að hafa ljósin kveikt allan sólarhringinn, jafnt að degi sem nóttu."
+    },
+    {
+      "q": "Akstur utan vega og merktra slóða er bannaður á Íslandi.",
+      "e": "Utanvegaakstur er stranglega bannaður og varðar háum sektum."
+    },
+    {
+      "q": "Þú verður að gefa stefnuljós áður en þú ekur út úr hringtorgi.",
+      "e": "Gefa þarf stefnuljós áður en ekið er út úr hringtorgi."
+    },
+    {
+      "q": "Þegar þú mætir umferð að næturlagi máttu hafa háu ljósin kveikt þar til þú ert kominn að hinu ökutækinu.",
+      "e": "Skipta þarf yfir í lágu ljósin um 200–300 m áður en þú mætir ökutæki."
+    },
+    {
+      "q": "Almennur hámarkshraði í þéttbýli á Íslandi er 50 km/klst.",
+      "e": "Í þéttbýli er almennur hámarkshraði 50 km/klst."
+    },
+    {
+      "q": "Hemlunarvegalengd er styttri á blautum vegi en þurrum.",
+      "e": "Hemlunarvegalengd lengist á blautum eða hálum vegi."
+    },
+    {
+      "q": "Flest umferðarslys verða vegna bilana í ökutækjum.",
+      "e": "Flest slys verða vegna mannlegra mistaka, ekki bilana í ökutækjum."
+    },
+    {
+      "q": "Leyfilegt hámark áfengismagns í blóði við akstur á Íslandi er 0,02%.",
+      "e": "Lögleg mörk áfengismagns í blóði á Íslandi eru 0,02%."
+    },
+    {
+      "q": "Þreyta lengir viðbragðstíma ökumanns.",
+      "e": "Þreyta hægir á viðbrögðum og skerðir dómgreind."
+    },
+    {
+      "q": "Heimilt er að nota farsíma í hendi við akstur svo lengi sem ekið er hægt.",
+      "e": "Bannað er að halda á farsíma við akstur."
+    },
+    {
+      "q": "Nota má hljóðmerki til að ávíta aðra ökumenn sem brjóta umferðarreglur.",
+      "e": "Hljóðmerki má aðeins nota til að vara við hættu, aldrei til að ávíta aðra."
+    },
+    {
+      "q": "Umferð sem þegar er í hringtorgi á forgang gagnvart umferð sem ekur inn í það.",
+      "e": "Umferð sem ekur í hringtorginu á forgang."
+    },
+    {
+      "q": "Á einbreiðri brú á sá forgang sem kemur fyrst að henni.",
+      "e": "Á einbreiðri brú á sá forgang sem fyrstur kemur."
+    },
+    {
+      "q": "Á Íslandi er ekið vinstra megin á veginum.",
+      "e": "Á Íslandi er ekið hægra megin."
+    },
+    {
+      "q": "Best er að stöðva slagæðablæðingu með því að þrýsta fast beint á sárið.",
+      "e": "Beinn þrýstingur er helsta leiðin til að stöðva slagæðablæðingu."
+    },
+    {
+      "q": "Sá sem fyrstur kemur á slysstað verður fyrst að ganga úr skugga um að vettvangurinn sé öruggur.",
+      "e": "Öryggi á vettvangi kemur fyrst, til að koma í veg fyrir fleiri slys."
+    }
+  ],
+  "road_sign_series": {
+    "100": "Viðvörunarmerki",
+    "200": "Forgangsmerki",
+    "300": "Bannmerki",
+    "400": "Boðmerki",
+    "500": "Sérreglumerki",
+    "600": "Upplýsingamerki",
+    "700": "Vegvísar og þjónustumerki",
+    "800": "Undirmerki",
+    "900": "Önnur merki"
+  },
+  "road_sign_shapes": {
+    "Rectangle": "Ferhyrningur",
+    "Circle": "Hringur",
+    "Triangle": "Þríhyrningur",
+    "Square or rectangle": "Ferningur eða ferhyrningur",
+    "Diamond": "Tígull",
+    "Square": "Ferningur",
+    "Triangle (inverted)": "Öfugur þríhyrningur",
+    "Octagon": "Átthyrningur"
+  },
+  "road_sign_colors": {
+    "Blue background, white symbol": "Blár grunnur, hvítt tákn",
+    "White background, black border and text": "Hvítur grunnur, svartur rammi og texti",
+    "Red border, yellow background, black symbol": "Rauður rammi, gulur grunnur, svart tákn",
+    "Red border, white background, black symbol": "Rauður rammi, hvítur grunnur, svart tákn",
+    "Direction/service colours (yellow, blue, white)": "Litir vegvísa og þjónustumerkja (gulur, blár, hvítur)",
+    "Yellow/black or red/white": "Gult/svart eða rautt/hvítt",
+    "Red background, white horizontal bar": "Rauður grunnur, hvít lárétt slá",
+    "Red background, white border and text": "Rauður grunnur, hvítur rammi og texti",
+    "White border, yellow background, black symbol": "Hvítur rammi, gulur grunnur, svart tákn",
+    "White border, yellow background, black bar": "Hvítur rammi, gulur grunnur, svört slá",
+    "White background, black diagonal bar": "Hvítur grunnur, svört skástrik"
+  },
+  "road_sign_descriptions": {
+    "102.1": "Vegarkafli með tveimur eða fleiri hættulegum beygjum, sú fyrsta til hægri.",
+    "102.2": "Vegarkafli með tveimur eða fleiri hættulegum beygjum, sú fyrsta til vinstri.",
+    "104.1": "Brött brekka upp í móti fram undan; hallinn er sýndur í prósentum á merkinu.",
+    "104.2": "Brött brekka niður í móti fram undan; hallinn er sýndur í prósentum á merkinu.",
+    "106.1": "Vegurinn mjókkar verulega.",
+    "106.2": "Vegurinn mjókkar frá hægri.",
+    "106.3": "Vegurinn mjókkar frá vinstri.",
+    "114.1": "Hætta á grjóti á veginum, grjóthruni eða snjóflóði frá hægri.",
+    "114.2": "Hætta á grjóti á veginum, grjóthruni eða snjóflóði frá vinstri.",
+    "150.1": "Flugvélar í flugtaki eða lendingu geta flogið lágt yfir veginn, frá hægri.",
+    "150.2": "Flugvélar í flugtaki eða lendingu geta flogið lágt yfir veginn, frá vinstri.",
+    "152.1": "Vegarkafli þar sem sterkar vindhviður eru tíðar, frá hægri.",
+    "152.2": "Vegarkafli þar sem sterkar vindhviður eru tíðar, frá vinstri.",
+    "306.2": "Akstur vélknúinna ökutækja, annarra en tvíhjóla, er bannaður.",
+    "306.3": "Akstur dráttarvéla, torfærutækja á hjólum og vinnuvéla er bannaður.",
+    "306.41": "Akstur léttra bifhjóla er bannaður.",
+    "306.42": "Akstur bifhjóla er bannaður.",
+    "306.43": "Akstur torfærutækja á beltum, þar á meðal vélsleða, er bannaður.",
+    "306.8": "Umferð gangandi vegfarenda og hjólreiðar eru bannaðar.",
+    "306.9": "Umferð reiðmanna og rekstur hrossa er bannaður.",
+    "306.10": "Akstur hópbifreiða er bannaður.",
+    "309": "Akstur ökutækja sem flytja vatnsspillandi efni er bannaður.",
+    "318.2": "Leyfð hámarksheildarþyngd samtengdra ökutækja, í heilum tonnum.",
+    "337": "Bann við framúrakstri vörubifreiða fellur úr gildi.",
+    "501": "Er fyrir ofan akbraut og sýnir leyfðar akstursstefnur fyrir akreinina undir því.",
+    "542": "Þú ekur út af svæði þar sem ákvæði umferðarlaga um vistgötur gilda.",
+    "546": "Þú ekur út af svæði þar sem ákvæði umferðarlaga um þéttbýli gilda.",
+    "550": "Þú ekur út af svæði þar sem ákvæði umferðarlaga um göngugötur gilda.",
+    "552.2": "Bílastæðahús.",
+    "552.3": "Greiða þarf fyrir bifreiðastæðin.",
+    "553": "Merkt bifreiðastæði sem eingöngu er ætlað tiltekinni gerð ökutækja eða notenda.",
+    "563": "Þú ekur út af svæði þar sem sérstakur hámarkshraði gildir.",
+    "572": "Þú ekur inn á svæði þar sem heimild til að leggja ökutæki er takmörkuð.",
+    "573": "Þú ekur út af svæði þar sem heimild til að leggja ökutæki er takmörkuð.",
+    "576": "Þú ekur inn á svæði þar sem heimilt er að leggja ökutæki.",
+    "577": "Þú ekur út af svæði þar sem heimilt er að leggja ökutæki.",
+    "652": "Útskot þar sem löng ökutæki, t.d. í jarðgöngum, geta snúið við.",
+    "652.4": "Útskot á mjóum vegi þar sem rými er til að mætast eða aka fram úr.",
+    "653.1": "Gönguleið um undirgöng.",
+    "653.2": "Gönguleið að brú.",
+    "654.1": "Þar sem ekið er inn á tiltekið svæði.",
+    "654.2": "Þar sem ekið er út af tilteknu svæði.",
+    "655.71": "Sjálfvirk myndavél sem fylgist með umferð á þessum stað eða vegarkafla.",
+    "703": "Sýnir einfaldaða mynd af leiðavali á gatnamótum fram undan.",
+    "707": "Einfölduð mynd af gatnamótum fram undan sem leiðbeinir ökumönnum um val á akrein.",
+    "709": "Sýnir hvert hver akrein liggur við gatnamót, t.d. á skiltabrú yfir veginum.",
+    "712": "Vísar á áfangastaði í hverja átt og stendur við eða nálægt hringtorgi.",
+    "715": "Stendur við upphaf frárein og vísar á staðinn sem hún liggur að.",
+    "717": "Gefur til kynna stað og þjónustu sem er fram undan, áður en komið er að honum.",
+    "723.00": "Vegurinn hefur ekki vegnúmer og er ekki í umsjón Vegagerðarinnar.",
+    "723.13": "Númer vegarins.",
+    "723.14": "Vegurinn liggur að öðrum vegi með númerinu sem sýnt er.",
+    "723.41": "Áhugaverður ferðamannastaður sem uppfyllir viðmið Vörðu.",
+    "723.42": "Áfangastaður á heimsminjaskrá UNESCO.",
+    "723.51": "Vegvísir með þessu tákni vísar á eyðibýli.",
+    "723.61": "Vegvísir með þessu tákni vísar á jarðgöng.",
+    "728.6": "Þú ekur út úr þjóðgarði eða friðlandi.",
+    "729.1": "Nafn götu, torgs eða vegar.",
+    "729.3": "Húsnúmer við götuna.",
+    "751": "Gefur til kynna gatnamót hjólastíga og vísar á hjólaleið sem merkt er með númeri eða lit.",
+    "753": "Stendur við eða nálægt stígamótum og sýnir áfangastaði hjólaleiða í hverja átt.",
+    "755": "Sýnir númer eða lit hjólaleiðar svo vegfarendur viti á hvaða leið þeir eru.",
+    "764": "Vísar á upplýsingar, áhugaverða staði, áningarstaði og útsýnisstaði.",
+    "766": "Vísar á gistiþjónustu.",
+    "768": "Vísar á aðra nauðsynlega þjónustu, svo sem veitingastaði, verslanir, salerni, sundlaugar, kirkjur og pósthús.",
+    "807.1": "Bifreið undir 3.500 kg sem einkum er ætluð til flutnings á vörum eða farþegum.",
+    "807.2": "Ökutæki ætlað til vöruflutninga, með leyfða heildarþyngd yfir 3,5 tonn og fyrir mest átta farþega.",
+    "807.21": "Ferming og afferming þungra eða fyrirferðarmikilla vara.",
+    "807.3": "Hópbifreið ætluð fleiri en átta farþegum.",
+    "807.4": "Vörubifreið með eftirvagn.",
+    "807.51": "Dráttarvélar og vinnuvélar.",
+    "807.52": "Vélknúið ökutæki á beltum, einkum ætlað til flutnings fólks eða vara utan vega.",
+    "807.6": "Reiðhjól samkvæmt skilgreiningu umferðarlaga.",
+    "807.65": "Lítið vélknúið tæki hannað fyrir 6–25 km/klst. hraða, t.d. rafhlaupahjól.",
+    "807.71": "Létt bifhjól samkvæmt skilgreiningu umferðarlaga.",
+    "807.72": "Bifhjól samkvæmt skilgreiningu umferðarlaga.",
+    "807.81": "Umferð gangandi vegfarenda.",
+    "807.82": "Umferð hreyfihamlaðra vegfarenda.",
+    "807.91": "Húsbílar.",
+    "807.92": "Hjólhýsi, fellihýsi og tjaldvagnar.",
+    "810": "Vísar í þá átt sem aðalmerkið gildir.",
+    "811.1": "Umferð í báðar áttir á hjólastíg.",
+    "811.2": "Tvístefnukafla hjólastígs lýkur.",
+    "815": "Leið aðalbrautar um vegamót; breið lína er aðalbraut og mjó lína vegur með biðskyldu.",
+    "826.1": "Notað með merki 202 eða 204 til að vara við hjólandi umferð úr báðum áttum.",
+    "826.2": "Notað með merki 202 eða 204 til að vara við strætisvögnum úr báðum áttum.",
+    "828": "Bann- eða sérreglumerkið sem það stendur með gildir í þá átt sem örin sýnir.",
+    "829": "Fyrirkomulag bifreiðastæða: samsíða, hornrétt eða á ská.",
+    "831": "Hámarkstími sem heimilt er að leggja.",
+    "831.5": "Ökutæki sem lagt er ólöglega getur verið fjarlægt.",
+    "840.1": "Vekur athygli á að sjónskertir vegfarendur geti verið á ferð.",
+    "840.2": "Vekur athygli á að heyrnarskertir vegfarendur geti verið á ferð.",
+    "842.1": "Þú ekur á nýlagðri klæðingu.",
+    "842.2": "Bundnu slitlagi lýkur og malarvegur tekur við.",
+    "844.1": "Leið sem er fær fólksbílum en seinfarin, jafnvel grýtt og brött.",
+    "844.3": "Leið sem er aðeins fær sérútbúnum torfærubílum, með mjög bröttum brekkum, sköflum og ám.",
+    "846.3": "Leið með óbrúuðum ám sem geta verið hættulegar.",
+    "848.5": "Aðstæður sem krefjast sérstakrar varúðar í rigningu og bleytu.",
+    "850": "Hæð fram undan sem skerðir útsýni verulega.",
+    "852": "Slys eru óvenju tíð á svæðinu.",
+    "854.1": "Slitlagið er 5 metrar á breidd eða mjórra, svo vegfarendur þurfa að víkja út á malaröxl þegar þeir mætast.",
+    "854.3": "Einbreið brú með akbraut mjórri en 3,05 m fram undan.",
+    "854.4": "Einbreið jarðgöng fram undan.",
+    "860": "Útskot við veginn fyrir ökumenn sem þurfa að setja keðjur á eða taka þær af.",
+    "904": "Ör við vegbrún sem gefur til kynna stefnubreytingu vegarins sem getur verið óljós.",
+    "912": "Skildir með svörtum og gulum skáröndum sem vekja athygli á veggreiningu.",
+    "914": "Skildir við brún jarðganga með svörtum og hvítum skáröndum sem afmarka akbrautina.",
+    "916": "Fjarlægð að munnum jarðganganna.",
+    "940": "Stólpar sem afmarka akbraut við miðeyju eða bannsvæði og styrkja yfirborðsmerkingar."
+  }
+}

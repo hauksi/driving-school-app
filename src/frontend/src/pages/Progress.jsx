@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { useAppSelector, useAppDispatch } from '../hooks/useRedux'
 import { fetchOverallProgress, fetchUserAttempts } from '../store/slices/progressSlice'
 import { fetchCategories } from '../store/slices/questionsSlice'
+import { openModal } from '../store/slices/uiSlice'
 import { formatDateTime, getCategoryColor } from '../utils/helpers'
 
 const Progress = () => {
@@ -24,11 +25,11 @@ const Progress = () => {
           <svg className="w-16 h-16 text-secondary-300 mx-auto mb-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
           </svg>
-          <h1 className="text-2xl font-bold text-secondary-900 mb-2">Login Required</h1>
-          <p className="text-secondary-600 mb-6">Please log in to view your progress dashboard and track your learning journey.</p>
+          <h1 className="text-2xl font-bold text-secondary-900 mb-2">Innskráning nauðsynleg</h1>
+          <p className="text-secondary-600 mb-6">Skráðu þig inn til að sjá framvinduna þína.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <Link to="/login" className="btn-primary">Login</Link>
-            <Link to="/register" className="btn-outline">Create Account</Link>
+            <button type="button" onClick={() => dispatch(openModal('login'))} className="btn-primary">Skrá inn</button>
+            <button type="button" onClick={() => dispatch(openModal('register'))} className="btn-outline">Stofna aðgang</button>
           </div>
         </div>
       </div>
@@ -43,7 +44,7 @@ const Progress = () => {
             <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" fill="none" />
             <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
           </svg>
-          <p className="text-secondary-600">Loading your progress...</p>
+          <p className="text-secondary-600">Hleð framvindu…</p>
         </div>
       </div>
     )
@@ -73,8 +74,8 @@ const Progress = () => {
       <div className="container-main py-8 lg:py-12">
         {/* Header */}
         <div className="mb-8">
-          <h1 className="text-3xl lg:text-4xl font-bold text-secondary-900 mb-2">Progress Dashboard</h1>
-          <p className="text-secondary-600 text-lg">Track your learning journey and identify areas for improvement</p>
+          <h1 className="text-3xl lg:text-4xl font-bold text-secondary-900 mb-2">Framvinda</h1>
+          <p className="text-secondary-600 text-lg">Fylgstu með náminu og sjáðu hvar þú getur bætt þig</p>
         </div>
 
         {/* Overall Stats Cards */}
@@ -83,7 +84,7 @@ const Progress = () => {
             <div className="flex items-center justify-between">
               <div>
                 <div className="stat-value">{overall?.total_questions_answered || 0}</div>
-                <div className="stat-label">Questions Answered</div>
+                <div className="stat-label">Spurningum svarað</div>
               </div>
               <div className="w-12 h-12 rounded-xl bg-primary-100 text-primary-600 flex items-center justify-center">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -97,7 +98,7 @@ const Progress = () => {
             <div className="flex items-center justify-between">
               <div>
                 <div className="stat-value text-success-600">{overall?.total_questions_correct || 0}</div>
-                <div className="stat-label">Correct Answers</div>
+                <div className="stat-label">Rétt svör</div>
               </div>
               <div className="w-12 h-12 rounded-xl bg-success-50 text-success-600 flex items-center justify-center">
                 <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
@@ -111,7 +112,7 @@ const Progress = () => {
             <div className="flex items-center justify-between">
               <div>
                 <div className="stat-value text-primary-600">{overall?.overall_accuracy || 0}%</div>
-                <div className="stat-label">Overall Accuracy</div>
+                <div className="stat-label">Hlutfall rétt</div>
               </div>
               <div className="w-12 h-12 rounded-xl bg-primary-100 text-primary-600 flex items-center justify-center">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -125,7 +126,7 @@ const Progress = () => {
             <div className="flex items-center justify-between">
               <div>
                 <div className="stat-value text-warning-600">{overall?.current_streak || 0}</div>
-                <div className="stat-label">Current Streak</div>
+                <div className="stat-label">Núverandi röð</div>
               </div>
               <div className="w-12 h-12 rounded-xl bg-warning-50 text-warning-600 flex items-center justify-center">
                 <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
@@ -147,9 +148,9 @@ const Progress = () => {
                 </svg>
               </div>
               <div>
-                <p className="text-sm text-secondary-500">Best Streak</p>
+                <p className="text-sm text-secondary-500">Lengsta röð</p>
                 <p className="text-2xl font-bold text-secondary-900">{overall?.best_streak || 0}</p>
-                <p className="text-xs text-secondary-500">Longest consecutive correct answers</p>
+                <p className="text-xs text-secondary-500">Flest rétt svör í röð</p>
               </div>
             </div>
           </div>
@@ -160,7 +161,7 @@ const Progress = () => {
               <svg className="w-5 h-5 text-danger-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
               </svg>
-              Areas Needing Attention
+              Þarf að æfa betur
             </h3>
             {weakCategories.length > 0 ? (
               <div className="space-y-3">
@@ -176,9 +177,9 @@ const Progress = () => {
                       className="category-progress-item hover:bg-danger-50"
                     >
                       <div className="category-progress-info">
-                        <p className="category-progress-name">{category?.name_icelandic || 'Unknown'}</p>
+                        <p className="category-progress-name">{category?.name_icelandic || 'Óþekkt'}</p>
                         <p className="category-progress-stats">
-                          {cat.questions_correct} / {cat.questions_answered} correct • {accuracy}% accuracy
+                          {cat.questions_correct} / {cat.questions_answered} rétt • {accuracy}%
                         </p>
                       </div>
                       <div className="category-progress-bar">
@@ -187,14 +188,14 @@ const Progress = () => {
                           style={{ width: `${accuracy}%` }}
                         />
                       </div>
-                      <span className="badge badge-danger ml-3">Practice</span>
+                      <span className="badge badge-danger ml-3">Æfa</span>
                     </Link>
                   )
                 })}
               </div>
             ) : (
               <p className="text-secondary-500 text-center py-4">
-                No weak areas identified yet. Complete more questions to see insights.
+                Engir veikir blettir enn. Svaraðu fleiri spurningum til að sjá yfirlit.
               </p>
             )}
           </div>
@@ -205,7 +206,7 @@ const Progress = () => {
           {/* All Categories */}
           <div className="card">
             <div className="p-4 border-b border-secondary-200">
-              <h3 className="font-semibold text-secondary-900">All Categories</h3>
+              <h3 className="font-semibold text-secondary-900">Allir flokkar</h3>
             </div>
             <div className="divide-y divide-secondary-200">
               {allCategories.map((category) => {
@@ -224,7 +225,7 @@ const Progress = () => {
                     <div className="category-progress-info">
                       <p className="category-progress-name">{category.name_icelandic}</p>
                       <p className="category-progress-stats">
-                        {category.name} • {answered} answered • {correct} correct
+                        {answered} svarað • {correct} rétt
                       </p>
                     </div>
                     <div className="category-progress-bar">
@@ -234,7 +235,7 @@ const Progress = () => {
                       />
                     </div>
                     <span className={`badge ml-3 ${color === 'success' ? 'badge-success' : color === 'warning' ? 'badge-warning' : 'badge-danger'}`}>
-                      {accuracy}% {answered > 0 ? 'accuracy' : 'not started'}
+                      {answered > 0 ? `${accuracy}% rétt` : 'Ekki hafið'}
                     </span>
                   </Link>
                 )
@@ -249,7 +250,7 @@ const Progress = () => {
                 <svg className="w-5 h-5 text-success-500" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                 </svg>
-                Strong Areas
+                Sterkar hliðar
               </h3>
             </div>
             <div className="divide-y divide-secondary-200">
@@ -263,9 +264,9 @@ const Progress = () => {
                     <div key={cat.category_id} className="p-4">
                       <div className="flex items-center justify-between">
                         <div>
-                          <p className="font-medium text-secondary-900">{category?.name_icelandic || 'Unknown'}</p>
+                          <p className="font-medium text-secondary-900">{category?.name_icelandic || 'Óþekkt'}</p>
                           <p className="text-sm text-secondary-500">
-                            {cat.questions_correct} / {cat.questions_answered} correct • {accuracy}% accuracy
+                            {cat.questions_correct} / {cat.questions_answered} rétt • {accuracy}%
                           </p>
                         </div>
                         <span className="badge badge-success">{accuracy}%</span>
@@ -274,7 +275,7 @@ const Progress = () => {
                   )
                 })
               ) : (
-                <p className="text-center text-secondary-500 py-8">Complete more questions to see your strengths</p>
+                <p className="text-center text-secondary-500 py-8">Svaraðu fleiri spurningum til að sjá sterku hliðarnar</p>
               )}
             </div>
           </div>
@@ -283,8 +284,7 @@ const Progress = () => {
         {/* Recent Activity */}
         <div className="card">
           <div className="p-4 border-b border-secondary-200 flex items-center justify-between">
-            <h3 className="font-semibold text-secondary-900">Recent Activity</h3>
-            <Link to="/progress/history" className="text-sm text-primary-600 hover:text-primary-700">View All</Link>
+            <h3 className="font-semibold text-secondary-900">Nýleg virkni</h3>
           </div>
           <div className="divide-y divide-secondary-200">
             {attempts.slice(0, 10).length > 0 ? (
@@ -304,7 +304,7 @@ const Progress = () => {
                     </div>
                     <div>
                       <p className="font-medium text-secondary-900">
-                        {attempt.question?.category || 'Question'}
+                        {attempt.question?.category || 'Spurning'}
                       </p>
                       <p className="text-sm text-secondary-500">
                         {attempt.question?.question?.substring(0, 60)}...
@@ -314,7 +314,7 @@ const Progress = () => {
                   <div className="text-right">
                     <p className="text-sm text-secondary-500">{formatDateTime(attempt.timestamp)}</p>
                     <span className={`badge ${attempt.is_correct ? 'badge-success' : 'badge-danger'}`}>
-                      {attempt.is_correct ? 'Correct' : 'Incorrect'}
+                      {attempt.is_correct ? 'Rétt' : 'Rangt'}
                     </span>
                   </div>
                 </div>
@@ -324,7 +324,7 @@ const Progress = () => {
                 <svg className="w-12 h-12 text-secondary-300 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
                 </svg>
-                <p className="text-secondary-500">No activity yet. Start practicing to see your progress!</p>
+                <p className="text-secondary-500">Engin virkni enn. Byrjaðu að æfa til að sjá framvinduna!</p>
               </div>
             )}
           </div>
@@ -338,8 +338,8 @@ const Progress = () => {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
               </svg>
             </div>
-            <h3 className="font-semibold text-secondary-900 mb-1">Practice Mode</h3>
-            <p className="text-sm text-secondary-500">Target specific categories</p>
+            <h3 className="font-semibold text-secondary-900 mb-1">Æfingar</h3>
+            <p className="text-sm text-secondary-500">Æfðu ákveðna flokka</p>
           </Link>
           <Link to="/exam" className="card-hover p-6 text-center">
             <div className="w-12 h-12 rounded-xl bg-warning-50 text-warning-600 flex items-center justify-center mx-auto mb-4">
@@ -347,8 +347,8 @@ const Progress = () => {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
             </div>
-            <h3 className="font-semibold text-secondary-900 mb-1">Mock Exam</h3>
-            <p className="text-sm text-secondary-500">Full timed test simulation</p>
+            <h3 className="font-semibold text-secondary-900 mb-1">Prófæfing</h3>
+            <p className="text-sm text-secondary-500">Tímasett eftirlíking af prófinu</p>
           </Link>
           <Link to="/road-signs" className="card-hover p-6 text-center">
             <div className="w-12 h-12 rounded-xl bg-success-50 text-success-600 flex items-center justify-center mx-auto mb-4">
@@ -356,8 +356,8 @@ const Progress = () => {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
               </svg>
             </div>
-            <h3 className="font-semibold text-secondary-900 mb-1">Road Signs</h3>
-            <p className="text-sm text-secondary-500">Browse all signs</p>
+            <h3 className="font-semibold text-secondary-900 mb-1">Umferðarmerki</h3>
+            <p className="text-sm text-secondary-500">Skoða öll merki</p>
           </Link>
         </div>
       </div>
