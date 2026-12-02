@@ -55,6 +55,27 @@ npm run dev            # eða: opna index.html beint
 
 Nánari lýsing, uppsetning og skjáskot: `src/practice-app/README.md`.
 
+## Keyra með Docker / Portainer
+
+Appið er tvær myndir á Docker Hub:
+
+- `hauksi/driving-school-app` – framendinn (nginx, `Dockerfile`), áframsendir `/api/` á bakendann
+- `hauksi/driving-school-api` – bakendinn (FastAPI + SQLite, `Dockerfile.api`)
+
+Báðar eru byggðar og birtar sjálfkrafa af GitHub Actions við push á `main`.
+
+**Portainer:** Stacks → Add stack → límdu inn `docker-compose.yml` og settu
+`SECRET_KEY` og `ADMIN_PASSWORD` undir *Environment variables*. Appið er þá á
+`http://<þjónn>:8888`.
+
+**Podman:** `podman kube play podman-kube.yaml` (breyttu `SECRET_KEY` og
+`ADMIN_PASSWORD` í skránni fyrst).
+
+Gagnagrunnurinn (notendur og framvinda) er í `/data` í API-gámnum. Hann er
+búinn til og fylltur með íslenskum spurningum og umferðarmerkjum við fyrstu
+ræsingu; `FORCE_RESEED=true` endurbyggir hann (og eyðir notendum).
+Íslensku textarnir sem `seed.py` notar eru í `data/translations_is.json`.
+
 ## Gagnavinnsla
 
 ```bash

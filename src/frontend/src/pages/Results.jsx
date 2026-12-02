@@ -33,7 +33,7 @@ const Results = () => {
             <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" fill="none" />
             <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
           </svg>
-          <p className="text-secondary-600">Loading results...</p>
+          <p className="text-secondary-600">Hleð niðurstöðum…</p>
         </div>
       </div>
     )
@@ -56,7 +56,7 @@ const Results = () => {
   const isExamMode = session.mode === 'exam'
 
   const categoryStats = sessionQuestions.reduce((acc, q) => {
-    const key = q.category || 'General'
+    const key = q.category || 'Almennt'
     if (!acc[key]) acc[key] = { total: 0, correct: 0 }
     acc[key].total++
     if (answers[q.id] !== undefined && answers[q.id] === q.answer) acc[key].correct++
@@ -82,12 +82,12 @@ const Results = () => {
         {/* Header */}
         <div className="mb-8 text-center">
           <h1 className="text-3xl lg:text-4xl font-bold text-secondary-900 mb-2">
-            {isExamMode ? 'Exam Results' : 'Practice Complete'}
+            {isExamMode ? 'Niðurstöður prófs' : 'Æfingu lokið'}
           </h1>
           <p className="text-secondary-600">
             {isExamMode 
-              ? `Completed on ${formatDateTime(completedAt)}`
-              : `Completed ${sessionQuestions.length} questions`
+              ? `Lokið ${formatDateTime(completedAt)}`
+              : `${sessionQuestions.length} spurningum svarað`
             }
           </p>
         </div>
@@ -108,11 +108,11 @@ const Results = () => {
                 )}
               </div>
               <h2 className={`text-3xl font-bold ${passed ? 'text-success-700' : 'text-danger-700'}`}>
-                {passed ? 'PASSED' : 'FAILED'}
+                {passed ? 'STAÐIÐ' : 'FALLIÐ'}
               </h2>
               {isExamMode && (
                 <p className="text-secondary-600 mt-2">
-                  Pass mark: 90% (45/50 correct)
+                  Lágmarkseinkunn: 90% (45 af 50 rétt)
                 </p>
               )}
             </div>
@@ -153,15 +153,15 @@ const Results = () => {
             <div className="grid grid-cols-3 gap-4 mb-6">
               <div className="p-4 bg-success-50 rounded-xl">
                 <div className="text-2xl font-bold text-success-600">{correctAnswers}</div>
-                <div className="text-xs text-success-700">Correct</div>
+                <div className="text-xs text-success-700">Rétt</div>
               </div>
               <div className="p-4 bg-danger-50 rounded-xl">
                 <div className="text-2xl font-bold text-danger-600">{incorrectAnswers}</div>
-                <div className="text-xs text-danger-700">Incorrect</div>
+                <div className="text-xs text-danger-700">Rangt</div>
               </div>
               <div className="p-4 bg-secondary-50 rounded-xl">
                 <div className="text-2xl font-bold text-secondary-600">{sessionQuestions.length}</div>
-                <div className="text-xs text-secondary-700">Total</div>
+                <div className="text-xs text-secondary-700">Alls</div>
               </div>
             </div>
 
@@ -174,7 +174,7 @@ const Results = () => {
                 <svg className="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
                 </svg>
-                Review Answers
+                Fara yfir svör
               </button>
               <Link
                 to={isExamMode ? '/exam' : '/practice'}
@@ -183,13 +183,13 @@ const Results = () => {
                 <svg className="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
                 </svg>
-                Try Again
+                Reyna aftur
               </Link>
               <Link to="/progress" className="btn-secondary">
                 <svg className="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
                 </svg>
-                View Progress
+                Skoða framvindu
               </Link>
             </div>
           </div>
@@ -200,7 +200,7 @@ const Results = () => {
           <div className="max-w-2xl mx-auto mb-8">
             <div className="card">
               <div className="p-6 border-b border-secondary-200">
-                <h3 className="text-lg font-semibold text-secondary-900">Performance by Category</h3>
+                <h3 className="text-lg font-semibold text-secondary-900">Árangur eftir flokkum</h3>
               </div>
               <div className="divide-y divide-secondary-200">
                 {Object.entries(categoryStats).map(([category, stats]) => (
@@ -208,7 +208,7 @@ const Results = () => {
                     <div>
                       <p className="font-medium text-secondary-900">{category}</p>
                       <p className="text-sm text-secondary-500">
-                        {stats.correct} / {stats.total} correct
+                        {stats.correct} / {stats.total} rétt
                       </p>
                     </div>
                     <div className="w-32 h-2 bg-secondary-200 rounded-full overflow-hidden">
@@ -233,7 +233,7 @@ const Results = () => {
             <div className="bg-white rounded-xl shadow-xl max-w-3xl w-full max-h-[90vh] overflow-hidden animate-slide-up">
               {/* Modal Header */}
               <div className="flex items-center justify-between p-4 border-b border-secondary-200 sticky top-0 bg-white z-10">
-                <h3 className="text-lg font-semibold text-secondary-900">Review Answers</h3>
+                <h3 className="text-lg font-semibold text-secondary-900">Yfirferð svara</h3>
                 <button
                   onClick={() => setShowReview(false)}
                   className="p-2 rounded-lg hover:bg-secondary-100"
@@ -260,9 +260,9 @@ const Results = () => {
                             {index + 1}
                           </span>
                           <div>
-                            <p className="font-medium text-secondary-900">{question.category || 'General'}</p>
+                            <p className="font-medium text-secondary-900">{question.category || 'Almennt'}</p>
                             <p className="text-xs text-secondary-500">
-                              {result.isCorrect ? 'Correct' : 'Incorrect'}
+                              {result.isCorrect ? 'Rétt' : 'Rangt'}
                             </p>
                           </div>
                         </div>
@@ -275,22 +275,22 @@ const Results = () => {
 
                       <div className="grid grid-cols-2 gap-3 mb-3">
                         <div className={`p-3 rounded-lg text-center ${result.userAnswer === true ? 'bg-primary-50 border border-primary-200' : 'bg-white border border-secondary-200'}`}>
-                          <p className="text-sm text-secondary-500">Your Answer</p>
-                          <p className="font-medium text-secondary-900">True</p>
+                          <p className="text-sm text-secondary-500">Þitt svar</p>
+                          <p className="font-medium text-secondary-900">Rétt</p>
                         </div>
                         <div className={`p-3 rounded-lg text-center ${result.userAnswer === false ? 'bg-primary-50 border border-primary-200' : 'bg-white border border-secondary-200'}`}>
-                          <p className="text-sm text-secondary-500">Your Answer</p>
-                          <p className="font-medium text-secondary-900">False</p>
+                          <p className="text-sm text-secondary-500">Þitt svar</p>
+                          <p className="font-medium text-secondary-900">Rangt</p>
                         </div>
                       </div>
 
                       <div className="p-3 rounded-lg bg-success-50 border border-success-200">
-                        <p className="text-sm text-success-700 font-medium">Correct Answer: {result.correctAnswer ? 'True' : 'False'}</p>
+                        <p className="text-sm text-success-700 font-medium">Rétt svar: {result.correctAnswer ? 'Rétt' : 'Rangt'}</p>
                       </div>
 
                       <div className="mt-3 p-3 rounded-lg bg-secondary-100">
                         <p className="text-sm text-secondary-700">
-                          <strong>Explanation:</strong> {question.explanation}
+                          <strong>Skýring:</strong> {question.explanation}
                         </p>
                       </div>
                     </div>
@@ -306,17 +306,17 @@ const Results = () => {
                     disabled={reviewIndex === 0}
                     className="btn-secondary"
                   >
-                    Previous
+                    Fyrri
                   </button>
                   <span className="text-sm text-secondary-500">
-                    Question {reviewIndex + 1} of {sessionQuestions.length}
+                    Spurning {reviewIndex + 1} af {sessionQuestions.length}
                   </span>
                   <button
                     onClick={() => setReviewIndex(Math.min(sessionQuestions.length - 1, reviewIndex + 1))}
                     disabled={reviewIndex === sessionQuestions.length - 1}
                     className="btn-secondary"
                   >
-                    Next
+                    Næsta
                   </button>
                 </div>
               </div>

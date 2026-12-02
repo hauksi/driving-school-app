@@ -3,8 +3,8 @@ import React, { useState } from 'react'
 // Human-readable labels for non-sign reference diagrams. These are scenario
 // images (there is no single traffic sign to name), so we describe the scene.
 const REFERENCE_LABELS = {
-  logregla_engin_merki: 'Traffic control — police officer directing traffic (no signs)',
-  Kross_engin_merki: 'Unmarked intersection (no signs)',
+  logregla_engin_merki: 'Umferðarstjórn – lögregla stjórnar umferð (engin merki)',
+  Kross_engin_merki: 'Ómerkt gatnamót (engin merki)',
 }
 
 // `image_ref` looks like "204_Stöðvunarskylda" (code + Icelandic name) or a
@@ -24,7 +24,7 @@ const parseRef = (ref) => {
  * image. If real assets are added later under `public/signs/<image_ref>.png`
  * they are displayed automatically.
  */
-const QuestionImage = ({ imageRef, alt = 'Question illustration' }) => {
+const QuestionImage = ({ imageRef, alt = 'Mynd með spurningu' }) => {
   const [errored, setErrored] = useState(false)
 
   if (!imageRef || imageRef === 'N/A') return null
@@ -51,7 +51,7 @@ const QuestionImage = ({ imageRef, alt = 'Question illustration' }) => {
         <div className="mx-auto mb-3 inline-flex h-16 min-w-16 items-center justify-center rounded-full bg-primary-50 px-3 font-bold text-primary-700">
           {parsed?.code || '—'}
         </div>
-        <p className="text-xs uppercase tracking-wide text-secondary-500">Road sign reference</p>
+        <p className="text-xs uppercase tracking-wide text-secondary-500">Umferðarmerki</p>
         <p className="mt-1 text-lg font-semibold text-secondary-900">{label}</p>
       </div>
     </div>

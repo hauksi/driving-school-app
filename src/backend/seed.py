@@ -17,6 +17,7 @@ of questions actually seeded (declared == actual).
 """
 import json
 import csv
+import os
 from datetime import datetime
 from pathlib import Path
 
@@ -32,6 +33,30 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = REPO_ROOT / "data"
 QUESTIONS_JSON = DATA_DIR / "icelandic_driving_theory_test.json"
 ROAD_SIGNS_CSV = DATA_DIR / "icelandic_road_signs.csv"
+
+# Icelandic text for categories, questions and road signs (the source data
+# above is in English). Road sign texts also come from the Icelandic sign
+# catalogue in src/driving-db/ where a sign is listed there.
+TRANSLATIONS_IS = DATA_DIR / "translations_is.json"
+SIGNS_IS_JSON = REPO_ROOT / "src" / "driving-db" / "islensk-umferdarmerki-og-reglur.json"
+
+# SEED_LANGUAGE=en keeps the original English content.
+SEED_LANGUAGE = os.environ.get("SEED_LANGUAGE", "is").lower()
+
+
+def _load_is() -> dict:
+    if SEED_LANGUAGE != "is" or not TRANSLATIONS_IS.exists():
+        return {}
+    with open(TRANSLATIONS_IS, "r", encoding="utf-8") as f:
+        tr = json.load(f)
+    if SIGNS_IS_JSON.exists():
+        with open(SIGNS_IS_JSON, "r", encoding="utf-8") as f:
+            catalogue = json.load(f).get("faerslur", [])
+        tr["sign_catalogue"] = {e["id"]: e for e in catalogue if e.get("id")}
+    return tr
+
+
+TR = _load_is()
 
 
 def _norm(name: str) -> str:
@@ -58,12 +83,13 @@ def load_categories_from_json(session: Session) -> dict:
             by_norm[_norm(cat_data["category"])] = existing.id
             continue
 
+        is_cat = TR.get("categories", {}).get(cat_data["category"], {})
         category = Category(
             name=cat_data["category"],
-            name_icelandic=cat_data["icelandic"],
+            name_icelandic=is_cat.get("name", cat_data["icelandic"]),
             question_count=cat_data["question_count"],
-            topics=json.dumps(cat_data["topics"]),
-            focus=cat_data["focus"],
+            topics=json.dumps(is_cat.get("topics", cat_data["topics"]), ensure_ascii=False),
+            focus=is_cat.get("focus", cat_data["focus"]),
         )
         session.add(category)
         session.flush()
@@ -89,7 +115,9 @@ def load_questions_from_json(session: Session, category_map: dict) -> int:
     questions_loaded = 0
     skipped = []
 
-    for q_data in data.get("sample_questions", []):
+    is_questions = TR.get("questions", [])
+
+    for idx, q_data in enumerate(data.get("sample_questions", [])):
         category_name = q_data["category"]
         category_id = category_map.get(category_name) or category_map.get(_norm(category_name))
 
@@ -98,6 +126,10 @@ def load_questions_from_json(session: Session, category_map: dict) -> int:
             continue
 
         question_text = q_data["question"]
+        explanation = q_data["explanation"]
+        if idx < len(is_questions):
+            question_text = is_questions[idx]["q"]
+            explanation = is_questions[idx]["e"]
         existing = session.exec(
             select(Question).where(
                 Question.category_id == category_id,
@@ -116,7 +148,7 @@ def load_questions_from_json(session: Session, category_map: dict) -> int:
             question=question_text,
             image_ref=image_ref,
             answer=bool(q_data["answer"]),
-            explanation=q_data["explanation"],
+            explanation=explanation,
             difficulty=DifficultyLevel.MEDIUM,
         ))
         questions_loaded += 1
@@ -141,14 +173,26 @@ def load_road_signs_from_csv(session: Session) -> int:
             if existing:
                 continue
 
+            description, shape, colors = row["description"], row["shape"], row["colors"]
+            if TR:
+                entry = TR.get("sign_catalogue", {}).get(row["code"])
+                if entry and (entry.get("merking") or entry.get("lysing")):
+                    description = " ".join(
+                        t for t in (entry.get("merking"), entry.get("lysing")) if t
+                    )
+                else:
+                    description = TR.get("road_sign_descriptions", {}).get(row["code"], description)
+                shape = TR.get("road_sign_shapes", {}).get(shape, shape)
+                colors = TR.get("road_sign_colors", {}).get(colors, colors)
+
             session.add(RoadSign(
                 series=row["series"],
                 code=row["code"],
                 name_icelandic=row["name_icelandic"],
                 name_en=row["name_en"],
-                description=row["description"],
-                shape=row["shape"],
-                colors=row["colors"],
+                description=description,
+                shape=shape,
+                colors=colors,
             ))
             signs_loaded += 1
 
@@ -159,7 +203,9 @@ def load_road_signs_from_csv(session: Session) -> int:
 
 def create_admin_user(session: Session):
     """Create default admin user."""
-    admin_email = "admin@example.com"
+    from config import settings
+    admin_email = settings.admin_email
+    admin_password = settings.admin_password
 
     existing = session.exec(select(User).where(User.email == admin_email)).first()
     if existing:
@@ -168,12 +214,12 @@ def create_admin_user(session: Session):
 
     session.add(User(
         email=admin_email,
-        hashed_password=get_password_hash("admin123"),
+        hashed_password=get_password_hash(admin_password),
         is_admin=True,
         is_active=True,
     ))
     session.commit()
-    print("Created admin user: admin@example.com / admin123")
+    print(f"Created admin user: {admin_email}")
 
 
 def create_demo_user(session: Session):
@@ -223,7 +269,9 @@ def main():
         load_questions_from_json(session, category_map)
         load_road_signs_from_csv(session)
         create_admin_user(session)
-        create_demo_user(session)
+        # The demo account has a published password; skip it on real deployments.
+        if os.environ.get("SEED_DEMO_USER", "true").lower() in ("1", "true", "yes"):
+            create_demo_user(session)
         update_category_question_counts(session)
 
     print("Database seeding completed!")

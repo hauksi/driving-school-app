@@ -3,7 +3,8 @@
 # Ökupróf – driving-school-app frontend image.
 #
 # Builds the React + Vite PWA under src/frontend/ and serves the static
-# production bundle with nginx. Build context is the repository root.
+# production bundle with nginx, forwarding /api/ to the backend image
+# (Dockerfile.api). Build context is the repository root.
 #
 #   docker build -t <user>/driving-school-app:<version> -t <user>/driving-school-app:latest .
 
@@ -31,7 +32,11 @@ LABEL org.opencontainers.image.title="driving-school-app" \
       org.opencontainers.image.version="${APP_VERSION}" \
       org.opencontainers.image.licenses="MIT"
 
-COPY nginx.conf /etc/nginx/conf.d/default.conf
+# nginx.conf is a template: ${API_UPSTREAM} is the backend's host:port
+# (the "api" service in docker-compose, 127.0.0.1:8000 in a podman pod).
+ENV API_UPSTREAM=api:8000 \
+    NGINX_ENTRYPOINT_LOCAL_RESOLVERS=1
+COPY nginx.conf /etc/nginx/templates/default.conf.template
 COPY --from=builder /app/dist /usr/share/nginx/html
 
 EXPOSE 80

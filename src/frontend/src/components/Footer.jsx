@@ -7,21 +7,18 @@ const Footer = () => {
 
   const footerLinks = {
     product: [
-      { label: 'Practice Mode', href: '/practice' },
-      { label: 'Mock Exam', href: '/exam' },
-      { label: 'Progress Dashboard', href: '/progress' },
-      { label: 'Road Signs', href: '/road-signs' },
+      { label: 'Æfingar', href: '/practice' },
+      { label: 'Prófæfing', href: '/exam' },
+      { label: 'Framvinda', href: '/progress' },
+      { label: 'Umferðarmerki', href: '/road-signs' },
     ],
     resources: [
-      { label: 'Icelandic Traffic Rules', href: 'https://www.vegagerdin.is/english/' },
-      { label: 'Road Sign Guide', href: 'https://www.vegagerdin.is/english/road-signs/' },
-      { label: 'Practice Tests', href: '/practice' },
+      { label: 'Ökunám á Ísland.is', href: 'https://island.is/okunam' },
+      { label: 'Reglugerð um umferðarmerki', href: 'https://island.is/reglugerdir/nr/0250-2024' },
+      { label: 'Samgöngustofa', href: 'https://www.samgongustofa.is' },
     ],
-    legal: [
-      { label: 'Privacy Policy', href: '/privacy' },
-      { label: 'Terms of Service', href: '/terms' },
-      { label: 'Cookie Policy', href: '/cookies' },
-    ],
+    // No legal pages exist yet; links to /privacy etc. just bounced to Home.
+    legal: [],
   }
 
   return (
@@ -30,20 +27,20 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Brand */}
           <div>
-            <Link to="/" className="flex items-center gap-2 mb-4" aria-label="Home">
+            <Link to="/" className="flex items-center gap-2 mb-4" aria-label="Forsíða">
               <svg className="w-8 h-8 text-primary-600" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z" />
               </svg>
-              <span className="text-xl font-bold text-secondary-900">Icelandic Driving Test</span>
+              <span className="text-xl font-bold text-secondary-900">Ökupróf</span>
             </Link>
             <p className="text-secondary-600 text-sm max-w-xs">
-              Practice for your Icelandic driving theory test with realistic questions, timed mock exams, and a comprehensive road sign reference.
+              Æfðu þig fyrir bóklega ökuprófið með raunhæfum spurningum, tímasettum prófæfingum og ítarlegu yfirliti yfir umferðarmerki.
             </p>
           </div>
 
           {/* Product links */}
           <div>
-            <h3 className="font-semibold text-secondary-900 mb-4">Product</h3>
+            <h3 className="font-semibold text-secondary-900 mb-4">Æfingar</h3>
             <ul className="space-y-2">
               {footerLinks.product.map((link) => (
                 <li key={link.href}>
@@ -60,7 +57,7 @@ const Footer = () => {
 
           {/* Resources */}
           <div>
-            <h3 className="font-semibold text-secondary-900 mb-4">Resources</h3>
+            <h3 className="font-semibold text-secondary-900 mb-4">Gagnlegir tenglar</h3>
             <ul className="space-y-2">
               {footerLinks.resources.map((link) => (
                 <li key={link.href}>
@@ -84,7 +81,7 @@ const Footer = () => {
         <div className="mt-8 pt-8 border-t border-secondary-200">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-secondary-500 text-sm">
-              © {currentYear} Icelandic Driving Theory Test. All rights reserved.
+              © {currentYear} Ökupróf – æfingavefur. Allur réttur áskilinn.
             </p>
             <div className="flex items-center gap-6">
               {footerLinks.legal.map((link) => (

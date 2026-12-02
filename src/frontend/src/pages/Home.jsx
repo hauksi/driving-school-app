@@ -5,29 +5,29 @@ const Home = () => {
   const features = [
     {
       icon: 'book-open',
-      title: 'Practice Mode',
-      description: 'Answer random questions by category with instant feedback and detailed explanations for every answer.',
+      title: 'Æfingar',
+      description: 'Svaraðu spurningum eftir flokkum og fáðu strax að vita hvort svarið er rétt, með skýringu við hverja spurningu.',
       href: '/practice',
       color: 'primary',
     },
     {
       icon: 'clock',
-      title: 'Mock Exam',
-      description: 'Take a full timed exam simulation with 50 questions. Get pass/fail results and review your answers.',
+      title: 'Prófæfing',
+      description: 'Taktu tímasett æfingapróf með 50 spurningum. Sjáðu hvort þú stæðist og farðu yfir svörin.',
       href: '/exam',
       color: 'warning',
     },
     {
       icon: 'bar-chart-2',
-      title: 'Progress Dashboard',
-      description: 'Track your performance per category, identify weak areas, and maintain your learning streak.',
+      title: 'Framvinda',
+      description: 'Fylgstu með árangri í hverjum flokki, finndu veiku blettina og haltu æfingarröðinni gangandi.',
       href: '/progress',
       color: 'success',
     },
     {
       icon: 'signpost',
-      title: 'Road Sign Reference',
-      description: 'Browse all Icelandic road signs organized by series. Search by code, name, or description.',
+      title: 'Umferðarmerki',
+      description: 'Skoðaðu öll íslensk umferðarmerki eftir flokkum. Leitaðu eftir númeri, heiti eða lýsingu.',
       href: '/road-signs',
       color: 'secondary',
     },
@@ -74,21 +74,21 @@ const Home = () => {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-primary-500"></span>
               </span>
-              Works offline • Installable PWA • Free forever
+              Virkar án nettengingar • Hægt að setja upp sem app • Alltaf ókeypis
             </div>
             <h1 className="text-4xl lg:text-6xl font-bold text-secondary-900 tracking-tight mb-6 text-balance">
-              Ace Your Icelandic{' '}
-              <span className="text-primary-600">Driving Theory Test</span>
+              Náðu{' '}
+              <span className="text-primary-600">bóklega ökuprófinu</span>
             </h1>
             <p className="text-lg lg:text-xl text-secondary-600 mb-10 max-w-2xl mx-auto">
-              Practice with real exam questions, take timed mock tests, track your progress, and master every road sign. Built for Iceland's driving theory test.
+              Æfðu þig á spurningum í anda prófsins, taktu tímasett æfingapróf, fylgstu með framförum og lærðu öll umferðarmerkin. Sniðið að íslenska bóklega ökuprófinu.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link to="/practice" className="btn-primary text-lg px-8 py-3">
-                Start Practicing Free
+                Byrja að æfa
               </Link>
               <Link to="/exam" className="btn-outline text-lg px-8 py-3">
-                Try Mock Exam
+                Prófa æfingapróf
               </Link>
             </div>
           </div>
@@ -100,10 +100,10 @@ const Home = () => {
         <div className="container-main">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-secondary-900 mb-4">
-              Everything You Need to Pass
+              Allt sem þú þarft til að ná prófinu
             </h2>
             <p className="text-secondary-600 text-lg">
-              Four powerful tools designed to help you master the Icelandic driving theory test at your own pace.
+              Fjögur verkfæri sem hjálpa þér að ná tökum á bóklega ökuprófinu á þínum eigin hraða.
             </p>
           </div>
 
@@ -120,7 +120,7 @@ const Home = () => {
                 <h3 className="text-xl font-semibold text-secondary-900 mb-2">{feature.title}</h3>
                 <p className="text-secondary-600 flex-1 mb-4">{feature.description}</p>
                 <span className="font-medium text-primary-600 hover:text-primary-700 flex items-center gap-1">
-                  Get started
+                  Byrja
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                   </svg>
@@ -136,10 +136,10 @@ const Home = () => {
         <div className="container-main">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-secondary-900 mb-4">
-              How It Works
+              Svona virkar þetta
             </h2>
             <p className="text-secondary-600 text-lg">
-              Simple steps to prepare for your driving theory test.
+              Einföld skref til að undirbúa þig fyrir bóklega prófið.
             </p>
           </div>
 
@@ -147,18 +147,18 @@ const Home = () => {
             {[
               {
                 step: '01',
-                title: 'Choose Your Mode',
-                description: 'Pick practice mode for targeted learning or mock exam for full test simulation.',
+                title: 'Veldu æfingu',
+                description: 'Veldu æfingar til að einbeita þér að ákveðnum efnisþáttum eða æfingapróf sem líkir eftir prófinu sjálfu.',
               },
               {
                 step: '02',
-                title: 'Answer Questions',
-                description: 'Get instant feedback with explanations. Learn from every mistake.',
+                title: 'Svaraðu spurningum',
+                description: 'Fáðu strax endurgjöf með skýringum og lærðu af hverri villu.',
               },
               {
                 step: '03',
-                title: 'Track Progress',
-                description: 'Monitor your improvement with detailed stats, weak area identification, and streaks.',
+                title: 'Fylgstu með framförum',
+                description: 'Sjáðu framfarirnar í tölfræði, finndu veiku blettina og haltu röðinni gangandi.',
               },
             ].map((item) => (
               <div key={item.step} className="text-center">
@@ -177,17 +177,17 @@ const Home = () => {
       <section className="py-20 lg:py-28 bg-secondary-900">
         <div className="container-main text-center">
           <h2 className="text-3xl lg:text-4xl font-bold text-white mb-4">
-            Ready to Pass Your Test?
+            Tilbúin(n) að ná prófinu?
           </h2>
           <p className="text-secondary-300 text-lg mb-8 max-w-2xl mx-auto">
-            Join thousands of learners who have successfully prepared for their Icelandic driving theory test. Start practicing today — completely free.
+            Byrjaðu að æfa þig í dag – það kostar ekkert.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link to="/practice" className="btn-success text-lg px-8 py-3 bg-success-500 hover:bg-success-600">
-              Start Free Practice
+              Byrja að æfa
             </Link>
             <Link to="/road-signs" className="btn-outline text-lg px-8 py-3 border-secondary-300 text-white hover:bg-secondary-800">
-              Browse Road Signs
+              Skoða umferðarmerki
             </Link>
           </div>
         </div>

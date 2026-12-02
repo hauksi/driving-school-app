@@ -1,12 +1,10 @@
 import React, { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
 import { useAppSelector, useAppDispatch } from '../hooks/useRedux'
 import { loginUser, registerUser, fetchCurrentUser } from '../store/slices/authSlice'
 import { closeAllModals } from '../store/slices/uiSlice'
 
 const AuthModal = ({ mode, onSwitchMode }) => {
   const dispatch = useAppDispatch()
-  const navigate = useNavigate()
   const { isLoading, error } = useAppSelector((state) => state.auth)
   const [formData, setFormData] = useState({ email: '', password: '', confirmPassword: '' })
   const [localError, setLocalError] = useState('')
@@ -22,11 +20,11 @@ const AuthModal = ({ mode, onSwitchMode }) => {
 
     if (mode === 'register') {
       if (formData.password !== formData.confirmPassword) {
-        setLocalError('Passwords do not match')
+        setLocalError('Lykilorðin stemma ekki')
         return
       }
       if (formData.password.length < 8) {
-        setLocalError('Password must be at least 8 characters')
+        setLocalError('Lykilorð þarf að vera minnst 8 stafir')
         return
       }
     }
@@ -38,24 +36,32 @@ const AuthModal = ({ mode, onSwitchMode }) => {
         await dispatch(registerUser({ email: formData.email, password: formData.password })).unwrap()
       }
       dispatch(fetchCurrentUser())
+      // Stay on the current page (e.g. Practice) so the user can carry on.
       dispatch(closeAllModals())
-      navigate('/')
     } catch (err) {
-      setLocalError(err || 'Authentication failed')
+      setLocalError(err || 'Innskráning mistókst')
     }
   }
 
   return (
-    <div className="fixed inset-0 bg-black/50 flex items-center justify-center p-4 z-50 animate-fade-in">
+    <div
+      className="fixed inset-0 bg-black/50 flex items-center justify-center p-4 z-50 animate-fade-in"
+      onClick={(e) => { if (e.target === e.currentTarget) dispatch(closeAllModals()) }}
+      onKeyDown={(e) => { if (e.key === 'Escape') dispatch(closeAllModals()) }}
+      role="dialog"
+      aria-modal="true"
+    >
       <div className="bg-white rounded-xl shadow-xl w-full max-w-md animate-slide-up">
         <div className="p-6">
           <div className="flex items-center justify-between mb-6">
             <h2 className="text-2xl font-bold text-secondary-900">
-              {mode === 'login' ? 'Welcome Back' : 'Create Account'}
+              {mode === 'login' ? 'Velkomin aftur' : 'Stofna aðgang'}
             </h2>
             <button
+              type="button"
               onClick={() => dispatch(closeAllModals())}
               className="p-2 rounded-lg hover:bg-secondary-100"
+              aria-label="Loka"
             >
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -71,7 +77,7 @@ const AuthModal = ({ mode, onSwitchMode }) => {
 
           <form onSubmit={handleSubmit} className="space-y-4">
             <div>
-              <label htmlFor="email" className="label">Email</label>
+              <label htmlFor="email" className="label">Netfang</label>
               <input
                 id="email"
                 name="email"
@@ -79,7 +85,7 @@ const AuthModal = ({ mode, onSwitchMode }) => {
                 value={formData.email}
                 onChange={handleChange}
                 className="input"
-                placeholder="you@example.com"
+                placeholder="netfang@daemi.is"
                 required
                 autoComplete="email"
                 disabled={isLoading}
@@ -87,7 +93,7 @@ const AuthModal = ({ mode, onSwitchMode }) => {
             </div>
 
             <div>
-              <label htmlFor="password" className="label">Password</label>
+              <label htmlFor="password" className="label">Lykilorð</label>
               <input
                 id="password"
                 name="password"
@@ -104,7 +110,7 @@ const AuthModal = ({ mode, onSwitchMode }) => {
 
             {mode === 'register' && (
               <div>
-                <label htmlFor="confirmPassword" className="label">Confirm Password</label>
+                <label htmlFor="confirmPassword" className="label">Staðfesta lykilorð</label>
                 <input
                   id="confirmPassword"
                   name="confirmPassword"
@@ -131,21 +137,21 @@ const AuthModal = ({ mode, onSwitchMode }) => {
                     <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" fill="none" />
                     <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
                   </svg>
-                  {mode === 'login' ? 'Signing in...' : 'Creating account...'}
+                  {mode === 'login' ? 'Skrái inn…' : 'Stofna aðgang…'}
                 </span>
               ) : (
-                mode === 'login' ? 'Sign In' : 'Create Account'
+                mode === 'login' ? 'Skrá inn' : 'Stofna aðgang'
               )}
             </button>
           </form>
 
           <p className="mt-6 text-center text-secondary-600 text-sm">
-            {mode === 'login' ? "Don't have an account?" : 'Already have an account?'}
+            {mode === 'login' ? 'Ertu ekki með aðgang?' : 'Ertu nú þegar með aðgang?'}
             <button
               onClick={onSwitchMode}
               className="ml-2 text-primary-600 hover:text-primary-700 font-medium"
             >
-              {mode === 'login' ? 'Sign up' : 'Sign in'}
+              {mode === 'login' ? 'Nýskráning' : 'Skrá inn'}
             </button>
           </p>
         </div>

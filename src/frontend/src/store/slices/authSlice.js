@@ -1,6 +1,29 @@
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit'
 import api from '../../api/client'
 
+// Turn API error details into a message the user can read (in Icelandic).
+// FastAPI validation errors arrive as an array of objects, which cannot be
+// rendered directly, so they are mapped to a generic message too.
+const AUTH_ERRORS = {
+  'Incorrect email or password': 'Rangt netfang eða lykilorð',
+  'Email already registered': 'Netfangið er þegar skráð',
+  'Inactive user': 'Aðgangurinn er óvirkur',
+  'Could not validate credentials': 'Innskráning rann út, skráðu þig inn aftur',
+}
+
+const authErrorMessage = (error, fallback) => {
+  if (!error.response) return 'Ekki náðist samband við þjóninn'
+  const detail = error.response.data?.detail
+  if (Array.isArray(detail)) {
+    const fields = detail.map((d) => d?.loc?.[d.loc.length - 1])
+    if (fields.includes('email')) return 'Ógilt netfang'
+    if (fields.includes('password')) return 'Ógilt lykilorð'
+    return fallback
+  }
+  if (typeof detail === 'string') return AUTH_ERRORS[detail] || detail
+  return fallback
+}
+
 // Async thunks
 export const loginUser = createAsyncThunk(
   'auth/login',
@@ -9,7 +32,7 @@ export const loginUser = createAsyncThunk(
       const response = await api.post('/auth/login', { email, password })
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Login failed')
+      return rejectWithValue(authErrorMessage(error, 'Innskráning mistókst'))
     }
   }
 )
@@ -18,10 +41,13 @@ export const registerUser = createAsyncThunk(
   'auth/register',
   async ({ email, password }, { rejectWithValue }) => {
     try {
-      const response = await api.post('/auth/register', { email, password })
+      // /auth/register only creates the account (no token), so sign straight
+      // in afterwards; otherwise the new user stayed logged out.
+      await api.post('/auth/register', { email, password })
+      const response = await api.post('/auth/login', { email, password })
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Registration failed')
+      return rejectWithValue(authErrorMessage(error, 'Nýskráning mistókst'))
     }
   }
 )
@@ -33,7 +59,7 @@ export const fetchCurrentUser = createAsyncThunk(
       const response = await api.get('/auth/me')
       return response.data
     } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Failed to fetch user')
+      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að sækja gögn')
     }
   }
 )

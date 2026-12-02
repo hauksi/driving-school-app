@@ -194,7 +194,7 @@ const Quiz = () => {
             <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" fill="none" />
             <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
           </svg>
-          <p className="text-secondary-600">Loading question...</p>
+          <p className="text-secondary-600">Hleð spurningu…</p>
         </div>
       </div>
     )
@@ -221,7 +221,7 @@ const Quiz = () => {
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center gap-4">
               <span className="text-sm font-medium text-secondary-700">
-                {isPracticeMode ? 'Practice Mode' : 'Mock Exam'}
+                {isPracticeMode ? 'Æfing' : 'Prófæfing'}
               </span>
               <div className="w-48 hidden sm:block">
                 <div className="progress-bar">
@@ -232,7 +232,7 @@ const Quiz = () => {
                 </div>
               </div>
               <span className="text-sm text-secondary-500 hidden sm:block">
-                Question {currentQuestionIndex + 1} of {totalQuestions}
+                Spurning {currentQuestionIndex + 1} af {totalQuestions}
               </span>
             </div>
 
@@ -257,10 +257,10 @@ const Quiz = () => {
               <div className="mb-6">
                 <div className="flex items-center justify-between gap-4 mb-4">
                   <span className="badge badge-primary">
-                    {currentQuestion.category || 'General'}
+                    {currentQuestion.category || 'Almennt'}
                   </span>
                   <span className="badge badge-secondary">
-                    {currentQuestion.difficulty || 'Medium'}
+                    {({ easy: 'Létt', medium: 'Miðlungs', hard: 'Erfið' })[currentQuestion.difficulty] || 'Miðlungs'}
                   </span>
                 </div>
                 
@@ -275,8 +275,8 @@ const Quiz = () => {
               {/* Answer Options */}
               <div className="space-y-3 mb-6">
                 {[
-                  { value: true, label: 'True', icon: 'check' },
-                  { value: false, label: 'False', icon: 'x' },
+                  { value: true, label: 'Rétt', icon: 'check' },
+                  { value: false, label: 'Rangt', icon: 'x' },
                 ].map((option) => (
                   <button
                     key={option.value}
@@ -320,7 +320,7 @@ const Quiz = () => {
                     disabled={selectedAnswer === null || isSubmitting}
                     className="btn-primary w-full py-3 disabled:opacity-50"
                   >
-                    {isSubmitting ? 'Submitting...' : 'Submit Answer'}
+                    {isSubmitting ? 'Sendi…' : 'Staðfesta svar'}
                   </button>
                 )}
               </div>
@@ -342,10 +342,10 @@ const Quiz = () => {
                     </div>
                     <div className="flex-1">
                       <h4 className={`font-semibold ${feedbackData.isCorrect ? 'text-success-800' : 'text-danger-800'}`}>
-                        {feedbackData.isCorrect ? 'Correct!' : 'Incorrect'}
+                        {feedbackData.isCorrect ? 'Rétt!' : 'Rangt'}
                       </h4>
                       <p className="text-sm mt-1 text-secondary-700">
-                        The correct answer is: <strong>{feedbackData.correctAnswer ? 'True' : 'False'}</strong>
+                        Rétt svar er: <strong>{feedbackData.correctAnswer ? 'Rétt' : 'Rangt'}</strong>
                       </p>
                       <p className="text-sm mt-2 text-secondary-600">{feedbackData.explanation}</p>
                     </div>
@@ -363,7 +363,7 @@ const Quiz = () => {
                   <svg className="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
                   </svg>
-                  Previous
+                  Fyrri
                 </button>
 
                 <div className="flex items-center gap-2 text-sm text-secondary-500">
@@ -375,7 +375,7 @@ const Quiz = () => {
                     onClick={handleNextQuestion}
                     className="btn-primary"
                   >
-                    Next Question
+                    Næsta spurning
                     <svg className="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                     </svg>
@@ -386,7 +386,7 @@ const Quiz = () => {
                     disabled={selectedAnswer === null || isSubmitting}
                     className="btn-primary"
                   >
-                    Submit
+                    Ljúka prófi
                     <svg className="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                     </svg>
@@ -396,7 +396,7 @@ const Quiz = () => {
                     onClick={handleNextQuestion}
                     className="btn-primary"
                   >
-                    Next Question
+                    Næsta spurning
                     <svg className="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                     </svg>
@@ -410,7 +410,7 @@ const Quiz = () => {
           {isExamMode && (
             <div className="card mt-6 animate-slide-up">
               <div className="p-4 border-b border-secondary-200">
-                <h3 className="font-medium text-secondary-900">Question Navigator</h3>
+                <h3 className="font-medium text-secondary-900">Yfirlit spurninga</h3>
               </div>
               <div className="p-4">
                 <div className="grid grid-cols-10 gap-2">
@@ -446,7 +446,7 @@ const Quiz = () => {
                 if (isExamMode && timer.isRunning) {
                   dispatch(pauseTimer())
                 }
-                if (confirm('Are you sure you want to exit? Your progress will be lost.')) {
+                if (confirm('Ertu viss um að þú viljir hætta? Svörin þín glatast.')) {
                   dispatch(clearSession())
                   navigate(isPracticeMode ? '/practice' : '/exam')
                 } else if (isExamMode) {
@@ -455,7 +455,7 @@ const Quiz = () => {
               }}
               className="btn-ghost text-sm"
             >
-              Exit {isPracticeMode ? 'Practice' : 'Exam'}
+              Hætta {isPracticeMode ? 'æfingu' : 'prófi'}
             </button>
           </div>
         </div>

@@ -1,25 +1,39 @@
 import React, { useEffect, useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, useSearchParams } from 'react-router-dom'
 import { useAppSelector, useAppDispatch } from '../hooks/useRedux'
 import { fetchCategories, fetchRandomQuestions } from '../store/slices/questionsSlice'
 import { fetchOverallProgress } from '../store/slices/progressSlice'
+import { openModal } from '../store/slices/uiSlice'
 
 const Practice = () => {
   const dispatch = useAppDispatch()
   const navigate = useNavigate()
   const { categories, isLoading: questionsLoading } = useAppSelector((state) => state.questions)
   const { overall } = useAppSelector((state) => state.progress)
-  const [selectedCategory, setSelectedCategory] = useState(null)
+  const { isAuthenticated } = useAppSelector((state) => state.auth)
+  const [searchParams] = useSearchParams()
+  // The progress page links here as /practice?category=<id>; preselect it.
+  const [selectedCategory, setSelectedCategory] = useState(() => {
+    const id = Number(searchParams.get('category'))
+    return Number.isInteger(id) && id > 0 ? id : null
+  })
   const [questionCount, setQuestionCount] = useState(10)
   const [isStarting, setIsStarting] = useState(false)
 
   useEffect(() => {
     dispatch(fetchCategories())
-    dispatch(fetchOverallProgress())
-  }, [dispatch])
+    // Progress is per-user; only ask for it when signed in (it 401s otherwise).
+    if (isAuthenticated) dispatch(fetchOverallProgress())
+  }, [dispatch, isAuthenticated])
 
   const handleStartPractice = async () => {
     if (isStarting) return
+    // Quizzes save answers to the user's account, so ask them to sign in first
+    // instead of navigating to a protected route that bounces them home.
+    if (!isAuthenticated) {
+      dispatch(openModal('login'))
+      return
+    }
     setIsStarting(true)
     try {
       await dispatch(fetchRandomQuestions({
@@ -56,9 +70,9 @@ const Practice = () => {
       <div className="container-main py-8 lg:py-12">
         {/* Header */}
         <div className="mb-8">
-          <h1 className="text-3xl lg:text-4xl font-bold text-secondary-900 mb-2">Practice Mode</h1>
+          <h1 className="text-3xl lg:text-4xl font-bold text-secondary-900 mb-2">Æfingar</h1>
           <p className="text-secondary-600 text-lg">
-            Choose a category and number of questions. Get instant feedback with explanations.
+            Veldu flokk og fjölda spurninga. Þú færð strax að vita hvort svarið er rétt, ásamt skýringu.
           </p>
         </div>
 
@@ -68,7 +82,7 @@ const Practice = () => {
           <div className="lg:col-span-1">
             <div className="card overflow-hidden">
               <div className="p-4 border-b border-secondary-200">
-                <h2 className="text-lg font-semibold text-secondary-900">Select Category</h2>
+                <h2 className="text-lg font-semibold text-secondary-900">Veldu flokk</h2>
               </div>
               <div className="divide-y divide-secondary-200">
                 {categories.map((category) => {
@@ -93,12 +107,11 @@ const Practice = () => {
                           </svg>
                         )}
                       </div>
-                      <p className="text-sm text-secondary-500 mb-2">{category.name}</p>
                       <div className="flex items-center justify-between text-xs text-secondary-500">
-                        <span>{category.question_count} questions</span>
+                        <span>{category.question_count} spurningar</span>
                         {progress.answered > 0 && (
                           <span className={`font-medium ${progress.accuracy >= 70 ? 'text-success-600' : progress.accuracy >= 50 ? 'text-warning-600' : 'text-danger-600'}`}>
-                            {progress.accuracy}% accuracy
+                            {progress.accuracy}% rétt
                           </span>
                         )}
                       </div>
@@ -116,14 +129,14 @@ const Practice = () => {
               </div>
               {categories.length === 0 && !questionsLoading && (
                 <div className="p-8 text-center text-secondary-500">
-                  No categories available
+                  Engir flokkar tiltækir
                 </div>
               )}
             </div>
 
             {/* Question Count */}
             <div className="card mt-4 p-4">
-              <h3 className="font-medium text-secondary-900 mb-3">Number of Questions</h3>
+              <h3 className="font-medium text-secondary-900 mb-3">Fjöldi spurninga</h3>
               <div className="space-y-2">
                 {[5, 10, 15, 20].map((count) => (
                   <button
@@ -136,7 +149,7 @@ const Practice = () => {
                     }`}
                   >
                     <div className="flex items-center justify-between">
-                      <span className="font-medium text-secondary-900">{count} questions</span>
+                      <span className="font-medium text-secondary-900">{count} spurningar</span>
                       <span className="text-sm text-secondary-500">
                         ~{Math.ceil(count * 1.5)} min
                       </span>
@@ -158,13 +171,12 @@ const Practice = () => {
                         <h2 className="text-xl font-semibold text-secondary-900">
                           {selectedCategoryData?.name_icelandic}
                         </h2>
-                        <p className="text-secondary-600 mt-1">{selectedCategoryData?.name}</p>
                         <p className="text-sm text-secondary-500 mt-2">{selectedCategoryData?.focus}</p>
                       </div>
                       <div className="flex items-center gap-4 text-sm text-secondary-500">
-                        <span>{selectedCategoryData?.question_count} questions available</span>
+                        <span>{selectedCategoryData?.question_count} spurningar í boði</span>
                         <span>•</span>
-                        <span>{questionCount} selected</span>
+                        <span>{questionCount} valdar</span>
                       </div>
                     </div>
                   </div>
@@ -172,20 +184,20 @@ const Practice = () => {
                   <div className="p-6">
                     <div className="space-y-4 mb-6">
                       <div>
-                        <h3 className="font-medium text-secondary-900 mb-3">Your Progress in This Category</h3>
+                        <h3 className="font-medium text-secondary-900 mb-3">Framvinda þín í þessum flokki</h3>
                         {selectedCategoryProgress && (
                           <div className="grid grid-cols-3 gap-4">
                             <div className="text-center p-4 bg-secondary-50 rounded-xl">
                               <div className="text-2xl font-bold text-secondary-900">{selectedCategoryProgress.answered}</div>
-                              <div className="text-xs text-secondary-500">Answered</div>
+                              <div className="text-xs text-secondary-500">Svarað</div>
                             </div>
                             <div className="text-center p-4 bg-secondary-50 rounded-xl">
                               <div className="text-2xl font-bold text-success-600">{selectedCategoryProgress.correct}</div>
-                              <div className="text-xs text-secondary-500">Correct</div>
+                              <div className="text-xs text-secondary-500">Rétt</div>
                             </div>
                             <div className="text-center p-4 bg-secondary-50 rounded-xl">
                               <div className="text-2xl font-bold text-primary-600">{selectedCategoryProgress.accuracy}%</div>
-                              <div className="text-xs text-secondary-500">Accuracy</div>
+                              <div className="text-xs text-secondary-500">Hlutfall rétt</div>
                             </div>
                           </div>
                         )}
@@ -211,15 +223,15 @@ const Practice = () => {
                             <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" fill="none" />
                             <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
                           </svg>
-                          Starting...
+                          Hef æfingu…
                         </span>
                       ) : (
-                        `Start Practice (${questionCount} Questions)`
+                        `Hefja æfingu (${questionCount} spurningar)`
                       )}
                     </button>
 
                     <p className="text-center text-sm text-secondary-500 mt-4">
-                      Instant feedback • Explanations • No time limit
+                      Svar strax • Skýringar • Engin tímamörk
                     </p>
                   </div>
                 </>
@@ -229,8 +241,8 @@ const Practice = () => {
                     <svg className="w-16 h-16 text-secondary-300 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
                     </svg>
-                    <h3 className="text-lg font-medium text-secondary-900 mb-2">Select a Category</h3>
-                    <p className="text-secondary-500">Choose a category from the left to start practicing</p>
+                    <h3 className="text-lg font-medium text-secondary-900 mb-2">Veldu flokk</h3>
+                    <p className="text-secondary-500">Veldu flokk til vinstri til að byrja að æfa</p>
                   </div>
                 </div>
               )}
@@ -243,18 +255,18 @@ const Practice = () => {
           {[
             {
               icon: 'check-circle',
-              title: 'Instant Feedback',
-              description: 'Know immediately if your answer is correct with detailed explanations.',
+              title: 'Svar strax',
+              description: 'Sjáðu strax hvort svarið er rétt, með ítarlegri skýringu.',
             },
             {
               icon: 'book-open',
-              title: 'Learn at Your Pace',
-              description: 'No time pressure. Focus on understanding each concept thoroughly.',
+              title: 'Lærðu á þínum hraða',
+              description: 'Engin tímapressa. Einbeittu þér að því að skilja hvert atriði vel.',
             },
             {
               icon: 'target',
-              title: 'Targeted Practice',
-              description: 'Choose specific categories to focus on your weak areas.',
+              title: 'Markviss æfing',
+              description: 'Veldu ákveðna flokka til að vinna í veiku blettunum.',
             },
           ].map((item) => (
             <div key={item.title} className="card p-6 text-center">

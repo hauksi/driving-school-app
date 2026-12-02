@@ -9,11 +9,11 @@ const Navigation = () => {
   const { isSidebarOpen } = useAppSelector((state) => state.ui)
 
   const navItems = [
-    { path: '/', label: 'Home', icon: 'home' },
-    { path: '/practice', label: 'Practice Mode', icon: 'book-open', description: 'Random questions with instant feedback' },
-    { path: '/exam', label: 'Mock Exam', icon: 'clock', description: 'Timed full test simulation' },
-    { path: '/progress', label: 'Progress Dashboard', icon: 'bar-chart-2', description: 'Stats, weak areas, and streaks' },
-    { path: '/road-signs', label: 'Road Signs', icon: 'signpost', description: 'Browse and search all road signs' },
+    { path: '/', label: 'Forsíða', icon: 'home' },
+    { path: '/practice', label: 'Æfingar', icon: 'book-open', description: 'Handahófskenndar spurningar með skýringum strax' },
+    { path: '/exam', label: 'Prófæfing', icon: 'clock', description: 'Tímasett eftirlíking af prófinu' },
+    { path: '/progress', label: 'Framvinda', icon: 'bar-chart-2', description: 'Tölfræði, veikir blettir og samfelldir dagar' },
+    { path: '/road-signs', label: 'Umferðarmerki', icon: 'signpost', description: 'Skoða og leita í öllum umferðarmerkjum' },
   ]
 
   const icons = {
@@ -58,11 +58,11 @@ const Navigation = () => {
           {/* Header */}
           <div className="p-4 border-b border-secondary-200">
             <div className="flex items-center justify-between">
-              <h2 className="text-lg font-semibold text-secondary-900">Menu</h2>
+              <h2 className="text-lg font-semibold text-secondary-900">Valmynd</h2>
               <button
                 onClick={() => dispatch(closeSidebar())}
                 className="p-2 rounded-lg hover:bg-secondary-100"
-                aria-label="Close menu"
+                aria-label="Loka valmynd"
               >
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -73,7 +73,7 @@ const Navigation = () => {
 
           {/* Navigation items */}
           <nav className="flex-1 p-4 overflow-y-auto">
-            <ul className="space-y-1" role="navigation" aria-label="Main navigation">
+            <ul className="space-y-1" role="navigation" aria-label="Aðalvalmynd">
               {navItems.map((item) => {
                 const isActive = location.pathname === item.path
                 return (
@@ -109,7 +109,7 @@ const Navigation = () => {
           {/* Footer */}
           <div className="p-4 border-t border-secondary-200">
             <p className="text-xs text-secondary-500 text-center">
-              Icelandic Driving Theory Test v1.0.0
+              Ökupróf – útgáfa 1.0.0
             </p>
           </div>
         </div>

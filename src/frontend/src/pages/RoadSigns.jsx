@@ -11,8 +11,17 @@ const RoadSigns = () => {
 
   useEffect(() => {
     dispatch(fetchRoadSignSeries())
-    dispatch(fetchRoadSigns({ page_size: 100 }))
   }, [dispatch])
+
+  // Re-query whenever the search text or series filter changes (debounced so
+  // typing doesn't fire a request per keystroke). Previously the filters were
+  // stored but never sent to the API, so search and series did nothing.
+  useEffect(() => {
+    const t = setTimeout(() => {
+      dispatch(fetchRoadSigns({ ...filters, page_size: 100 }))
+    }, 250)
+    return () => clearTimeout(t)
+  }, [dispatch, filters])
 
   const handleSearch = (e) => {
     const value = e.target.value
@@ -33,15 +42,15 @@ const RoadSigns = () => {
   }
 
   const seriesNames = {
-    '100': 'Warning Signs',
-    '200': 'Priority Signs',
-    '300': 'Prohibitory Signs',
-    '400': 'Mandatory Signs',
-    '500': 'Special Regulation Signs',
-    '600': 'Information Signs',
-    '700': 'Direction & Service Signs',
-    '800': 'Supplementary Panels',
-    '900': 'Other Signs',
+    '100': 'Viðvörunarmerki',
+    '200': 'Forgangsmerki',
+    '300': 'Bannmerki',
+    '400': 'Boðmerki',
+    '500': 'Sérreglumerki',
+    '600': 'Upplýsingamerki',
+    '700': 'Vegvísar og þjónustumerki',
+    '800': 'Undirmerki',
+    '900': 'Önnur merki',
   }
 
   return (
@@ -49,38 +58,38 @@ const RoadSigns = () => {
       <div className="container-main py-8 lg:py-12">
         {/* Header */}
         <div className="mb-8">
-          <h1 className="text-3xl lg:text-4xl font-bold text-secondary-900 mb-2">Road Sign Reference</h1>
-          <p className="text-secondary-600 text-lg">Browse all Icelandic road signs organized by series. Search by code, name, or description.</p>
+          <h1 className="text-3xl lg:text-4xl font-bold text-secondary-900 mb-2">Umferðarmerki</h1>
+          <p className="text-secondary-600 text-lg">Öll íslensk umferðarmerki eftir flokkum samkvæmt reglugerð nr. 250/2024. Leitaðu eftir númeri, heiti eða lýsingu.</p>
         </div>
 
         {/* Filters */}
         <div className="card mb-8">
           <div className="p-4 border-b border-secondary-200">
-            <h3 className="font-semibold text-secondary-900">Filters</h3>
+            <h3 className="font-semibold text-secondary-900">Síur</h3>
           </div>
           <div className="p-4">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               <div>
-                <label className="label">Search</label>
+                <label className="label">Leit</label>
                 <input
                   type="text"
                   value={searchQuery}
                   onChange={handleSearch}
-                  placeholder="Search by name, code, or description..."
+                  placeholder="Leita eftir heiti, númeri eða lýsingu…"
                   className="input"
                 />
               </div>
               <div>
-                <label className="label">Series</label>
+                <label className="label">Flokkur</label>
                 <select
                   value={selectedSeries}
                   onChange={handleSeriesChange}
                   className="input"
                 >
-                  <option value="">All Series</option>
+                  <option value="">Allir flokkar</option>
                   {series.map((s) => (
                     <option key={s.code} value={s.code}>
-                      Series {s.code} - {seriesNames[s.code] || s.name}
+                      {s.code} – {seriesNames[s.code] || s.name}
                     </option>
                   ))}
                 </select>
@@ -91,7 +100,7 @@ const RoadSigns = () => {
                   disabled={!selectedSeries && !searchQuery}
                   className="btn-secondary w-full"
                 >
-                  Clear Filters
+                  Hreinsa síur
                 </button>
               </div>
             </div>
@@ -101,11 +110,11 @@ const RoadSigns = () => {
         {/* Results Count */}
         <div className="mb-4 flex items-center justify-between">
           <p className="text-secondary-600">
-            Showing {signs.length} of {pagination.total} road signs
+            Sýni {signs.length} af {pagination.total} merkjum
           </p>
           {selectedSeries && (
             <span className="badge badge-primary">
-              Series {selectedSeries} - {seriesNames[selectedSeries]}
+              {selectedSeries} – {seriesNames[selectedSeries]}
             </span>
           )}
         </div>
@@ -139,7 +148,6 @@ const RoadSigns = () => {
                 <h4 className="font-medium text-secondary-900 text-sm mb-1 truncate">
                   {sign.name_icelandic}
                 </h4>
-                <p className="text-xs text-secondary-500 truncate">{sign.name_en}</p>
                 <div className="mt-2 flex items-center justify-center gap-2">
                   <span className="badge badge-secondary text-xs">{sign.series}</span>
                   <span className="badge badge-primary text-xs">{sign.shape}</span>
@@ -152,8 +160,8 @@ const RoadSigns = () => {
             <svg className="w-16 h-16 text-secondary-300 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
-            <h3 className="text-lg font-medium text-secondary-900 mb-2">No signs found</h3>
-            <p className="text-secondary-500">Try adjusting your search or filter criteria</p>
+            <h3 className="text-lg font-medium text-secondary-900 mb-2">Engin merki fundust</h3>
+            <p className="text-secondary-500">Prófaðu að breyta leitinni eða síunum</p>
           </div>
         )}
 
@@ -161,21 +169,21 @@ const RoadSigns = () => {
         {pagination.total > pagination.page_size && (
           <div className="flex items-center justify-center gap-2">
             <button
-              onClick={() => dispatch(fetchRoadSigns({ ...filters, page: pagination.page - 1 }))}
+              onClick={() => dispatch(fetchRoadSigns({ ...filters, page_size: 100, page: pagination.page - 1 }))}
               disabled={pagination.page <= 1}
               className="btn-secondary"
             >
-              Previous
+              Fyrri
             </button>
             <span className="text-secondary-600">
-              Page {pagination.page} of {Math.ceil(pagination.total / pagination.page_size)}
+              Síða {pagination.page} af {Math.ceil(pagination.total / pagination.page_size)}
             </span>
             <button
-              onClick={() => dispatch(fetchRoadSigns({ ...filters, page: pagination.page + 1 }))}
+              onClick={() => dispatch(fetchRoadSigns({ ...filters, page_size: 100, page: pagination.page + 1 }))}
               disabled={pagination.page >= Math.ceil(pagination.total / pagination.page_size)}
               className="btn-secondary"
             >
-              Next
+              Næsta
             </button>
           </div>
         )}
@@ -210,30 +218,29 @@ const RoadSigns = () => {
                     </div>
                   </div>
                   <h3 className="text-2xl font-bold text-secondary-900 mb-2">{selectedSign.name_icelandic}</h3>
-                  <p className="text-secondary-600">{selectedSign.name_en}</p>
                 </div>
 
                 <div className="space-y-4">
                   <div className="p-4 bg-secondary-50 rounded-xl">
-                    <h4 className="font-medium text-secondary-900 mb-2">Description</h4>
+                    <h4 className="font-medium text-secondary-900 mb-2">Lýsing</h4>
                     <p className="text-secondary-700">{selectedSign.description}</p>
                   </div>
 
                   <div className="grid grid-cols-2 gap-4">
                     <div className="p-4 bg-secondary-50 rounded-xl">
-                      <h4 className="font-medium text-secondary-900 mb-2">Colors</h4>
+                      <h4 className="font-medium text-secondary-900 mb-2">Litir</h4>
                       <p className="text-secondary-700">{selectedSign.colors}</p>
                     </div>
                     <div className="p-4 bg-secondary-50 rounded-xl">
-                      <h4 className="font-medium text-secondary-900 mb-2">Shape</h4>
+                      <h4 className="font-medium text-secondary-900 mb-2">Lögun</h4>
                       <p className="text-secondary-700">{selectedSign.shape}</p>
                     </div>
                   </div>
 
                   <div className="p-4 bg-secondary-50 rounded-xl">
-                    <h4 className="font-medium text-secondary-900 mb-2">Series</h4>
+                    <h4 className="font-medium text-secondary-900 mb-2">Flokkur</h4>
                     <p className="text-secondary-700">
-                      Series {selectedSign.series} - {seriesNames[selectedSign.series] || 'Unknown'}
+                      {selectedSign.series} – {seriesNames[selectedSign.series] || 'Óþekkt'}
                     </p>
                   </div>
                 </div>

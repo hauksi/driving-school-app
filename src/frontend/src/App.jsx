@@ -41,7 +41,7 @@ const ProtectedRoute = ({ children }) => {
             <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" fill="none" />
             <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
           </svg>
-          <p className="text-secondary-600">Loading...</p>
+          <p className="text-secondary-600">Hleð…</p>
         </div>
       </div>
     )
@@ -165,9 +165,9 @@ function App() {
               </svg>
             </div>
             <div className="flex-1">
-              <h4 className="font-medium text-secondary-900">Install App</h4>
+              <h4 className="font-medium text-secondary-900">Setja upp appið</h4>
               <p className="text-sm text-secondary-600 mt-1">
-                Add Icelandic Driving Test to your home screen for offline access and a better experience.
+                Settu Ökupróf á heimaskjáinn til að geta æft án nettengingar.
               </p>
             </div>
             <div className="flex gap-2 mt-2">
@@ -182,13 +182,13 @@ function App() {
                 }}
                 className="btn-primary text-sm px-3 py-1.5"
               >
-                Install
+                Setja upp
               </button>
               <button
                 onClick={() => dispatch(setInstallPrompt(null))}
                 className="btn-ghost text-sm px-3 py-1.5"
               >
-                Later
+                Seinna
               </button>
             </div>
           </div>
