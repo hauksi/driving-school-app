@@ -10,6 +10,9 @@ email-validator==2.2.0
 python-dotenv==1.0.1
 alembic==1.13.0
 aiosqlite==0.20.0
+# SQLAlchemy 2.1 no longer installs greenlet by default, but its asyncio
+# extension (used with aiosqlite) needs it.
+greenlet>=3.1
 # asyncpg==0.29.0  # Requires PostgreSQL; not needed for SQLite dev
 # psycopg2-binary==2.9.9  # Requires PostgreSQL dev libraries; install separately for production
 pytest==8.3.0
