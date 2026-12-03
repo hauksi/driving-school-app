@@ -1,11 +1,10 @@
-# Ökupróf – full stack for Podman.
+# Ökupróf – one container for Podman: web app + API on port 8000.
 #
 #   podman kube play podman-kube.yaml              # start
 #   podman kube play --replace podman-kube.yaml    # pull latest and recreate
 #   podman kube down podman-kube.yaml              # stop
 #
-# Both containers share the pod's network, so nginx reaches the API on
-# 127.0.0.1:8000. Change SECRET_KEY / ADMIN_PASSWORD below before starting.
+# Change SECRET_KEY / ADMIN_PASSWORD below before starting.
 # Open http://<server>:8888
 apiVersion: v1
 kind: Pod
@@ -18,18 +17,12 @@ metadata:
 spec:
   restartPolicy: Always
   containers:
-    - name: web
+    - name: app
       image: docker.io/hauksi/driving-school-app:latest
       imagePullPolicy: Always
       ports:
-        - containerPort: 80
+        - containerPort: 8000
           hostPort: 8888
-      env:
-        - name: API_UPSTREAM
-          value: 127.0.0.1:8000
-    - name: api
-      image: docker.io/hauksi/driving-school-api:latest
-      imagePullPolicy: Always
       env:
         - name: SECRET_KEY
           value: change-me-to-a-long-random-string
@@ -45,4 +38,4 @@ spec:
   volumes:
     - name: data
       persistentVolumeClaim:
-        claimName: driving-school-api-data
+        claimName: driving-school-app-data

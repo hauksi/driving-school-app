@@ -1,6 +1,5 @@
-# Build & publish the driving-school-app images to Docker Hub:
-#   hauksi/driving-school-app  – frontend (nginx, Dockerfile)
-#   hauksi/driving-school-api  – backend  (FastAPI, Dockerfile.api)
+# Build & publish the driving-school-app image (frontend + API in one
+# container, see Dockerfile) to Docker Hub as hauksi/driving-school-app.
 #
 # Local `docker build` is not possible on the dev sandbox (no Docker daemon,
 # no subordinate-uid helpers, no /dev/net/tun), so the image is built in CI
@@ -17,18 +16,13 @@ on:
     branches: [main]      # builds only, never pushes
   workflow_dispatch:      # manual run from the Actions tab
 
+env:
+  IMAGE: hauksi/driving-school-app
+
 jobs:
   build-and-push:
-    name: Build ${{ matrix.image }} and push to Docker Hub
+    name: Build image and push to Docker Hub
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - image: hauksi/driving-school-app
-            dockerfile: Dockerfile
-          - image: hauksi/driving-school-api
-            dockerfile: Dockerfile.api
 
     steps:
       - name: Checkout repository
@@ -38,7 +32,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v5
         with:
-          images: ${{ matrix.image }}
+          images: ${{ env.IMAGE }}
           tags: |
             type=raw,value=latest,enable={{is_default_branch}}
             type=sha,prefix=sha-,format=short
@@ -63,7 +57,6 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           context: .
-          file: ${{ matrix.dockerfile }}
           platforms: linux/amd64,linux/arm64
           push: ${{ github.event_name != 'pull_request' }}
           tags: ${{ steps.meta.outputs.tags }}
@@ -71,5 +64,5 @@ jobs:
           build-args: |
             GIT_REVISION=${{ github.sha }}
             APP_VERSION=${{ github.ref_name }}
-          cache-from: type=gha,scope=${{ matrix.image }}
-          cache-to: type=gha,mode=max,scope=${{ matrix.image }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max

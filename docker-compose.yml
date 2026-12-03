@@ -1,26 +1,17 @@
-# Ökupróf – full stack (frontend + API).
+# Ökupróf – one container: web app + API on port 8000.
 #
-# Portainer: Stacks → Add stack → Web editor → paste this file, then add
-# SECRET_KEY and ADMIN_PASSWORD under "Environment variables".
-# CLI:       SECRET_KEY=... ADMIN_PASSWORD=... docker compose up -d
+# Portainer: Stacks → Add stack → Web editor → paste this file, then load the
+# .env file (or add SECRET_KEY / ADMIN_PASSWORD) under "Environment variables".
+# CLI:       docker compose up -d   (reads .env from the same folder)
 #
 # Open http://<server>:8888
 services:
-  web:
+  app:
     image: docker.io/hauksi/driving-school-app:latest
-    container_name: driving-school-web
+    container_name: driving-school-app
     restart: unless-stopped
     ports:
-      - "8888:80"                 # host:container (nginx listens on 80)
-    environment:
-      API_UPSTREAM: api:8000      # nginx forwards /api/ here
-    depends_on:
-      - api
-
-  api:
-    image: docker.io/hauksi/driving-school-api:latest
-    container_name: driving-school-api
-    restart: unless-stopped
+      - "8888:8000"               # host:container
     environment:
       # Signs login tokens. Set a long random value (e.g. `openssl rand -hex 32`).
       SECRET_KEY: ${SECRET_KEY:?set SECRET_KEY}
@@ -28,7 +19,7 @@ services:
       ADMIN_PASSWORD: ${ADMIN_PASSWORD:?set ADMIN_PASSWORD}
       TZ: Atlantic/Reykjavik
     volumes:
-      - api-data:/data            # SQLite database (users, progress)
+      - app-data:/data            # SQLite database (users, progress)
 
 volumes:
-  api-data:
+  app-data:

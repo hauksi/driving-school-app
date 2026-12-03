@@ -57,21 +57,22 @@ Nánari lýsing, uppsetning og skjáskot: `src/practice-app/README.md`.
 
 ## Keyra með Docker / Portainer
 
-Appið er tvær myndir á Docker Hub:
+Allt appið (vefurinn og API-ið) er ein mynd á Docker Hub,
+`hauksi/driving-school-app`, byggð úr `Dockerfile` og birt sjálfkrafa af
+GitHub Actions við push á `main`. FastAPI þjónar bæði `/api/v1/...` og
+vefnum á porti 8000.
 
-- `hauksi/driving-school-app` – framendinn (nginx, `Dockerfile`), áframsendir `/api/` á bakendann
-- `hauksi/driving-school-api` – bakendinn (FastAPI + SQLite, `Dockerfile.api`)
-
-Báðar eru byggðar og birtar sjálfkrafa af GitHub Actions við push á `main`.
-
-**Portainer:** Stacks → Add stack → límdu inn `docker-compose.yml` og settu
-`SECRET_KEY` og `ADMIN_PASSWORD` undir *Environment variables*. Appið er þá á
+**Portainer:** Stacks → Add stack → límdu inn `docker-compose.yml` og hladdu
+inn `.env` (sjá `.env.example`) undir *Environment variables*. Appið er þá á
 `http://<þjónn>:8888`.
+
+**Docker Compose:** `cp .env.example .env`, fylltu inn og keyrðu
+`docker compose up -d`.
 
 **Podman:** `podman kube play podman-kube.yaml` (breyttu `SECRET_KEY` og
 `ADMIN_PASSWORD` í skránni fyrst).
 
-Gagnagrunnurinn (notendur og framvinda) er í `/data` í API-gámnum. Hann er
+Gagnagrunnurinn (notendur og framvinda) er í `/data` í gámnum. Hann er
 búinn til og fylltur með íslenskum spurningum og umferðarmerkjum við fyrstu
 ræsingu; `FORCE_RESEED=true` endurbyggir hann (og eyðir notendum).
 Íslensku textarnir sem `seed.py` notar eru í `data/translations_is.json`.
