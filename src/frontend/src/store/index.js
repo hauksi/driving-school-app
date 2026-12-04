@@ -1,5 +1,4 @@
 import { configureStore } from '@reduxjs/toolkit'
-import authSlice from './slices/authSlice'
 import questionsSlice from './slices/questionsSlice'
 import progressSlice from './slices/progressSlice'
 import roadSignsSlice from './slices/roadSignsSlice'
@@ -8,7 +7,6 @@ import uiSlice from './slices/uiSlice'
 
 export const store = configureStore({
   reducer: {
-    auth: authSlice,
     questions: questionsSlice,
     progress: progressSlice,
     roadSigns: roadSignsSlice,

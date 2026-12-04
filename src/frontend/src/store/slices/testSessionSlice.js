@@ -1,70 +1,25 @@
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit'
-import api from '../../api/client'
+import { recordAttempt } from '../../utils/progressStore'
 
-// Async thunks
+// Async thunks. Sessions only live in memory; answers are saved to the
+// browser's progress store.
 export const createTestSession = createAsyncThunk(
   'testSession/createTestSession',
-  async ({ categoryId, language = 'en' }, { rejectWithValue }) => {
-    try {
-      const response = await api.post('/test-sessions', { category_id: categoryId, language })
-      return response.data
-    } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að hefja próf')
-    }
-  }
-)
-
-export const fetchTestSession = createAsyncThunk(
-  'testSession/fetchTestSession',
-  async (sessionId, { rejectWithValue }) => {
-    try {
-      const response = await api.get(`/test-sessions/${sessionId}`)
-      return response.data
-    } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að sækja gögn')
-    }
-  }
-)
-
-export const fetchUserTestSessions = createAsyncThunk(
-  'testSession/fetchUserTestSessions',
-  async (_, { rejectWithValue }) => {
-    try {
-      const response = await api.get('/test-sessions')
-      return response.data
-    } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að sækja gögn')
-    }
-  }
+  async ({ categoryId }) => ({ id: Date.now(), category_id: categoryId })
 )
 
 export const updateTestSession = createAsyncThunk(
   'testSession/updateTestSession',
-  async ({ sessionId, data }, { rejectWithValue }) => {
-    try {
-      const response = await api.put(`/test-sessions/${sessionId}`, data)
-      return response.data
-    } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að vista prófið')
-    }
-  }
+  async ({ data }) => data
 )
 
 export const submitAnswer = createAsyncThunk(
   'testSession/submitAnswer',
-  async ({ questionId, answer, sessionId }, { rejectWithValue }) => {
-    try {
-      const response = await api.post('/attempts', { question_id: questionId, answer, session_id: sessionId })
-      return response.data
-    } catch (error) {
-      return rejectWithValue(error.response?.data?.detail || 'Ekki tókst að vista svarið')
-    }
-  }
+  async ({ question, answer }) => recordAttempt(question, answer)
 )
 
 const initialState = {
   session: null,
-  sessions: [],
   currentQuestionIndex: 0,
   // Answers are keyed by question id ({ [questionId]: boolean }) so scoring is
   // independent of the order questions are answered in (exam navigator allows
@@ -150,58 +105,9 @@ const testSessionSlice = createSlice({
         state.isLoading = false
         state.error = action.payload
       })
-      // Fetch test session
-      .addCase(fetchTestSession.pending, (state) => {
-        state.isLoading = true
-        state.error = null
-      })
-      .addCase(fetchTestSession.fulfilled, (state, action) => {
-        state.isLoading = false
-        state.session = action.payload
-      })
-      .addCase(fetchTestSession.rejected, (state, action) => {
-        state.isLoading = false
-        state.error = action.payload
-      })
-      // Fetch user test sessions
-      .addCase(fetchUserTestSessions.pending, (state) => {
-        state.isLoading = true
-        state.error = null
-      })
-      .addCase(fetchUserTestSessions.fulfilled, (state, action) => {
-        state.isLoading = false
-        state.sessions = action.payload
-      })
-      .addCase(fetchUserTestSessions.rejected, (state, action) => {
-        state.isLoading = false
-        state.error = action.payload
-      })
-      // Update test session
-      .addCase(updateTestSession.pending, (state) => {
-        state.isLoading = true
-        state.error = null
-      })
+      // Update test session (keep the questions attached to the session)
       .addCase(updateTestSession.fulfilled, (state, action) => {
-        state.isLoading = false
-        state.session = action.payload
-      })
-      .addCase(updateTestSession.rejected, (state, action) => {
-        state.isLoading = false
-        state.error = action.payload
-      })
-      // Submit answer
-      .addCase(submitAnswer.pending, (state) => {
-        state.isLoading = true
-        state.error = null
-      })
-      .addCase(submitAnswer.fulfilled, (state, _action) => {
-        state.isLoading = false
-        // The response contains the answer feedback
-        // The session will be updated separately if needed
-      })
-      .addCase(submitAnswer.rejected, (state, action) => {
-        state.isLoading = false
-        state.error = action.payload
+        if (state.session) Object.assign(state.session, action.payload)
       })
   },
 })

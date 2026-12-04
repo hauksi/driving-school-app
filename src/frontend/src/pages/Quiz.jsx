@@ -121,9 +121,8 @@ const Quiz = () => {
     setIsSubmitting(true)
     try {
       const response = await dispatch(submitAnswerThunk({
-        questionId: currentQuestion.id,
+        question: currentQuestion,
         answer,
-        sessionId: session?.id,
       })).unwrap()
 
       setFeedbackData({

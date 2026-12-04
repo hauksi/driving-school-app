@@ -8,7 +8,7 @@ A responsive Progressive Web App (PWA) for practicing the Icelandic driving theo
 2. **Mock Exam Mode** - Timed full test simulation (50 questions, 30 minutes) with pass/fail results
 3. **Road Sign Reference** - Browse all Icelandic road signs organized by series with search/filter
 4. **Progress Dashboard** - Stats per category, weak areas identification, learning streaks
-5. **Backend Persistence** - User progress synced to backend API with offline support via IndexedDB
+5. **Local Progress** - No accounts; progress is saved in the browser's localStorage
 6. **PWA Support** - Installable, works offline, auto-updates
 
 ## Tech Stack
@@ -16,7 +16,7 @@ A responsive Progressive Web App (PWA) for practicing the Icelandic driving theo
 - **Frontend**: React 19, Vite 5, React Router 6, Redux Toolkit 2, Tailwind CSS 3
 - **State Management**: Redux Toolkit with RTK Query patterns
 - **Offline Support**: IndexedDB (idb), Service Worker (Workbox via vite-plugin-pwa)
-- **API Client**: Axios with JWT auth interceptors
+- **API Client**: Axios
 - **Icons**: Lucide React
 - **Date Handling**: date-fns
 - **Linting**: Oxlint
@@ -108,7 +108,6 @@ src/
 │   ├── Header.jsx
 │   ├── Navigation.jsx
 │   ├── Footer.jsx
-│   └── AuthModal.jsx
 ├── hooks/         # Custom React hooks
 │   └── useRedux.js
 ├── pages/         # Page components (routes)
@@ -122,7 +121,6 @@ src/
 ├── store/         # Redux store
 │   ├── index.js
 │   └── slices/
-│       ├── authSlice.js
 │       ├── questionsSlice.js
 │       ├── roadSignsSlice.js
 │       ├── progressSlice.js
@@ -148,16 +146,6 @@ The frontend expects the backend API at `/api/v1` (proxied in dev, configure in 
 - `GET /api/v1/questions/random` - Random questions for practice/exam
 - `GET /api/v1/road-signs` - Road signs with filters
 - `GET /api/v1/road-signs/series` - Sign series list
-- `POST /api/v1/auth/login` - User login
-- `POST /api/v1/auth/register` - User registration
-- `GET /api/v1/auth/me` - Current user info
-- `POST /api/v1/attempts` - Submit answer
-- `GET /api/v1/attempts` - User attempt history
-- `POST /api/v1/test-sessions` - Create test session
-- `GET /api/v1/test-sessions` - User test sessions
-- `PUT /api/v1/test-sessions/:id` - Complete test session
-- `GET /api/v1/progress` - Overall progress
-- `GET /api/v1/progress/category/:id` - Category progress
 
 ## PWA Features
 

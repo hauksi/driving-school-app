@@ -8,7 +8,7 @@ from contextlib import asynccontextmanager
 
 from config import settings
 from database import init_db, close_db
-from api import questions, road_signs, auth, progress
+from api import questions, road_signs
 
 
 @asynccontextmanager
@@ -31,8 +31,7 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origins,
-    allow_credentials=True,
-    allow_methods=["*"],
+    allow_methods=["GET"],
     allow_headers=["*"],
 )
 
@@ -40,11 +39,6 @@ app.add_middleware(
 app.include_router(questions.router, prefix=settings.api_prefix)
 app.include_router(questions.question_router, prefix=settings.api_prefix)
 app.include_router(road_signs.router, prefix=settings.api_prefix)
-app.include_router(auth.router, prefix=settings.api_prefix)
-app.include_router(auth.admin_router, prefix=settings.api_prefix)
-app.include_router(progress.router, prefix=settings.api_prefix)
-app.include_router(progress.session_router, prefix=settings.api_prefix)
-app.include_router(progress.progress_router, prefix=settings.api_prefix)
 
 
 @app.get("/health")

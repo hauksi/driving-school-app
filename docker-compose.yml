@@ -1,8 +1,7 @@
 # Ökupróf – one container: web app + API on port 8000.
 #
-# Portainer: Stacks → Add stack → Web editor → paste this file, then load the
-# .env file (or add SECRET_KEY / ADMIN_PASSWORD) under "Environment variables".
-# CLI:       docker compose up -d   (reads .env from the same folder)
+# Portainer: Stacks → Add stack → Web editor → paste this file and deploy.
+# CLI:       docker compose up -d
 #
 # Open http://<server>:8888
 services:
@@ -13,13 +12,4 @@ services:
     ports:
       - "8888:8000"               # host:container
     environment:
-      # Signs login tokens. Set a long random value (e.g. `openssl rand -hex 32`).
-      SECRET_KEY: ${SECRET_KEY:?set SECRET_KEY}
-      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@example.com}
-      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?set ADMIN_PASSWORD}
       TZ: Atlantic/Reykjavik
-    volumes:
-      - app-data:/data            # SQLite database (users, progress)
-
-volumes:
-  app-data:

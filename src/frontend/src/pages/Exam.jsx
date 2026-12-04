@@ -3,7 +3,6 @@ import { useNavigate } from 'react-router-dom'
 import { useAppSelector, useAppDispatch } from '../hooks/useRedux'
 import { fetchCategories, fetchRandomQuestions } from '../store/slices/questionsSlice'
 import { fetchOverallProgress } from '../store/slices/progressSlice'
-import { openModal } from '../store/slices/uiSlice'
 import { createTestSession, setTimerDuration } from '../store/slices/testSessionSlice'
 
 const Exam = () => {
@@ -11,25 +10,17 @@ const Exam = () => {
   const navigate = useNavigate()
   const { categories, isLoading: questionsLoading } = useAppSelector((state) => state.questions)
   const { overall } = useAppSelector((state) => state.progress)
-  const { isAuthenticated } = useAppSelector((state) => state.auth)
   const [selectedCategory, setSelectedCategory] = useState(null)
   const [examDuration, setExamDuration] = useState(30)
   const [isStarting, setIsStarting] = useState(false)
 
   useEffect(() => {
     dispatch(fetchCategories())
-    // Progress is per-user; only ask for it when signed in (it 401s otherwise).
-    if (isAuthenticated) dispatch(fetchOverallProgress())
-  }, [dispatch, isAuthenticated])
+    dispatch(fetchOverallProgress())
+  }, [dispatch])
 
   const handleStartExam = async () => {
     if (isStarting) return
-    // Quizzes save answers to the user's account, so ask them to sign in first
-    // instead of navigating to a protected route that bounces them home.
-    if (!isAuthenticated) {
-      dispatch(openModal('login'))
-      return
-    }
     setIsStarting(true)
     try {
       await dispatch(createTestSession({
@@ -94,7 +85,7 @@ const Exam = () => {
                 <li>• Lágmarkseinkunn: 90% (45 af 50 rétt)</li>
                 <li>• Engar skýringar birtast meðan á prófi stendur</li>
                 <li>• Niðurstöður og yfirferð að prófi loknu</li>
-                <li>• Þú þarft að vera innskráð(ur) til að vista niðurstöður</li>
+                <li>• Framvindan er vistuð í þessum vafra</li>
               </ul>
             </div>
           </div>
@@ -243,27 +234,9 @@ const Exam = () => {
                       </div>
                     )}
 
-                    {!isAuthenticated ? (
-                      <div className="mb-6 p-4 bg-secondary-50 rounded-xl">
-                        <div className="flex items-center gap-3">
-                          <svg className="w-6 h-6 text-warning-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <path fillRule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clipRule="evenodd" />
-                          </svg>
-                          <div>
-                            <h4 className="font-medium text-secondary-900">Innskráning nauðsynleg</h4>
-                            <p className="text-sm text-secondary-600">Þú þarft að vera innskráð(ur) til að vista niðurstöður og fylgjast með framvindu.</p>
-                          </div>
-                        </div>
-                        <div className="mt-3 flex gap-2">
-                          <button type="button" onClick={() => dispatch(openModal('login'))} className="btn-primary text-sm flex-1">Skrá inn</button>
-                          <button type="button" onClick={() => dispatch(openModal('register'))} className="btn-outline text-sm flex-1">Nýskráning</button>
-                        </div>
-                      </div>
-                    ) : null}
-
                     <button
                       onClick={handleStartExam}
-                      disabled={isStarting || questionsLoading || !isAuthenticated}
+                      disabled={isStarting || questionsLoading}
                       className="btn-primary w-full py-3 text-lg"
                     >
                       {isStarting ? (

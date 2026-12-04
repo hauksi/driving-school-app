@@ -4,8 +4,8 @@
 #
 # Builds the React + Vite frontend, then runs the FastAPI backend, which
 # serves both the API (/api/v1/...) and the built frontend on port 8000.
-# The SQLite database lives in /data, so mount a volume there to keep users
-# and progress. On first start (no database yet) it is seeded in Icelandic.
+# The SQLite database holds only the questions and road signs; it is rebuilt
+# from data/ on every start. Progress is kept in each visitor's browser.
 # Build context is the repository root.
 #
 #   docker build -t <user>/driving-school-app:latest .
@@ -38,8 +38,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     DEBUG=false \
     DATABASE_URL=sqlite+aiosqlite:////data/driving_theory.db \
     STATIC_DIR=/app/static \
-    SEED_LANGUAGE=is \
-    SEED_DEMO_USER=false
+    SEED_LANGUAGE=is
 
 WORKDIR /app
 
@@ -60,7 +59,6 @@ RUN chmod +x /usr/local/bin/entrypoint.sh \
 
 USER app
 WORKDIR /app/src/backend
-VOLUME ["/data"]
 EXPOSE 8000
 
 HEALTHCHECK --interval=30s --timeout=3s --start-period=20s --retries=3 \

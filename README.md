@@ -62,19 +62,21 @@ Allt appið (vefurinn og API-ið) er ein mynd á Docker Hub,
 GitHub Actions við push á `main`. FastAPI þjónar bæði `/api/v1/...` og
 vefnum á porti 8000.
 
-**Portainer:** Stacks → Add stack → límdu inn `docker-compose.yml` og hladdu
-inn `.env` (sjá `.env.example`) undir *Environment variables*. Appið er þá á
-`http://<þjónn>:8888`.
+**Portainer:** Stacks → Add stack → límdu inn `docker-compose.yml` og ræstu.
+Appið er þá á `http://<þjónn>:8888`.
 
-**Docker Compose:** `cp .env.example .env`, fylltu inn og keyrðu
-`docker compose up -d`.
+**Docker Compose:** `docker compose up -d`.
 
-**Podman:** `podman kube play podman-kube.yaml` (breyttu `SECRET_KEY` og
-`ADMIN_PASSWORD` í skránni fyrst).
+**Podman:** `podman kube play podman-kube.yaml`.
 
-Gagnagrunnurinn (notendur og framvinda) er í `/data` í gámnum. Hann er
-búinn til og fylltur með íslenskum spurningum og umferðarmerkjum við fyrstu
-ræsingu; `FORCE_RESEED=true` endurbyggir hann (og eyðir notendum).
+Appið er opið öllum, án innskráningar. Framvinda hvers notanda er vistuð í
+vafranum hans (localStorage). Gagnagrunnurinn geymir aðeins spurningar og
+umferðarmerki og er endurbyggður úr `data/` við hverja ræsingu.
+
+Myndir af umferðarmerkjum eru í `src/frontend/public/signs/`. Þær eru sóttar
+úr reglugerð nr. 250/2024 á island.is með
+`python3 src/scripts/fetch_sign_images.py`.
+
 Íslensku textarnir sem `seed.py` notar eru í `data/translations_is.json`.
 
 ## Gagnavinnsla

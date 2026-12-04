@@ -2,6 +2,21 @@ import React, { useEffect, useState } from 'react'
 import { useAppSelector, useAppDispatch } from '../hooks/useRedux'
 import { fetchRoadSigns, fetchRoadSignSeries, setFilters, clearFilters } from '../store/slices/roadSignsSlice'
 
+// The sign's picture, or its number if there is no picture for it.
+const SignImage = ({ sign, className }) => {
+  const [failed, setFailed] = useState(false)
+  if (failed) return <div className="text-4xl font-bold text-primary-600">{sign.code}</div>
+  return (
+    <img
+      src={`/signs/${sign.code}.jpg`}
+      alt={`${sign.code} ${sign.name_icelandic}`}
+      loading="lazy"
+      className={`${className} w-auto max-w-full object-contain`}
+      onError={() => setFailed(true)}
+    />
+  )
+}
+
 const RoadSigns = () => {
   const dispatch = useAppDispatch()
   const { signs, series, pagination, filters, isLoading } = useAppSelector((state) => state.roadSigns)
@@ -139,17 +154,13 @@ const RoadSigns = () => {
                 className="road-sign-card"
               >
                 <div className="relative w-full h-32 bg-secondary-50 rounded-lg flex items-center justify-center mb-3 overflow-hidden">
-                  {/* Placeholder for actual sign image */}
-                  <div className="text-center p-4">
-                    <div className="text-4xl font-bold text-primary-600 mb-1">{sign.code}</div>
-                    <div className="text-xs text-secondary-500">{sign.shape}</div>
-                  </div>
+                  <SignImage sign={sign} className="h-28" />
                 </div>
                 <h4 className="font-medium text-secondary-900 text-sm mb-1 truncate">
                   {sign.name_icelandic}
                 </h4>
                 <div className="mt-2 flex items-center justify-center gap-2">
-                  <span className="badge badge-secondary text-xs">{sign.series}</span>
+                  <span className="badge badge-secondary text-xs">{sign.code}</span>
                   <span className="badge badge-primary text-xs">{sign.shape}</span>
                 </div>
               </button>
@@ -212,10 +223,7 @@ const RoadSigns = () => {
               <div className="p-6 overflow-y-auto max-h-[calc(90vh-80px)]">
                 <div className="text-center mb-6">
                   <div className="w-48 h-48 bg-secondary-50 rounded-xl flex items-center justify-center mx-auto mb-4">
-                    <div className="text-center">
-                      <div className="text-6xl font-bold text-primary-600 mb-2">{selectedSign.code}</div>
-                      <div className="text-sm text-secondary-500">{selectedSign.shape}</div>
-                    </div>
+                    <SignImage key={selectedSign.code} sign={selectedSign} className="h-40" />
                   </div>
                   <h3 className="text-2xl font-bold text-secondary-900 mb-2">{selectedSign.name_icelandic}</h3>
                 </div>

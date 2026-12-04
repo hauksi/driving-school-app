@@ -23,8 +23,7 @@ from pathlib import Path
 
 from sqlmodel import Session, select, SQLModel
 from database import sync_engine, SyncSessionLocal
-from models import Category, Question, RoadSign, User, DifficultyLevel
-from auth import get_password_hash
+from models import Category, Question, RoadSign, DifficultyLevel
 
 
 # Paths to data files.
@@ -201,46 +200,6 @@ def load_road_signs_from_csv(session: Session) -> int:
     return signs_loaded
 
 
-def create_admin_user(session: Session):
-    """Create default admin user."""
-    from config import settings
-    admin_email = settings.admin_email
-    admin_password = settings.admin_password
-
-    existing = session.exec(select(User).where(User.email == admin_email)).first()
-    if existing:
-        print("Admin user already exists")
-        return
-
-    session.add(User(
-        email=admin_email,
-        hashed_password=get_password_hash(admin_password),
-        is_admin=True,
-        is_active=True,
-    ))
-    session.commit()
-    print(f"Created admin user: {admin_email}")
-
-
-def create_demo_user(session: Session):
-    """Create a demo user for testing."""
-    demo_email = "demo@example.com"
-
-    existing = session.exec(select(User).where(User.email == demo_email)).first()
-    if existing:
-        print("Demo user already exists")
-        return
-
-    session.add(User(
-        email=demo_email,
-        hashed_password=get_password_hash("demo123"),
-        is_admin=False,
-        is_active=True,
-    ))
-    session.commit()
-    print("Created demo user: demo@example.com / demo123")
-
-
 def update_category_question_counts(session: Session):
     """Recompute question_count for every category from the actual rows."""
     from sqlmodel import func
@@ -268,10 +227,6 @@ def main():
         category_map = load_categories_from_json(session)
         load_questions_from_json(session, category_map)
         load_road_signs_from_csv(session)
-        create_admin_user(session)
-        # The demo account has a published password; skip it on real deployments.
-        if os.environ.get("SEED_DEMO_USER", "true").lower() in ("1", "true", "yes"):
-            create_demo_user(session)
         update_category_question_counts(session)
 
     print("Database seeding completed!")
