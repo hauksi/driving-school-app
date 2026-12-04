@@ -19,10 +19,12 @@ export const registerSW = async () => {
         })
       })
 
-      // Listen for controller change
+      // Reload when a new version takes over. On a first visit there is no
+      // old version, and reloading would throw away what the visitor just did.
+      const hadController = !!navigator.serviceWorker.controller
       let refreshing = false
       navigator.serviceWorker.addEventListener('controllerchange', () => {
-        if (refreshing) return
+        if (refreshing || !hadController) return
         refreshing = true
         window.location.reload()
       })

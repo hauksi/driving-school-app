@@ -21,6 +21,8 @@ class Category(SQLModel, table=True):
     name: str
     name_icelandic: str
     question_count: int = Field(default=0)
+    # How many questions of this category the real 50-question test has.
+    exam_count: int = Field(default=0)
     topics: str = Field(default="")
     focus: str
     created_at: datetime = Field(default_factory=now_utc)
@@ -37,6 +39,9 @@ class Question(SQLModel, table=True):
     category_id: int = Field(foreign_key="categories.id", index=True)
     question: str
     image_ref: Optional[str] = Field(default=None)
+    # For questions made from a multiple-choice question: the answer that the
+    # learner judges right or wrong. None for plain true/false statements.
+    proposed_answer: Optional[str] = Field(default=None)
     answer: bool
     explanation: str
     difficulty: DifficultyLevel = Field(default=DifficultyLevel.MEDIUM)

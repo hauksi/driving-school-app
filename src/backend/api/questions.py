@@ -2,6 +2,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlmodel import select, func
 from sqlalchemy.ext.asyncio import AsyncSession
 from typing import Optional, List
+import random
 
 from database import get_async_session
 from models import Category, Question, DifficultyLevel
@@ -86,6 +87,41 @@ async def list_questions(
         page=page,
         page_size=page_size
     )
+
+
+@question_router.get("/random", response_model=List[QuestionResponse])
+async def random_questions(
+    count: int = Query(10, ge=1, le=100),
+    category: Optional[int] = Query(None, description="Only this category"),
+    exam: bool = Query(False, description="Spread over categories like the real test"),
+    session: AsyncSession = Depends(get_async_session)
+):
+    """Random questions. With ``exam`` (and no category) each category gets as
+    many questions as it has in the real test (12 traffic signs 1, 6 traffic
+    signs 2, ...); any shortfall is filled from the rest."""
+    query = select(Question)
+    if category:
+        query = query.where(Question.category_id == category)
+    questions = list((await session.execute(query)).scalars().all())
+    random.shuffle(questions)
+
+    if not exam or category:
+        return questions[:count]
+
+    quotas = {
+        c.id: c.exam_count
+        for c in (await session.execute(select(Category))).scalars().all()
+    }
+    picked, rest = [], []
+    for q in questions:
+        if quotas.get(q.category_id, 0) > 0:
+            quotas[q.category_id] -= 1
+            picked.append(q)
+        else:
+            rest.append(q)
+    picked = (picked + rest)[:count]
+    random.shuffle(picked)
+    return picked
 
 
 @question_router.get("/{question_id}", response_model=QuestionResponse)

@@ -1,0 +1,2056 @@
+{
+  "lysing": "Íslenskar rétt/rangt-spurningar. Búið til af src/backend/build_questions_is.py; breytið þar.",
+  "fjoldi": 205,
+  "spurningar": [
+    {
+      "id": "OPIN01",
+      "category": "Traffic signs 1",
+      "question": "Þetta umferðarmerki táknar að nóg sé að stöðva þar sem vel sést til beggja hliða þó bíllinn fari fram yfir línuna.",
+      "proposed_answer": null,
+      "answer": false,
+      "explanation": "Við stöðvunarskyldu (merki 204) skal nema staðar við stöðvunarlínuna og veita umferð á veginum forgang. Ekki má aka fram yfir línuna áður en stöðvað er.",
+      "image_ref": "204",
+      "source": "Ísland.is – Ökupróf, fyrsta bílprófið, dæmi um spurningar (island.is/oekuprof-fyrsta-bilprofid); Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra (island.is/reglugerdir/nr/0250-2024), 11. gr."
+    },
+    {
+      "id": "OPIN02",
+      "category": "Traffic signs 1",
+      "question": "Þetta umferðarmerki gefur til kynna að jarðgöng séu fram undan.",
+      "proposed_answer": null,
+      "answer": true,
+      "explanation": "Merki 122 varar við jarðgöngum fram undan.",
+      "image_ref": "122",
+      "source": "Ísland.is – Ökupróf, ÖR-próf, dæmi um spurningar (island.is/oekuprof-oer-prof); Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra (island.is/reglugerdir/nr/0250-2024), 8. gr."
+    },
+    {
+      "id": "OPIN03",
+      "category": "Traffic signs 1",
+      "question": "Þetta umferðarmerki táknar að bannað sé að flytja vatnsspillandi efni.",
+      "proposed_answer": null,
+      "answer": true,
+      "explanation": "Merki 309 bannar akstur ökutækja sem flytja vatnsspillandi farm.",
+      "image_ref": "309",
+      "source": "Ísland.is – Ökupróf, ÖR-próf, dæmi um spurningar (island.is/oekuprof-oer-prof); Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra (island.is/reglugerdir/nr/0250-2024), 14. gr."
+    },
+    {
+      "id": "OPIN04",
+      "category": "Traffic signs 2",
+      "question": "Þetta merki vísar á apótek.",
+      "proposed_answer": null,
+      "answer": true,
+      "explanation": "Þjónustumerki 760.3 vísar á apótek (lyfjaverslun).",
+      "image_ref": "760.3",
+      "source": "Ísland.is – Ökupróf, ÖR-próf, dæmi um spurningar (island.is/oekuprof-oer-prof); Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra (island.is/reglugerdir/nr/0250-2024), 29. gr."
+    },
+    {
+      "id": "OPIN05",
+      "category": "Traffic signs 2",
+      "question": "Þetta merki vísar á apótek.",
+      "proposed_answer": null,
+      "answer": false,
+      "explanation": "Þetta er þjónustumerki 760.1, sem vísar á skyndihjálp. Apótek er sýnt með merki 760.3.",
+      "image_ref": "760.1",
+      "source": "Ísland.is – Ökupróf, ÖR-próf, dæmi um spurningar (island.is/oekuprof-oer-prof); Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra (island.is/reglugerdir/nr/0250-2024), 29. gr."
+    },
+    {
+      "id": "OPIN06",
+      "category": "Crosswalks, vulnerable road users, cautions",
+      "question": "Þegar ekið er fram hjá fólki á hestum er réttast að vara fólkið við með hljóðmerki.",
+      "proposed_answer": null,
+      "answer": false,
+      "explanation": "Hljóðmerki getur fælt hestana. Aka skal hægt fram hjá og með góðu bili; hljóðmerki má aðeins nota til að afstýra hættu.",
+      "image_ref": null,
+      "source": "Ísland.is – Ökupróf, ÖR-próf, dæmi um spurningar (island.is/oekuprof-oer-prof); Umferðarlög nr. 77/2019 (althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "OPIN07",
+      "category": "Vehicles and environmental aspects",
+      "question": "Þegar hálka er á vegi þarf að gefa vel í þegar ekið er af stað.",
+      "proposed_answer": null,
+      "answer": false,
+      "explanation": "Í hálku á að taka rólega af stað og gefa lítið í, svo hjólin spóli ekki og bíllinn haldi gripi.",
+      "image_ref": null,
+      "source": "Ísland.is – Ökupróf, fyrsta bílprófið, dæmi um spurningar (island.is/oekuprof-fyrsta-bilprofid)"
+    },
+    {
+      "id": "OPIN08",
+      "category": "Speed and stopping distance",
+      "question": "Hemlunarvegalengd bíls fer meðal annars eftir hraða hans þegar hemlun hefst.",
+      "proposed_answer": null,
+      "answer": true,
+      "explanation": "Hemlunarvegalengdin eykst mjög með hraða: við tvöfaldan hraða verður hún um fjórfalt lengri.",
+      "image_ref": null,
+      "source": "Ísland.is – Ökupróf, fyrsta bílprófið, dæmi um spurningar (island.is/oekuprof-fyrsta-bilprofid)"
+    },
+    {
+      "id": "Q001",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er þríhyrningslaga skilti með rauðum ramma og svarta beygjuör sem vísar til hægri. Við hvað varar merkið?",
+      "proposed_answer": "Hættulega beygju til hægri",
+      "answer": true,
+      "explanation": "Þríhyrningsmerkið 100.1 varar við stakri, hættulegri beygju til hægri. Draga skal úr hraða fyrir beygjuna.",
+      "image_ref": "100.1",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q002",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er þríhyrningsmerki þar sem beygjuör vísar til vinstri. Við hvað varar merkið?",
+      "proposed_answer": "Beygju sem er bönnuð",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Hættulega beygju til vinstri“. Merkið 100.2 varar við hættulegri beygju til vinstri; sambærilegt 100.1 en öfug átt.",
+      "image_ref": "100.2",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q003",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er merki með krókaðri ör sem sýnir tvo eða fleiri hlykki í röð. Hvað varar það við?",
+      "proposed_answer": "Vegur mjókkar",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Hættulegar beygjur í röð“. 102 varar við tveimur eða fleiri hættulegum beygjum í röð.",
+      "image_ref": "102",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q004",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er þríhyrningsmerki með hallaprósentu. Við hvað varar það?",
+      "proposed_answer": "Bratta brekku fram undan",
+      "answer": true,
+      "explanation": "104 varar við brattri brekku; hallinn er sýndur í prósentum, upp eða niður.",
+      "image_ref": "104",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q005",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni eru tvær lóðréttar línur sem dragast saman. Hvað merkir það?",
+      "proposed_answer": "Vegur breikkar",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Vegur mjókkar fram undan“. 106 varar við því að vegur mjókki verulega fram undan.",
+      "image_ref": "106",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q006",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er merki með tákn holu í vegyfirborði. Við hvað varar það?",
+      "proposed_answer": "Ósléttan veg",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Holur í vegyfirborðinu“. 108.2 varar við kafla þar sem holur hafa eða geta skyndilega myndast í bundnu slitlagi.",
+      "image_ref": "108.2",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q007",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er merki með boga eða hrygg. Hvað er fram undan?",
+      "proposed_answer": "Brött brekka",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Hraðahindrun á akbraut“. 109 varar við hraðahindrun á akbraut.",
+      "image_ref": "109",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q008",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er merki með manni með skóflu. Við hvað varar það?",
+      "proposed_answer": "Vegavinnu fram undan",
+      "answer": true,
+      "explanation": "110 varar við framkvæmdum á eða við veg.",
+      "image_ref": "110",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q009",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er merki þar sem steinar stökkva frá hjóli. Við hvað varar það?",
+      "proposed_answer": "Sviptivind",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Steinkast“. 112 varar við kafla þar sem hætta er á steinkasti.",
+      "image_ref": "112",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q010",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er merki þar sem klettur eða grjót hrynur niður. Við hvað varar það?",
+      "proposed_answer": "Grjóthrun eða snjóflóð",
+      "answer": true,
+      "explanation": "114 varar við grjóthruni eða snjóflóði; stefna tákns sýnir hrunátt.",
+      "image_ref": "114",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q011",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er þokutákn. Við hvað varar merkið?",
+      "proposed_answer": "Sviptivind",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Skerta sýn vegna veðurs“. 115 varar við kafla þar sem líkur á skertri vegsýn vegna veðurs eru meiri en almennt.",
+      "image_ref": "115",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q012",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er bíll með skriðfar. Við hvað varar merkið?",
+      "proposed_answer": "Sleipan veg",
+      "answer": true,
+      "explanation": "116.1 varar við kafla þar sem sérstök hætta er á að vegur sé mjög sleipur.",
+      "image_ref": "116.1",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q013",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er merki með snjókorni eða frosti. Við hvað varar það?",
+      "proposed_answer": "Snjó á vegi",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Ísingu á vegi“. 116.2 varar við hættu á óvæntri ísingu á vegi.",
+      "image_ref": "116.2",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q014",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er merki með bát eða bryggju. Við hvað varar það?",
+      "proposed_answer": "Ferju sem er bönnuð",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Bryggjusvæði eða hafnarkant“. 120 varar við bryggjusvæði, hafnarkanti eða ferjulægi.",
+      "image_ref": "120",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q015",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er merki með göngmunn. Við hvað varar það?",
+      "proposed_answer": "Hringtorg",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Jarðgöng fram undan“. 122 varar við jarðgöngum fram undan.",
+      "image_ref": "122",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q016",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er merki með fótgangandi á gönguleið. Við hvað varar það?",
+      "proposed_answer": "Göngustíg",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Gangbraut fram undan“. 140 varar við gangbraut fram undan; auka skal aðgát.",
+      "image_ref": "140",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q017",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er merki með tveimur börnum á ferð. Við hvað varar það?",
+      "proposed_answer": "Gangandi vegfarendur",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Börn á eða við veginn“. 142 varar við börnum við veg; sérstakrar aðgætlu er þörf.",
+      "image_ref": "142",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q018",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er merki með hjóli. Við hvað varar það?",
+      "proposed_answer": "Hjólandi vegfarendur",
+      "answer": true,
+      "explanation": "144 varar við mikilli umferð reiðhjóla og léttra bifhjóla.",
+      "image_ref": "144",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q019",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er merki með skissu af dýri. Við hvað varar það?",
+      "proposed_answer": "Börn",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Dýr á eða við veginn“. 146 varar við dýrum á eða við veg; sýnt er það dýr sem varað er við.",
+      "image_ref": "146",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q020",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni eru tvær örvar í gagnstæðar áttir. Við hvað varar merkið?",
+      "proposed_answer": "Einstefnuakstur",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Tvístefnuakstur“. 148 varar við því að umferð sé í báðar áttir eftir veginum.",
+      "image_ref": "148",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q021",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er röð bíla. Við hvað varar merkið?",
+      "proposed_answer": "Umferðartafir fram undan",
+      "answer": true,
+      "explanation": "149 varar við því að vænta megi tafa vegna umferðar.",
+      "image_ref": "149",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q022",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er merki með vindpípu eða bylgju. Við hvað varar það?",
+      "proposed_answer": "Skerta sýn",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Sviptivind“. 152 varar við svæði þar sem miklir sviptivindar eru tíðir.",
+      "image_ref": "152",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q023",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er merki með hesti og knapa. Við hvað varar það?",
+      "proposed_answer": "Reiðmenn á eða við veginn",
+      "answer": true,
+      "explanation": "155 varar við umferð reiðmanna eða að reiðstígur þveri veg.",
+      "image_ref": "155",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q024",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er merki með upphrópunarmerki (!). Hvað merkir það?",
+      "proposed_answer": "Aðra hættu sem nánar er skýrð á undirmerki",
+      "answer": true,
+      "explanation": "156 er notað ásamt undirmerki sem tilgreinir hættuna nánar.",
+      "image_ref": "156",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q025",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er rauður hringur með hvítum láréttum röndum. Hvað merkir hann?",
+      "proposed_answer": "Innakstur allra ökutækja bannaður",
+      "answer": true,
+      "explanation": "302 bannar innakstur allra ökutækja, þar með talin reiðhjól og létt bifhjól.",
+      "image_ref": "302",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q026",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er rauður hringur með svörtum bíl. Hvað er bannað?",
+      "proposed_answer": "Allur akstur",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Akstur vélknúinna ökutækja“. 306.1 bannar akstur vélknúinna ökutækja.",
+      "image_ref": "306.1",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q027",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er rauður hringur með hjóli. Hvað er bannað?",
+      "proposed_answer": "Hjólreiðar",
+      "answer": true,
+      "explanation": "306.6 bannar hjólreiðar.",
+      "image_ref": "306.6",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q028",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er rauður hringur með tveimur lóðréttum örvum og tölustaf. Hvað takmarkar merkið?",
+      "proposed_answer": "Minnsta bil milli ökutækja",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Mesta leyfilega breidd ökutækja“. 312 takmarkar breidd ökutækja í metrum.",
+      "image_ref": "312",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q029",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er rauður hringur með tölustaf sem táknar þyngd. Hvað takmarkar merkið?",
+      "proposed_answer": "Mesta leyfilega lengd",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Mesta leyfilega heildarþyngd ökutækja“. 318.1 takmarkar heildarþyngd ökutækja í heilum tonnum.",
+      "image_ref": "318.1",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q030",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er rauður hringur með yfirstrikaðri beygjuör. Hvað er bannað?",
+      "proposed_answer": "Beygja í þá átt sem tilgreind er",
+      "answer": true,
+      "explanation": "330 bannar beygju í tilgreinda átt, þar með talið að snúa við.",
+      "image_ref": "330",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q031",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er rauður hringur með tveimur bílum þar sem sá vinstri er rauður. Hvað er bannað?",
+      "proposed_answer": "Framúrakstur vélknúinna ökutækja",
+      "answer": true,
+      "explanation": "334 bannar framúrakstur annarra vélknúinna ökutækja en tvíhjóla.",
+      "image_ref": "334",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q032",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er rauður hringur með tölustaf í miðju. Hvað merkir hann?",
+      "proposed_answer": "Sérstaka takmörkun hámarkshraða",
+      "answer": true,
+      "explanation": "362 sýnir hámarkshraða í km/klst. sem gildir þar til annað er merkt.",
+      "image_ref": "362",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q033",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er blár hringur með rauðum ramma og tveimur skálínum. Hvað er bannað?",
+      "proposed_answer": "Allur akstur",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Að stöðva ökutæki“. 370 bannar að stöðva ökutæki þeim megin vegar sem merkið stendur.",
+      "image_ref": "370",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q034",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er blár hringur með rauðum ramma og einni skálínu. Hvað er bannað?",
+      "proposed_answer": "Að leggja ökutæki",
+      "answer": true,
+      "explanation": "372 bannar lagningu en leyfir stutta stöðvun.",
+      "image_ref": "372",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q035",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er blár hringur með hvítri ör. Hvað merkir hann?",
+      "proposed_answer": "Leiðbeinandi stefna",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Skylt að aka í þá stefnu sem örin vísar“. 402 er boðmerki; skylt er að aka í stefnu örvarinnar.",
+      "image_ref": "402",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 17. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q036",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er blár hringur með hjóli. Hvað merkir hann?",
+      "proposed_answer": "Göngustígur",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Stíg eingöngu ætlaður reiðhjólum og léttum bifhjólum“. 410 merkir hjólastíg eingöngu ætlaðan reiðhjólum og léttum bifhjólum.",
+      "image_ref": "410",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 17. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q037",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er blár hringur með fótgangandi. Hvað merkir hann?",
+      "proposed_answer": "Göngustíg aðallega ætlaðan gangandi vegfarendum",
+      "answer": true,
+      "explanation": "412 merkir göngustíg.",
+      "image_ref": "412",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 17. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q038",
+      "category": "Traffic signs 1",
+      "question": "Á myndinni er blár hringur með tölustaf (ekki í rauðum ramma). Hvað merkir hann?",
+      "proposed_answer": "Lágmarkshraða á akrein",
+      "answer": true,
+      "explanation": "455 sýnir lágmarkshraða í km/klst. sem ekki má fara undir.",
+      "image_ref": "455",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 17. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q039",
+      "category": "Traffic signs 2",
+      "question": "Á myndinni er blár ferningur með hvítri ör. Hvað merkir hann?",
+      "proposed_answer": "Einstefnuakstur í þá átt sem örin vísar",
+      "answer": true,
+      "explanation": "526 merkir einstefnuakstur.",
+      "image_ref": "526",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q040",
+      "category": "Traffic signs 2",
+      "question": "Á myndinni er blár ferningur með húsi og barni. Hvað merkir hann?",
+      "proposed_answer": "Vistgötu – aka skal mjög hægt og víkja fyrir gangandi",
+      "answer": true,
+      "explanation": "540 markar vistgötu; hámarkshraði er 15 km/klst. og víkja skal fyrir gangandi.",
+      "image_ref": "540",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q041",
+      "category": "Traffic signs 2",
+      "question": "Á myndinni er blár ferningur með gangandi fólki. Hvað merkir hann?",
+      "proposed_answer": "Göngugötu – vélknúinn akstur almennt óheimill",
+      "answer": true,
+      "explanation": "548 markar göngugötu; akstur vélknúinna ökutækja er almennt óheimill.",
+      "image_ref": "548",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q042",
+      "category": "Traffic signs 2",
+      "question": "Á myndinni er blár ferningur með 'T'. Hvað merkir hann?",
+      "proposed_answer": "Botngötu – vegur liggur ekki í gegn",
+      "answer": true,
+      "explanation": "652.7 merkir botngötu.",
+      "image_ref": "652.7",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 21. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q043",
+      "category": "Traffic signs 2",
+      "question": "Á myndinni er merki með myndavélartákni. Hvað varar það við?",
+      "proposed_answer": "Löggæslumyndavél sem getur myndað hraðabrot",
+      "answer": true,
+      "explanation": "655.61 varar við sjálfvirkri hraðamyndavél.",
+      "image_ref": "655.61",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 21. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q044",
+      "category": "Traffic signs 2",
+      "question": "Á myndinni er gul örtafla með staðarheiti. Hvað er þetta?",
+      "proposed_answer": "Vegvísir sem vísar á áfangastað í þá átt sem sýnd er",
+      "answer": true,
+      "explanation": "713 er vegvísir með staðarheiti.",
+      "image_ref": "713",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 23.-25. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q045",
+      "category": "Traffic signs 2",
+      "question": "Á myndinni er hvítur ferhyrningur með tölustaf undir aðalmerki. Hvað sýnir hann?",
+      "proposed_answer": "Fjarlægð að þeim stað sem aðalmerkið á við",
+      "answer": true,
+      "explanation": "802 sýnir fjarlægð að stað aðalmerkis.",
+      "image_ref": "802",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 27. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q046",
+      "category": "Traffic signs 2",
+      "question": "Á myndinni er undirmerki með brú. Við hvað varar það?",
+      "proposed_answer": "Einbreiða brú fram undan",
+      "answer": true,
+      "explanation": "854.2 varar við einbreiðri brú.",
+      "image_ref": "854.2",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 27. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q047",
+      "category": "Traffic signs 2",
+      "question": "Á myndinni er hálfbrotin lína (langar línur, stutt bil). Hvað merkir hún?",
+      "proposed_answer": "Hálfbrotin lína – sýn fram á við of stutt fyrir hefðbundinn framúrakstur",
+      "answer": true,
+      "explanation": "1002 er varúðarlína; framúrakstur er aðeins heimill með mikilli varúð.",
+      "image_ref": "1002",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q048",
+      "category": "Traffic signs 2",
+      "question": "Á myndinni er óbrotin hvít miðlína. Hvað merkir hún?",
+      "proposed_answer": "Brotin miðlína – má aka yfir hana",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Óbrotin miðlína – óheimilt og hættulegt að aka yfir hana“. 1004 er óbrotin lína; yfirferð er óheimil nema brýn nauðsyn beri til (sbr. 25. gr. umferðarlaga).",
+      "image_ref": "1004",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q049",
+      "category": "Traffic signs 2",
+      "question": "Á myndinni er gul óbrotin lína við brún akbrautar. Hvað merkir hún?",
+      "proposed_answer": "Hvíta óbrotna kantlínu",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Gula óbrotna kantlínu – bannað að stöðva eða leggja“. 1013.2 er gul óbrotin kantlína; hún bannar bæði stöðvun og lagningu.",
+      "image_ref": "1013.2",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q050",
+      "category": "Traffic signs 2",
+      "question": "Á myndinni eru samhliða hvítar rendur þvert á akbraut. Hvað er þetta?",
+      "proposed_answer": "Gangbrautarmerking – gangandi hefur forgang nema ljós stýri",
+      "answer": true,
+      "explanation": "1024 er gangbrautarmerking; gangandi hefur forgang nema umferðarljós stýri.",
+      "image_ref": "1024",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q051",
+      "category": "Traffic signs 1",
+      "question": "Hvað einkennir viðvörunarmerki að jafnaði?",
+      "proposed_answer": "Bláan hring með hvítu tákni",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Þríhyrningslaga skilti með rauðum ramma og gulum grunni“. Viðvörunarmerki vara við hættu og eru þríhyrningslaga með rauðum ramma og gulum grunni.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q052",
+      "category": "Traffic signs 1",
+      "question": "Hvað einkennir bannmerki að jafnaði?",
+      "proposed_answer": "Bláan ferning",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Hringlaga skilti, venjulega með rauðum ramma á hvítum grunni“. Bannmerki banna tiltekna háttsemi og eru hringlaga, oftast með rauðum ramma.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q053",
+      "category": "Traffic signs 1",
+      "question": "Hvað einkennir boðmerki að jafnaði?",
+      "proposed_answer": "Bláan hring með hvítu tákni",
+      "answer": true,
+      "explanation": "Boðmerki skylda ákveðna háttsemi og eru bláir hringir með hvítu tákn.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q054",
+      "category": "Traffic signs 1",
+      "question": "Hvað merkir rauð skálína yfir tákn á merki?",
+      "proposed_answer": "Að merkið eigi aðeins við vörubifreiðar",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Að háttsemin sem táknið sýnir sé bönnuð“. Rauð skálína yfir tákni táknar bann.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q055",
+      "category": "Traffic signs 2",
+      "question": "Hvert er hlutverk undirmerkja (800-flokks)?",
+      "proposed_answer": "Að gefa eingöngu hámarkshraða",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Að skýrgreina nánar gildissvið, tíma eða tegund umferðar fyrir aðalmerkið“. Undirmerki skýra nánar hvenær, hvar eða fyrir hverja aðalmerkið gildir.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q056",
+      "category": "Traffic signs 1",
+      "question": "Hvað merkir blátt boðmerki með fótgangandi á gönguleið (412)?",
+      "proposed_answer": "Göngustíg sem er aðallega ætlaður gangandi vegfarendum",
+      "answer": true,
+      "explanation": "412 er boðmerki og merkir göngustíg.",
+      "image_ref": "412",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 17. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q057",
+      "category": "Traffic signs 2",
+      "question": "Hvað er yfirborðsmerking?",
+      "proposed_answer": "Málning á vegyfirborði (lína, ör, letur) sem stýrir umferð",
+      "answer": true,
+      "explanation": "Yfirborðsmerkingar eru málning á veginum sjálfum.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q058",
+      "category": "Traffic signs 2",
+      "question": "Hvað merkir brotin miðlína (1000)?",
+      "proposed_answer": "Skilur akreinar og má aka yfir hana sé gætt varúðar",
+      "answer": true,
+      "explanation": "Brotin miðlína skilur akreinar; yfirferð er heimil með varúð.",
+      "image_ref": "1000",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q059",
+      "category": "Traffic signs 2",
+      "question": "Hvað merkir óbrotin miðlína (1004)?",
+      "proposed_answer": "Heimilt að aka yfir hana hvenær sem er",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Óheimilt og hættulegt er að aka yfir hana“. Óbrotin miðlína má ekki aka yfir nema brýn nauðsyn beri til (frávik 25. gr. umferðarlaga).",
+      "image_ref": "1004",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q060",
+      "category": "Traffic signs 2",
+      "question": "Hvað merkir gul brotin kantlína (1013.1)?",
+      "proposed_answer": "Bannað að stöðva og leggja",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Óheimilt að leggja ökutæki (má stöðva stutta stund)“. Gul brotin kantlína bannar lagningu en leyfir stöðvun.",
+      "image_ref": "1013.1",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q061",
+      "category": "Traffic signs 2",
+      "question": "Hvað er bannsvæði á vegi (1014)?",
+      "proposed_answer": "Svæði fyrir hópbifreiðar",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Svæði þar sem öll umferð ökutækja er bönnuð“. Bannsvæði er afmarkað með óbrotnum línum og skálínum; öll umferð er bönnuð.",
+      "image_ref": "1014",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q062",
+      "category": "Traffic signs 2",
+      "question": "Hvað merkir stöðvunarlína (1020)?",
+      "proposed_answer": "Hún merkir gangbraut",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Skylt er að stöðva áður en komið er að línunni, ef merki eða ljós krefst þess“. Stöðvunarlína verkar ásamt merki 204 eða umferðarljósum.",
+      "image_ref": "1020",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q063",
+      "category": "Traffic signs 2",
+      "question": "Hvað merkir biðskyldumerking (1022)?",
+      "proposed_answer": "Að skylt sé að stöðva algjörlega",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Ökumanni ber að veita öðrum vegfarendum forgang; notuð með merki 202“. Biðskyldumerking er röð þríhyrninga og er notuð ásamt biðskyldumerkinu 202.",
+      "image_ref": "1022",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q064",
+      "category": "Traffic signs 2",
+      "question": "Hvað merkir stefnuör á akrein (1034.1)?",
+      "proposed_answer": "Að akreinin endi",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Akreinina á að nota til aksturs í þá átt sem örin vísar“. Stefnuör stýrir því í hvaða átt akreinin er notuð.",
+      "image_ref": "1034.1",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q065",
+      "category": "Traffic signs 2",
+      "question": "Hvað merkir hvinrönd (1027.2)?",
+      "proposed_answer": "Gangbrautarmerking",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Hljóðframkallandi merking sem varar vegfaranda, t.d. um lækkun hámarkshraða“. Hvinrönd gefur hljóðmerki sem vekur athygli vegfarandans.",
+      "image_ref": "1027.2",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q066",
+      "category": "Traffic signs 2",
+      "question": "Hvað merkir tvöföld miðlína (1006)?",
+      "proposed_answer": "Bannsvæði",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Tvær miðlínur samhliða; sömu reglur gilda um hvora línu og einstakar línur“. Tvöföld miðlína samanstendur af tveimur línum; hvora um sig má túlka eftir því hvort hún er brotin eða óbrotin.",
+      "image_ref": "1006",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q067",
+      "category": "Traffic signs 2",
+      "question": "Hvað merkir stýrilína (1010)?",
+      "proposed_answer": "Hún er gangbrautarmerking",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Afmarkar akstursleið umferðar sem beygir á vegamótum“. Stýrilína afmarkar akstursleið beygjandi umferðar.",
+      "image_ref": "1010",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q068",
+      "category": "Traffic signs 2",
+      "question": "Hvað merkir óbrotin kantlína (1012.2)?",
+      "proposed_answer": "Markar hluta akbrautar ætlaðan ökutækjum; óheimilt að aka yfir nema nauðsyn beri til",
+      "answer": true,
+      "explanation": "Óbrotin kantlína markar akbrautina; yfirferð er óheimil nema nauðsyn beri til.",
+      "image_ref": "1012.2",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q069",
+      "category": "Traffic signs 2",
+      "question": "Hvað merkir merkið um rafræna gjaldtöku (659)?",
+      "proposed_answer": "Vegur er lokaður",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Ekið er inn á veg eða svæði þar sem gjald er innheimt rafrænt“. 659 er upplýsingamerki um rafræna gjaldtöku.",
+      "image_ref": "659",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 21. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q070",
+      "category": "Traffic signs 2",
+      "question": "Hvað merkir merkið 'Þéttbýli' (544)?",
+      "proposed_answer": "Ekið er inn á göngugötu",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Ekið er inn á svæði þar sem almennur hámarkshraði er 50 km/klst.“. 544 markar þéttbýli; almennur hámarkshraði þar er 50 km/klst.",
+      "image_ref": "544",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q071",
+      "category": "Traffic signs 2",
+      "question": "Hvað einkennir vegvísa (t.d. 711, 713)?",
+      "proposed_answer": "Þeir gefa leiðbeinandi upplýsingar um áfangastaði og vegi",
+      "answer": true,
+      "explanation": "Vegvísar og þjónustumerki gefa leiðbeinandi upplýsingar.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q072",
+      "category": "Traffic signs 2",
+      "question": "Hvað er í 'Önnur merki' (900-flokki)?",
+      "proposed_answer": "Aðeins viðvörunarmerki",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Merki eins og gátskjöldar, hindrunarslár og vegstikur“. 900-flokkurinn nær yfir gátskjöld, hindrunarslá, gátstaur og vegstiku.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q073",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Á myndinni er öfugur þríhyrningur með rauðum ramma og hvítum grunni. Hvað merkir hann?",
+      "proposed_answer": "Aðalbraut – ég hef forgang",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Biðskyldu – ég skal veita umferð á veginum forgang“. 202 er biðskyldumerki; veita skal forgang en ekki endilega nema staðar.",
+      "image_ref": "202",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q074",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Á myndinni er átthyrningur með rauðum grunni og hvítum texta (STOP). Hvað merkir hann?",
+      "proposed_answer": "Stöðvunarskyldu – nema skal staðar og veita forgang",
+      "answer": true,
+      "explanation": "204 er stöðvunarskyldumerki; skilyrðislaust skal nema staðar og veita forgang.",
+      "image_ref": "204",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q075",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Á myndinni er tígull með hvítum ramma og gulum grunni. Hvað merkir hann?",
+      "proposed_answer": "Aðalbraut endar",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Aðalbraut – umferð á veginum hefur forgang“. 206 táknar aðalbraut; umferð á veginum hefur forgang gagnvart hliðarvegum.",
+      "image_ref": "206",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q076",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Á myndinni er tígull með gulum grunni og svartri rönd. Hvað merkir hann?",
+      "proposed_answer": "Aðalbraut hefst",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Aðalbraut endar – forgangur gagnvart hliðarvegum fellur niður“. 208 markar enda aðalbrautar.",
+      "image_ref": "208",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q077",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Á myndinni er hringur með rauðum ramma, hvítum grunni og tveimur örvum. Hvað merkir hann?",
+      "proposed_answer": "Vegurinn er lokaður",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Skylt að veita umferð sem kemur á móti forgang, t.d. við þrengingu“. 212 skyldar til að veita mótandi umferð forgang.",
+      "image_ref": "212",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q078",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Á myndinni er blár ferningur með hvítum örvum. Hvað merkir hann?",
+      "proposed_answer": "Umferð á móti veitir mér forgang",
+      "answer": true,
+      "explanation": "214 gefur mér forgang; mótandi umferð veitir.",
+      "image_ref": "214",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q079",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Á myndinni er blár ferningur með fléttutákni. Hvað merkir hann?",
+      "proposed_answer": "Hringtorg fram undan",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Fléttuakstur – akreinar renna saman og ökutæki fara á víxl“. 216 táknar fléttuakstur þar sem tvær akreinar renna saman í eina.",
+      "image_ref": "216",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q080",
+      "category": "Right of way: Traffic lights and police traffic management",
+      "question": "Á myndinni er þríhyrningsmerki með þremur punktum í ljósi. Við hvað varar það?",
+      "proposed_answer": "Umferðarljós fram undan",
+      "answer": true,
+      "explanation": "132 varar við umferðarljósum fram undan.",
+      "image_ref": "132",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q081",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Á myndinni er þríhyrningsmerki með krossi þar sem þykk lína er lárétt. Við hvað varar það?",
+      "proposed_answer": "Vegamót sem eru lokuð",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Hættuleg vegamót þar sem umferð frá hægri hefur forgang“. 124 varar við hættulegum vegamótum þar sem umferð frá hægri hefur forgang.",
+      "image_ref": "124",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q082",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Á myndinni er þríhyrningsmerki með þremur örvum í hring. Við hvað varar það?",
+      "proposed_answer": "Hringtorg fram undan",
+      "answer": true,
+      "explanation": "126 varar við hringtorgi fram undan.",
+      "image_ref": "126",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q083",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Hvað segir hægri reglan á vegamótum?",
+      "proposed_answer": "Sá sem ekur hraðar hefur forgang",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Sá sem hefur hinn á hægri hönd hefur forgang, nema sérreglur gildi“. Hægri reglan er almenn forgangsregla á vegamótum margra vega.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 4. mgr. 26. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q085",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Hver hefur forgang við hringtorg?",
+      "proposed_answer": "Umferð sem er þegar í hringtorginu",
+      "answer": true,
+      "explanation": "Ökumaður sem ekur að hringtorgi veitir þeim sem eru í torginu forgang.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 6. mgr. 19. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q086",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Hvað á að gera þegar komið er að stöðvunarskyldumerki (STOP)?",
+      "proposed_answer": "Nema staðar og veita umferð forgang",
+      "answer": true,
+      "explanation": "STOP krefst algjörrar stöðvunar áður en forgangur er veittur.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q087",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Hver hefur forgang á gatnamótum þar sem biðskyldumerki (202) stendur?",
+      "proposed_answer": "Umferð á veginum sem ekið er inn á eða yfir",
+      "answer": true,
+      "explanation": "Biðskylda þýðir að veita skal umferð á veginum forgang.",
+      "image_ref": "202",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q088",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Hvað gildir um aðalbraut (206)?",
+      "proposed_answer": "Enginn hefur forgang",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Umferð á veginum hefur forgang gagnvart hliðarvegum“. 206 táknar aðalbraut með forgangi gagnvart hliðarvegum.",
+      "image_ref": "206",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q089",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Þegar aðalbraut endar (208), hvað breytist?",
+      "proposed_answer": "Bann við framúrakstri hefst",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Forgangur gagnvart hliðarvegum fellur niður“. 208 markar enda aðalbrautar; almenna hægri reglan tekur þá við.",
+      "image_ref": "208",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q090",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Hvað þýðir að umferð á móti veiti mér forgang (214)?",
+      "proposed_answer": "Mótandi umferð lætur mig fara fyrst, t.d. við þrengingu",
+      "answer": true,
+      "explanation": "214 gefur mér forgang; mótandi umferð veitir.",
+      "image_ref": "214",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q091",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Hvað á að gera við merki 212 (skylt að veita mótandi umferð forgang)?",
+      "proposed_answer": "Víkja fyrir umferð sem kemur á móti",
+      "answer": true,
+      "explanation": "212 skyldar mig til að veita mótandi umferð forgang.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q092",
+      "category": "Right of way: Traffic lights and police traffic management",
+      "question": "Hvernig er umferð stýrt á gatnamótum þar sem umferðarljós eru óvirk?",
+      "proposed_answer": "Fyrsti bíllinn hefur alltaf forgang",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Farið er eftir almennum forgangsreglum, svo sem hægri reglu“. Séu ljós óvirk gilda almennar forgangsreglur.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 4. mgr. 26. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q093",
+      "category": "Right of way: Traffic lights and police traffic management",
+      "question": "Hvað þýðir rautt umferðarljós?",
+      "proposed_answer": "Óheimilt er að aka gegn rauðu ljósi; stöðva skal fyrir stöðvunarlínu",
+      "answer": true,
+      "explanation": "Rautt ljós bannar akstur.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 7. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q094",
+      "category": "Right of way: Traffic lights and police traffic management",
+      "question": "Hvað á að gera þegar umferðarljós verður gult?",
+      "proposed_answer": "Stöðva ef það er öruggt, annars ljúka yfirferð með varúð",
+      "answer": true,
+      "explanation": "Gult ljós varar við að rautt taki við; stöðva skal ef það er öruggt.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 7. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q095",
+      "category": "Right of way: Traffic lights and police traffic management",
+      "question": "Grænt ljós er kveikt en gangandi er á gangbrautinni. Hvað gildir?",
+      "proposed_answer": "Víkja skal fyrir gangandi á gangbrautinni",
+      "answer": true,
+      "explanation": "Grænt gefur akstur heimilan en víkja skal fyrir gangandi.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 27. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q096",
+      "category": "Right of way: Traffic lights and police traffic management",
+      "question": "Hvað á að gera þegar lögreglumaður stýrir umferð á gatnamótum?",
+      "proposed_answer": "Fylgja fyrirmælum lögreglumanns umfram merki og ljós",
+      "answer": true,
+      "explanation": "Fyrirmæli lögreglu ganga framar merkjum og ljósum.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 7. og 8. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q097",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Hver hefur forgang á ómerktum gatnamótum tveggja vega?",
+      "proposed_answer": "Sá sem er á breiðari veginum",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Sá sem hefur hinn á hægri hönd“. Hægri reglan gildir.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 4. mgr. 26. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q098",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Bíll kemur úr hliðarvegi að þjóðvegi með aðalbraut (206). Hver hefur forgang?",
+      "proposed_answer": "Bíllinn úr hliðarveginum",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Bíllinn á þjóðveginum“. Aðalbraut hefur forgang gagnvart hliðarvegum.",
+      "image_ref": "206",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q099",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Hvað á að gera á gatnamótum þar sem ekkert merki né ljós er og tveir bílar mætast?",
+      "proposed_answer": "Aka áfram hraðar",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Beita hægri reglu og veita þeim forgang sem kemur frá hægri“. Hægri regla gildir.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 4. mgr. 26. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q100",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Hvenær á að víkja fyrir neyðarökutæki í forgangsakstri?",
+      "proposed_answer": "Aldrei",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Þegar það notar sérstök ljós- eða hljóðmerki og nauðsyn ber“. Vegfarendur skulu víkja úr vegi fyrir neyðarökutækjum í forgangsakstri.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 11. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q101",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Hvað gildir um forgang gangandi við gönguþverun sem ekki er stýrt með ljósum?",
+      "proposed_answer": "Ökumaður skal víkja fyrir gangandi",
+      "answer": true,
+      "explanation": "Ökumaður sem nálgast gönguþverun skal aka þannig að hann valdi gangandi ekki hættu.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 27. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q102",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Hvað merkir fléttuakstur (216)?",
+      "proposed_answer": "Akrein er lokuð",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Tvær akreinar renna saman og ökutæki fara á víxl“. Við fléttuakstur fara ökutæki á víxl af hvorri akrein.",
+      "image_ref": "216",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q103",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Hvað á að gera við merki 125 (vegamót þar sem ég hef forgang)?",
+      "proposed_answer": "Halda áfram með varúð en ég hef forgang gagnvart hliðarvegum",
+      "answer": true,
+      "explanation": "125 gefur forgang á veginum gagnvart hliðarvegum.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q104",
+      "category": "Right of way: Intersections, right-hand rule, priority signs",
+      "question": "Í hringtorgi með tveimur akreinum, hvað á að gera?",
+      "proposed_answer": "Aka í gegn án aðgæslu",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Velja akrein eftir því hvar á að fara út og víkja fyrir umferð í torginu“. Í tveggja akreina hringtorgi skal velja akrein eftir útkeyrslu og víkja fyrir umferð í torginu.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 6. mgr. 19. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q105",
+      "category": "Stopping and parking",
+      "question": "Hvar má ekki stöðva ökutæki?",
+      "proposed_answer": "Við vegkant",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Á gangbraut, á vegamótum og innan 5 m frá þeim“. Bönn um stöðvun eru í 29. gr. umferðarlaga, m.a. á gangbraut og vegamótum.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 29. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q106",
+      "category": "Stopping and parking",
+      "question": "Hver er munurinn á að stöðva og að leggja ökutæki?",
+      "proposed_answer": "Stöðvun er alltaf lengri en lagning",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Stöðvun er stutt hlé með ökumann við stjórn; lagning er að skilja bílinn eftir“. Lagning felur í sér að yfirgefa ökutækið; stöðvun er skammvinn.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 29. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q107",
+      "category": "Stopping and parking",
+      "question": "Hvað merkir merki 370 (blár hringur með rauðum ramma og tveimur skálínum)?",
+      "proposed_answer": "Bannað er að stöðva þeim megin vegar sem merkið stendur",
+      "answer": true,
+      "explanation": "370 bannar alla stöðvun nema hún sé nauðsynleg.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q108",
+      "category": "Stopping and parking",
+      "question": "Hvað merkir merki 372 (blár hringur með einni skálínu)?",
+      "proposed_answer": "Bannað að stöðva",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Bannað að leggja en leyfilegt að stöðva stutta stund“. 372 bannar lagningu en leyfir stöðvun.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 14. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q109",
+      "category": "Stopping and parking",
+      "question": "Má stöðva á gangbraut?",
+      "proposed_answer": "Nei, ökumaður skal ekki nema staðar á gangbraut",
+      "answer": true,
+      "explanation": "Stöðvun á gangbraut er bönnuð.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 27. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q110",
+      "category": "Stopping and parking",
+      "question": "Hvar er bannað að leggja bíl í þéttbýli?",
+      "proposed_answer": "Á bílastæðum",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Á gangbraut og innan 5 m frá henni, á vegamótum og fyrir framan innkeyrslur“. Bönn um lagningu koma fram í 29. gr. umferðarlaga.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 29. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q111",
+      "category": "Stopping and parking",
+      "question": "Hvað merkir merkið 552.1 (blár ferhyrningur með P)?",
+      "proposed_answer": "Bifreiðastæði – heimilt að leggja nema annað sé tekið fram",
+      "answer": true,
+      "explanation": "552.1 markar bifreiðastæði.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q112",
+      "category": "Stopping and parking",
+      "question": "Má leggja bíl fyrir framan útkeyrslu annars aðila?",
+      "proposed_answer": "Já, ef stutt er",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Nei, það er bannað“. Lagning fyrir framan útkeyrslu er bönnuð.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 29. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q113",
+      "category": "Crosswalks, vulnerable road users, cautions",
+      "question": "Á myndinni er blár ferningur með fótgangandi á gönguleið (sérreglumerki). Hvað merkir hann?",
+      "proposed_answer": "Gangbraut ætluð gangandi vegfarendum til að komast yfir akbraut",
+      "answer": true,
+      "explanation": "516 markar gangbraut og er notuð ásamt yfirborðsmerkingu 1024.",
+      "image_ref": "516",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 19. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q114",
+      "category": "Crosswalks, vulnerable road users, cautions",
+      "question": "Á myndinni er þríhyrningsmerki með fótgangandi á ferð. Við hvað varar það?",
+      "proposed_answer": "Vélavinna",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Gangandi vegfarendur á ferð – auka skal aðgát“. 141 varar við gangandi vegfarendum.",
+      "image_ref": "141",
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 8. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q115",
+      "category": "Crosswalks, vulnerable road users, cautions",
+      "question": "Hvað skal gera þegar gangandi vegfarandi er á eða við gangbraut?",
+      "proposed_answer": "Víkja fyrir gangandi og aka þannig að hann verði ekki fyrir hættu",
+      "answer": true,
+      "explanation": "Ökumaður skal víkja fyrir gangandi á gangbraut.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 27. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q117",
+      "category": "Crosswalks, vulnerable road users, cautions",
+      "question": "Hvað merkir gangbrautarmerking (zebra)?",
+      "proposed_answer": "Gangandi hefur forgang yfir akbrautina nema umferðarljós stýri",
+      "answer": true,
+      "explanation": "Gangbrautarmerking veitir gangandi forgang.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 36.-40. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q118",
+      "category": "Crosswalks, vulnerable road users, cautions",
+      "question": "Hvernig á að haga akstri nálægt hópi barna við veg?",
+      "proposed_answer": "Auka aðgát og draga úr hraða; börn eru ófyrirsjáanleg",
+      "answer": true,
+      "explanation": "Ökuhraði skal miðast við aðstæður; börn eru sérstaklega viðkvæmir vegfarendur.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q119",
+      "category": "Crosswalks, vulnerable road users, cautions",
+      "question": "Hver hefur forgang á hjólaþverun sem stýrt er með ljósum?",
+      "proposed_answer": "Sá sem hefur grænt ljós, en ökumaður skal sýna aðgát",
+      "answer": true,
+      "explanation": "Forgangur fer eftir ljósum en aðgát skal ætíð sýnd.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 27. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q120",
+      "category": "Crosswalks, vulnerable road users, cautions",
+      "question": "Hvernig á að aka fram hjá gangandi vegfaranda á vegi án gangstéttar?",
+      "proposed_answer": "Aka eins langt til hliðar og hægt er og draga úr hraða",
+      "answer": true,
+      "explanation": "Sýna skal óvarðum vegfarendum tillitssemi og halda nægilegu hliðarbili.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 18. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q121",
+      "category": "Speed and stopping distance",
+      "question": "Hver er almennur hámarkshraði í þéttbýli?",
+      "proposed_answer": "80 km/klst.",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „50 km/klst.“. Í þéttbýli er almennur hámarkshraði 50 km/klst.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 2. mgr. 37. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q122",
+      "category": "Speed and stopping distance",
+      "question": "Hver er almennur hámarkshraði utan þéttbýlis á malarvegi?",
+      "proposed_answer": "80 km/klst.",
+      "answer": true,
+      "explanation": "Utan þéttbýlis á malarvegi er hámarkshraði 80 km/klst.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 3. mgr. 37. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q123",
+      "category": "Speed and stopping distance",
+      "question": "Hver er almennur hámarkshraði utan þéttbýlis á bundnu slitlagi?",
+      "proposed_answer": "80 km/klst.",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „90 km/klst.“. Utan þéttbýlis á bundnu slitlagi er hámarkshraði 90 km/klst.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 3. mgr. 37. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q124",
+      "category": "Speed and stopping distance",
+      "question": "Hver er hæsti mögulegi hámarkshraði á aðgreindum vegum á Íslandi?",
+      "proposed_answer": "110 km/klst.",
+      "answer": true,
+      "explanation": "Ákveða má hærri hraðamörk, þó ekki hærri en 110 km/klst., á aðgreindum vegum.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 4. mgr. 37. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q125",
+      "category": "Speed and stopping distance",
+      "question": "Hver er hámarkshraði á vistgötu?",
+      "proposed_answer": "15 km/klst.",
+      "answer": true,
+      "explanation": "Um vistgötu ber að aka hægt og eigi hraðar en 15 km/klst.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 9. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q126",
+      "category": "Speed and stopping distance",
+      "question": "Hvernig er hemlunarvegalengd háð hraðanum?",
+      "proposed_answer": "Hún helst óbreytt",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Hún lengist mjög hratt þegar hraði eykst“. Hemlunarvegalengd eykst með auknum hraða.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q127",
+      "category": "Speed and stopping distance",
+      "question": "Af hverju lengist stöðvunarvegalengd á blautum vegi?",
+      "proposed_answer": "Vegna minna viðnáms milli hjóla og vegar",
+      "answer": true,
+      "explanation": "Blautt yfirborð minnkar viðnám og lengir stöðvunarvegalengd.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q128",
+      "category": "Speed and stopping distance",
+      "question": "Hvað felur í sér að miða ökuhraða við aðstæður?",
+      "proposed_answer": "Að aka hraðar en merki segja",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Að aka ekki hraðar en öryggi annarra og aðstæður leyfa, þótt hraðamörk leyfi meira“. Ökuhraði skal jafnan miðaður við aðstæður með tilliti til öryggis annarra.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q129",
+      "category": "Light and signal use",
+      "question": "Hvenær skulu ökuljós vera tendruð?",
+      "proposed_answer": "Aðeins í myrkri",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Ávallt við akstur vélknúins ökutækis“. Við akstur vélknúins ökutækis skulu lögboðin ökuljós ávallt vera tendruð.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 34. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q130",
+      "category": "Light and signal use",
+      "question": "Hvað á að gera með stefnuljós fyrir beygju?",
+      "proposed_answer": "Gefa stefnumerki með góðum fyrirvara",
+      "answer": true,
+      "explanation": "Ökumaður skal með góðum fyrirvara gefa stefnumerki áður en hann beygir eða skiptir um akrein.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 33. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q131",
+      "category": "Light and signal use",
+      "question": "Hvenær á að nota hættuljós (blikkandi bæði stefnuljós)?",
+      "proposed_answer": "Við venjulegan akstur",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Til að vara aðra við hættu eða bilun“. Hættuljós vara aðra vegfarendur við hættu eða stöðvun.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 33. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q132",
+      "category": "Light and signal use",
+      "question": "Hvað á að gera ef þoka verður skyndilega mikil?",
+      "proposed_answer": "Auka hraða til að komast út úr þokunni",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Hægja á, nota ljós og auka fjarlægð“. Ökuhraði skal miðast við aðstæður og sýn.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q133",
+      "category": "Light and signal use",
+      "question": "Má nota aðalljós þegar mótandi bíll er nálægt?",
+      "proposed_answer": "Nei, víxla skal yfir á lág ljós svo ekki blindi",
+      "answer": true,
+      "explanation": "Ekki má blinda mótandi umferð með aðalljósum.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 34. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q134",
+      "category": "Light and signal use",
+      "question": "Hvað gildir um að gefa stefnumerki þegar skipt er um akrein?",
+      "proposed_answer": "Skylda er að merkja akreinaskipti",
+      "answer": true,
+      "explanation": "Ökumaður skal gefa stefnumerki við akreinaskipti.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 33. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q135",
+      "category": "Light and signal use",
+      "question": "Hvað á að gera við merki 824 (stöðvunarskylda fram undan)?",
+      "proposed_answer": "Búast við stöðvunarskyldumerki og hægja á",
+      "answer": true,
+      "explanation": "824 er undirmerki sem varar við stöðvunarskyldu fram undan.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 27. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q136",
+      "category": "Light and signal use",
+      "question": "Hvernig á að nota ljós í jarðgöngum?",
+      "proposed_answer": "Kveikja skal ljós í jarðgöngum",
+      "answer": true,
+      "explanation": "Ökuljós skulu vera tendruð, einnig í jarðgöngum.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 34. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q137",
+      "category": "Vehicles and environmental aspects",
+      "question": "Hvað er ABS-hemlakerfi?",
+      "proposed_answer": "Kerfi sem kemur í veg fyrir að hjól læsist við hemlun",
+      "answer": true,
+      "explanation": "ABS kemur í veg fyrir læsingu hjóla og hjálpar að halda stjórn á bílnum.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    },
+    {
+      "id": "Q138",
+      "category": "Vehicles and environmental aspects",
+      "question": "Af hverju er mikilvægt að hafa réttan þrýsting í dekkjum?",
+      "proposed_answer": "Það hefur engin áhrif",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Réttur þrýstingur eykur öryggi og minnkar slit og eyðslu“. Dekkþrýstingur hefur áhrif á stöðvunarvegalengd, stöðugleika og eyðslu.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    },
+    {
+      "id": "Q139",
+      "category": "Vehicles and environmental aspects",
+      "question": "Hvaða áhrif hefur slitið dekkjamynstur við akstur á blautum vegi?",
+      "proposed_answer": "Það hefur engin áhrif",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Það minnkar grip og eykur hættu á vatnsfleytingu“. Slitið mynstur ryður vatni verr undan hjólbarðanum, svo grip minnkar og hætta á vatnsfleytingu eykst.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    },
+    {
+      "id": "Q140",
+      "category": "Vehicles and environmental aspects",
+      "question": "Hvað þýðir að hafa ójafnan farangur eða of mikið í afturenda?",
+      "proposed_answer": "Eyðslan minnkar",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Aksturseiginleikar breytast og hemlun verður óstöðugri“. Rétt dreifing farms hefur áhrif á stöðugleika og hemlun.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    },
+    {
+      "id": "Q141",
+      "category": "Vehicles and environmental aspects",
+      "question": "Hvernig á að aka á hálku?",
+      "proposed_answer": "Hægja á, auka fjarlægð og hreyfa stýri og hemla mjúklega",
+      "answer": true,
+      "explanation": "Á hálku er grip minna; mjúkar hreyfingar og aukin fjarlægð eru nauðsynlegar.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q142",
+      "category": "Vehicles and environmental aspects",
+      "question": "Hvað gerir nagladekk?",
+      "proposed_answer": "Bætir grip á grasi",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Bætir grip á ís og harðfenni“. Nagladekk auka grip á ís og harðfenni.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    },
+    {
+      "id": "Q143",
+      "category": "Vehicles and environmental aspects",
+      "question": "Hvað er mikilvægt að athuga áður en lagt er af stað?",
+      "proposed_answer": "Dekk, ljós, hemla og að speglar séu rétt stilltir",
+      "answer": true,
+      "explanation": "Reglubundið eftirlit með bílnum eykur öryggi.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    },
+    {
+      "id": "Q144",
+      "category": "Vehicles and environmental aspects",
+      "question": "Hvað á að gera ef bíllinn byrjar að skrika í hálku?",
+      "proposed_answer": "Hemla eins fast og hægt er",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Stýra mjúklega í þá átt sem bíllinn á að fara og forðast að snarhemla“. Snögg hemlun eða inngjöf eykur skrikið. Mjúkar hreyfingar hjálpa hjólunum að ná gripi aftur.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q145",
+      "category": "Vehicles and environmental aspects",
+      "question": "Hvernig hefur veður áhrif á akstur?",
+      "proposed_answer": "Veður hefur engin áhrif",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Veður eins og rigning, þoka og vindur breytir gripi og sýn“. Ökuhraði og aðgát skulu taka mið af veðri.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q146",
+      "category": "Vehicles and environmental aspects",
+      "question": "Af hverju er mikilvægt að hafa bílinn í góðu ásigkomulagi fyrir ferðalag?",
+      "proposed_answer": "Það skiptir ekki máli",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Bilanir auka hættu á slysum“. Ástand ökutækis er þáttur í öryggi.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    },
+    {
+      "id": "Q147",
+      "category": "Vehicles and environmental aspects",
+      "question": "Hvað getur bilað útblásturskerfi valdið?",
+      "proposed_answer": "Engu",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Hljóðmengun og mögulega skaðlegum lofttegundum inn í bílinn“. Bilað útblásturskerfi getur hleypt hættulegum lofttegundum, t.d. kolsýrlingi, inn í farþegarýmið.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    },
+    {
+      "id": "Q148",
+      "category": "Vehicles and environmental aspects",
+      "question": "Hvers vegna er mikilvægt að stilla sætið og speglana rétt?",
+      "proposed_answer": "Það tryggir stjórn, sýn og öryggi við akstur",
+      "answer": true,
+      "explanation": "Rétt staða og speglar bæta yfirsýn og stjórn.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    },
+    {
+      "id": "Q149",
+      "category": "Driving licenses and public administration",
+      "question": "Hver er lágmarksaldur til að fá ökuskírteini í flokki B?",
+      "proposed_answer": "18 ára",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „17 ára“. Ökuskírteini má veita þeim sem er fullra 17 ára og uppfyllir önnur skilyrði.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 58. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q150",
+      "category": "Driving licenses and public administration",
+      "question": "Hvenær má hefja kennsluakstur?",
+      "proposed_answer": "Við 16 ára aldur",
+      "answer": true,
+      "explanation": "Kennsluakstur má ekki fara fram fyrr en nemandi hefur náð 16 ára aldri.",
+      "image_ref": null,
+      "source": "Samgöngustofa – Námskrá fyrir almenn ökuréttindi, flokk B (samgongustofa.is/media/umferd/okurettindi/Namskra-B.pdf)"
+    },
+    {
+      "id": "Q151",
+      "category": "Driving licenses and public administration",
+      "question": "Hversu löngu fyrir 17 ára afmælisdag má taka bóklegt próf?",
+      "proposed_answer": "Allt að viku",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Allt að tveimur mánuðum“. Bóklegt próf má taka allt að tveimur mánuðum fyrir 17 ára afmælisdag.",
+      "image_ref": null,
+      "source": "Ísland.is – Ökupróf, fyrsta bílprófið (island.is/oekuprof-fyrsta-bilprofid)"
+    },
+    {
+      "id": "Q152",
+      "category": "Driving licenses and public administration",
+      "question": "Hversu löngu fyrir afmælisdag má taka verklegt próf?",
+      "proposed_answer": "Allt að tveimur vikum",
+      "answer": true,
+      "explanation": "Verklegt próf má taka allt að tveimur vikum fyrir afmælisdag.",
+      "image_ref": null,
+      "source": "Ísland.is – Ökupróf, fyrsta bílprófið (island.is/oekuprof-fyrsta-bilprofid)"
+    },
+    {
+      "id": "Q153",
+      "category": "Driving licenses and public administration",
+      "question": "Hvað þarf að liggja fyrir áður en panta má ökupróf?",
+      "proposed_answer": "Próftökuheimild sýslumanns",
+      "answer": true,
+      "explanation": "Próftökuheimild sýslumanns þarf að liggja fyrir hjá prófstjóra áður en panta má próf.",
+      "image_ref": null,
+      "source": "Ísland.is – Ökupróf, fyrsta bílprófið (island.is/oekuprof-fyrsta-bilprofid)"
+    },
+    {
+      "id": "Q154",
+      "category": "Driving licenses and public administration",
+      "question": "Hvenær er ökuskírteini gefið út?",
+      "proposed_answer": "Í fyrsta lagi á 17 ára afmælisdegi",
+      "answer": true,
+      "explanation": "Ökuskírteini er í fyrsta lagi gefið út á 17 ára afmælisdegi.",
+      "image_ref": null,
+      "source": "Ísland.is – Ökupróf, fyrsta bílprófið (island.is/oekuprof-fyrsta-bilprofid)"
+    },
+    {
+      "id": "Q155",
+      "category": "Driving licenses and public administration",
+      "question": "Hvaða skírteini gefur sýslumaður út þegar bæði próf eru staðin?",
+      "proposed_answer": "Bráðabirgðaskírteini",
+      "answer": true,
+      "explanation": "Þegar bæði próf eru staðin er gefið út bráðabirgðaskírteini; fullnaðarskírteini kemur síðar.",
+      "image_ref": null,
+      "source": "Ísland.is – Ökupróf, fyrsta bílprófið (island.is/oekuprof-fyrsta-bilprofid)"
+    },
+    {
+      "id": "Q156",
+      "category": "Driving licenses and public administration",
+      "question": "Hvenær má sækja um fullnaðarskírteini?",
+      "proposed_answer": "Eftir að hafa ekið á bráðabirgðaskírteini í eitt ár án punkta og farið í akstursmat",
+      "answer": true,
+      "explanation": "Fullnaðarskírteini má sækja um eftir eitt ár án punkta og akstursmat hjá ökukennara.",
+      "image_ref": null,
+      "source": "Ísland.is – Ökupróf, fyrsta bílprófið (island.is/oekuprof-fyrsta-bilprofid)"
+    },
+    {
+      "id": "Q157",
+      "category": "Driving licenses and public administration",
+      "question": "Hvar er sótt um námsheimild (ökuskírteini)?",
+      "proposed_answer": "Hjá sýslumanni í gegnum Ísland.is",
+      "answer": true,
+      "explanation": "Sótt er um námsheimild til sýslumanns í gegnum Ísland.is.",
+      "image_ref": null,
+      "source": "Ísland.is – Ökupróf, fyrsta bílprófið (island.is/oekuprof-fyrsta-bilprofid)"
+    },
+    {
+      "id": "Q158",
+      "category": "Driving licenses and public administration",
+      "question": "Hvað gerist ef ekki er staðist í bóklegu prófi?",
+      "proposed_answer": "Þarf að bíða í mánuð",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Heimilt er að endurtaka eftir að vika er liðin og sama gjald greitt“. Heimilt er að endurtaka prófið eftir að vika er liðin gegn sama gjaldi.",
+      "image_ref": null,
+      "source": "Ísland.is – Ökupróf, fyrsta bílprófið (island.is/oekuprof-fyrsta-bilprofid)"
+    },
+    {
+      "id": "Q159",
+      "category": "Driving licenses and public administration",
+      "question": "Hversu margar réttar fullyrðingar af 50 þarf til að standast bóklegt próf?",
+      "proposed_answer": "45",
+      "answer": true,
+      "explanation": "Þarf 45 rétt af 50, þ.e. má hafa mest fimm villur.",
+      "image_ref": null,
+      "source": "Ísland.is – Ökupróf, fyrsta bílprófið (island.is/oekuprof-fyrsta-bilprofid)"
+    },
+    {
+      "id": "Q160",
+      "category": "Driving licenses and public administration",
+      "question": "Hvað er punktakerfið?",
+      "proposed_answer": "Það er tegund tryggingar",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Punktar eru skráðir á ökumann fyrir umferðarlagabrot og geta leitt til sviptingar“. Punktar safnast fyrir brot og geta leitt til sviptingar ökuleyfis.",
+      "image_ref": null,
+      "source": "Ísland.is – Ökupróf, fyrsta bílprófið (island.is/oekuprof-fyrsta-bilprofid)"
+    },
+    {
+      "id": "Q161",
+      "category": "Human factors",
+      "question": "Hver eru áfengismörk í blóði fyrir akstur?",
+      "proposed_answer": "0,20‰",
+      "answer": true,
+      "explanation": "Ef vínandamagn í blóði nemur 0,20‰ er akstur óheimill.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 49. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q162",
+      "category": "Human factors",
+      "question": "Hvað gerir áfengi við aksturshæfni?",
+      "proposed_answer": "Bætir einbeitingu",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Hægir á viðbrögðum og dregur úr dómgreind“. Áfengi skerðir viðbragðstíma og dómgreind.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 49. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q163",
+      "category": "Human factors",
+      "question": "Hvað gerir þreyta við akstur?",
+      "proposed_answer": "Hún hefur engin áhrif",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Hún dregur úr einbeitingu og hægir á viðbrögðum“. Þreyta eykur hættu á slysum.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q164",
+      "category": "Human factors",
+      "question": "Hvað á að gera ef þreyta gerir vart við sig við akstur?",
+      "proposed_answer": "Stöðva á öruggum stað og hvíla sig",
+      "answer": true,
+      "explanation": "Hvíld er eina örugga ráðið gegn þreytu.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q165",
+      "category": "Human factors",
+      "question": "Hvað er þriggja sekúndna reglan?",
+      "proposed_answer": "Að halda einnar sekúndu fjarlægð",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Að halda a.m.k. þriggja sekúndna fjarlægð að bílnum á undan“. Ökutæki á eftir öðru skal vera svo langt frá að ekki sé hætta á árekstri.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 2. mgr. 18. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q166",
+      "category": "Human factors",
+      "question": "Af hverju er mikilvægt að halda nægri fjarlægð?",
+      "proposed_answer": "Til að eiga tíma til að bregðast við og hemla",
+      "answer": true,
+      "explanation": "Næg fjarlægð gefur tíma til viðbragða.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 2. mgr. 18. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q167",
+      "category": "Human factors",
+      "question": "Hvernig á að bregðast við áreiti frá farþegum eða síma?",
+      "proposed_answer": "Forðast truflun og einbeita sér að akstrinum",
+      "answer": true,
+      "explanation": "Truflun við akstur eykur slysahættu.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 57. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q168",
+      "category": "Human factors",
+      "question": "Má nota farsíma án handfrjáls búnaðar við akstur?",
+      "proposed_answer": "Nei, það er óheimilt",
+      "answer": true,
+      "explanation": "Notkun farsíma án handfrjáls búnaðar er óheimil við akstur.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 57. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q169",
+      "category": "Human factors",
+      "question": "Hvað er mikilvægt við akstur í rigningu?",
+      "proposed_answer": "Draga úr hraða og auka fjarlægð vegna minna grips",
+      "answer": true,
+      "explanation": "Blautt yfirborð minnkar grip.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q170",
+      "category": "Human factors",
+      "question": "Hvað gerir mikill hraði við sýn og viðbragðstíma ökumanns?",
+      "proposed_answer": "Minnkar sýn og styttir tímann sem er til að bregðast við",
+      "answer": true,
+      "explanation": "Meiri hraði þýðir skemmri tími til viðbragða.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q171",
+      "category": "Human factors",
+      "question": "Hvað á að gera ef annar vegfarandi ekur á hættulegan hátt?",
+      "proposed_answer": "Halda sér frá og forðast að egna sig",
+      "answer": true,
+      "explanation": "Forðast skal að svara árásargjarnri hegðun.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q172",
+      "category": "Human factors",
+      "question": "Hvað einkennir góðan akstursstíl?",
+      "proposed_answer": "Hávær tónlist",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Fyrirhyggja, jöfnu hraði, tillitssemi og fylgni við reglur“. Góður akstursstíll byggist á öryggi og tillitssemi.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q173",
+      "category": "Human factors",
+      "question": "Hvers vegna er mikilvægt að horfa langt fram á veginn?",
+      "proposed_answer": "Til að fylgjast með bílum fyrir aftan",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Til að sjá hættur í tíma og geta brugðist við“. Að horfa langt fram er hluti af fyrirhyggju í akstri.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q174",
+      "category": "Human factors",
+      "question": "Hvað á að gera við komu að gatnamótum með skertri sýn?",
+      "proposed_answer": "Hægja á og athuga vandlega áður en ekið er inn",
+      "answer": true,
+      "explanation": "Ökuhraði skal miðast við aðstæður.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q175",
+      "category": "Human factors",
+      "question": "Hvernig getur hávær tónlist haft áhrif á akstur?",
+      "proposed_answer": "Hún getur truflað einbeitingu og dregið úr viðbragði",
+      "answer": true,
+      "explanation": "Truflun við akstur eykur slysahættu.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q176",
+      "category": "Human factors",
+      "question": "Af hverju er mikilvægt að sofa nóg fyrir langa ferð?",
+      "proposed_answer": "Þreyta eykur hættu á slysum",
+      "answer": true,
+      "explanation": "Þreyta er ein algengasta orsök alvarlegra slysa.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q177",
+      "category": "Human factors",
+      "question": "Hvað á að gera ef maður verður syfjaður á ferðalagi?",
+      "proposed_answer": "Stöðva og hvíla sig; skipta um ökumann ef hægt er",
+      "answer": true,
+      "explanation": "Hvíld er eina örugga ráðið gegn þreytu.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q178",
+      "category": "Human factors",
+      "question": "Hvað er hættulegt við að aka undir áhrifum lyfja?",
+      "proposed_answer": "Lyf bæta akstur",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Lyf geta valdið syfju og skertri viðbragðsgetu“. Lyf sem trufla aksturshæfni eru bönnuð líkt og áfengi.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 49. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q179",
+      "category": "Human factors",
+      "question": "Hvað merkir það að vera tillitssamur í umferðinni?",
+      "proposed_answer": "Að sýna öðrum vegfarendum tillit og auðvelda þeim akstur",
+      "answer": true,
+      "explanation": "Tillitssemi er grundvallaratriði í öruggri umferð.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q180",
+      "category": "Human factors",
+      "question": "Hvers vegna er mikilvægt að forðast skyndilegar hreyfingar í akstri?",
+      "proposed_answer": "Þær spara tíma",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Þær geta valdið slysum og ruglað aðra vegfarendur“. Jafnar hreyfingar auka öryggi.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q181",
+      "category": "General driving habits",
+      "question": "Hvar á að aka á vegi?",
+      "proposed_answer": "Vinstra megin",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Eins langt til hægri og unnt er með tilliti til annarrar umferðar“. Ökumaður skal vera með ökutæki sitt eins langt til hægri og unnt er.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 18. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q182",
+      "category": "General driving habits",
+      "question": "Hvað á að gera þegar ekið er fram úr reiðhjóli?",
+      "proposed_answer": "Halda a.m.k. 1,5 m hliðarbil",
+      "answer": true,
+      "explanation": "Við framúrakstur á reiðhjóli skal halda a.m.k. 1,5 m hliðarbil.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 3. mgr. 23. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q183",
+      "category": "General driving habits",
+      "question": "Hvenær er framúrakstur bannaður?",
+      "proposed_answer": "Aldrei bannaður",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Rétt fyrir vegamót, á þeim og við gangbraut“. Eigi má aka fram úr rétt fyrir vegamótum, á þeim né við gangbraut.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 25. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q184",
+      "category": "General driving habits",
+      "question": "Hvað á að gera ef bíll á eftir vill aka fram úr?",
+      "proposed_answer": "Halda á miðri akrein",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Aka eins langt til hægri og auðvelda framúraksturinn“. Ökumaður skal aka eins langt til hægri og auðvelda framúrakstur.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 24. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q185",
+      "category": "General driving habits",
+      "question": "Hvernig á að aka fram úr ökutæki að jafnaði?",
+      "proposed_answer": "Hægra megin alltaf",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Vinstra megin (nema ef bíllinn beygir til vinstri)“. Aka skal vinstra megin fram úr, nema ef ökutækið beygir til vinstri.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 3. mgr. 23. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q186",
+      "category": "General driving habits",
+      "question": "Hvað á að gera við beygju?",
+      "proposed_answer": "Gefa stefnumerki, hægja á og athuga umferð",
+      "answer": true,
+      "explanation": "Gefa skal stefnumerki og hægja á fyrir beygju.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 33. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q187",
+      "category": "General driving habits",
+      "question": "Hvers vegna á að hægja á fyrir beygju?",
+      "proposed_answer": "Til að halda stjórn og geta brugðist við",
+      "answer": true,
+      "explanation": "Lægri hraði í beygju eykur stöðugleika og öryggi.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q188",
+      "category": "General driving habits",
+      "question": "Hvað á að gera á einbreiðri brú?",
+      "proposed_answer": "Aka áfram hraðar",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Víkja fyrir umferð sem er þegar á brúnni“. Víkja skal fyrir umferð sem er þegar á einbreiðri brúnni.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 36. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q189",
+      "category": "General driving habits",
+      "question": "Hvað merkir vistgata (540) með tilliti til aksturs?",
+      "proposed_answer": "Aka skal mjög hægt (að hámarki 15 km/klst.) og víkja fyrir gangandi",
+      "answer": true,
+      "explanation": "Um vistgötu ber að aka hægt og víkja fyrir gangandi.",
+      "image_ref": "540",
+      "source": "Umferðarlög nr. 77/2019, 9. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q191",
+      "category": "General driving habits",
+      "question": "Hvað á að gera þegar komið er að vegamótum með stop-merki?",
+      "proposed_answer": "Hægja á aðeins",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Nema staðar algjörlega og veita forgang“. Stöðvunarskyldumerki krefst algjörrar stöðvunar.",
+      "image_ref": null,
+      "source": "Reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra, 11. gr. (sótt á island.is/reglugerdir/nr/0250-2024)"
+    },
+    {
+      "id": "Q192",
+      "category": "General driving habits",
+      "question": "Af hverju á að gefa stefnumerki í hringtorgi við útkeyrslu?",
+      "proposed_answer": "Það er bannað",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Svo aðrir vegfarendur viti hvert er farið“. Stefnumerki gefur til kynna hvert er farið og eykur öryggi.",
+      "image_ref": null,
+      "source": "Umferðarlög nr. 77/2019, 33. gr. (sótt á althingi.is/lagas/nuna/2019077.html)"
+    },
+    {
+      "id": "Q193",
+      "category": "First aid",
+      "question": "Hvað á að gera fyrst á slysstað?",
+      "proposed_answer": "Tryggja eigið öryggi og annarra, t.d. með viðvörunarljósum og hættumerkjum",
+      "answer": true,
+      "explanation": "Fyrsta skref er að tryggja öryggi svo ekki verði fleiri slys.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    },
+    {
+      "id": "Q194",
+      "category": "First aid",
+      "question": "Hvaða neyðarnúmer á að hringja á Íslandi?",
+      "proposed_answer": "113",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „112“. Neyðarnúmerið á Íslandi er 112.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    },
+    {
+      "id": "Q195",
+      "category": "First aid",
+      "question": "Hvenær á að hringja á 112?",
+      "proposed_answer": "Þegar fólk er slasað eða hætta stafar af aðstæðum",
+      "answer": true,
+      "explanation": "112 á aðeins að hringja í raunverulegum neyðartilvikum.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    },
+    {
+      "id": "Q196",
+      "category": "First aid",
+      "question": "Hvað á að gera ef einhver er meðvitundarlaus en andar?",
+      "proposed_answer": "Setja viðkomandi í hliðarstöðu og fylgjast með öndun þar til hjálp kemur",
+      "answer": true,
+      "explanation": "Meðvitundarlaus en andandi skal settur í hliðarstöðu.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    },
+    {
+      "id": "Q197",
+      "category": "First aid",
+      "question": "Hvað á að gera ef einhver andar ekki?",
+      "proposed_answer": "Bíða rólegur",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Hefja hjartapressur og kalla á hjálp“. Við öndunarstopp skal strax hefja hjartapressur og kalla á hjálp.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    },
+    {
+      "id": "Q198",
+      "category": "First aid",
+      "question": "Hvernig á að varða slysstað?",
+      "proposed_answer": "Með því að standa á miðri akrein",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Með viðvörunarljósum og hættuþríhyrningi, helst áður en komið er að slysstaðnum“. Vörðun kemur í veg fyrir fleiri slys.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    },
+    {
+      "id": "Q199",
+      "category": "First aid",
+      "question": "Hvað á að gera ef maður verður vitni að slysi og aðrir eru þegar að hjálpa?",
+      "proposed_answer": "Aka áfram",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Bjóða fram hjálp og fara eftir fyrirmælum“. Samvinna á slysstað skiptir máli; hlýða skal fyrirmælum.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    },
+    {
+      "id": "Q200",
+      "category": "First aid",
+      "question": "Hvers vegna er mikilvægt að kunna grundvallaratriði skyndihjálpar?",
+      "proposed_answer": "Það skiptir ekki máli",
+      "answer": false,
+      "explanation": "Rétt hefði verið: „Til að geta bjargað mannslífum þar til fagleg hjálp kemur“. Fyrstu mínútur á slysstað geta ráðið úrliti.",
+      "image_ref": null,
+      "source": "Ísland.is – Handbók ökuprófa (island.is/handbaekur/handbok-oekuprofa)"
+    }
+  ]
+}

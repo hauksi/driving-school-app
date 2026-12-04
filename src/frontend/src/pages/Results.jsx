@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { useAppSelector, useAppDispatch } from '../hooks/useRedux'
 import { fetchOverallProgress } from '../store/slices/progressSlice'
 import { formatDateTime } from '../utils/helpers'
+import ProposedAnswer from '../components/ProposedAnswer'
 
 const Results = () => {
   const navigate = useNavigate()
@@ -272,6 +273,7 @@ const Results = () => {
                       </div>
 
                       <p className="text-secondary-900 mb-3">{question.question}</p>
+                      <ProposedAnswer answer={question.proposed_answer} className="mb-3" />
 
                       <div className="grid grid-cols-2 gap-3 mb-3">
                         <div className={`p-3 rounded-lg text-center ${result.userAnswer === true ? 'bg-primary-50 border border-primary-200' : 'bg-white border border-secondary-200'}`}>

@@ -142,7 +142,7 @@ const Practice = () => {
                     <div className="flex items-center justify-between">
                       <span className="font-medium text-secondary-900">{count} spurningar</span>
                       <span className="text-sm text-secondary-500">
-                        ~{Math.ceil(count * 1.5)} min
+                        ~{Math.ceil(count * 1.5)} mín.
                       </span>
                     </div>
                   </button>
