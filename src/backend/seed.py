@@ -31,6 +31,8 @@ from models import Category, Question, RoadSign, DifficultyLevel
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = REPO_ROOT / "data"
 QUESTIONS_JSON = DATA_DIR / "icelandic_driving_theory_test.json"
+# Icelandic true/false questions built by build_questions_is.py.
+QUESTIONS_IS_JSON = DATA_DIR / "questions_is.json"
 ROAD_SIGNS_CSV = DATA_DIR / "icelandic_road_signs.csv"
 
 # Icelandic text for categories, questions and road signs (the source data
@@ -87,6 +89,7 @@ def load_categories_from_json(session: Session) -> dict:
             name=cat_data["category"],
             name_icelandic=is_cat.get("name", cat_data["icelandic"]),
             question_count=cat_data["question_count"],
+            exam_count=cat_data["question_count"],
             topics=json.dumps(is_cat.get("topics", cat_data["topics"]), ensure_ascii=False),
             focus=is_cat.get("focus", cat_data["focus"]),
         )
@@ -159,6 +162,28 @@ def load_questions_from_json(session: Session, category_map: dict) -> int:
     return questions_loaded
 
 
+def load_icelandic_questions(session: Session, category_map: dict) -> int:
+    """Load the Icelandic true/false questions from ``questions_is.json``."""
+    if not QUESTIONS_IS_JSON.exists():
+        return 0
+    with open(QUESTIONS_IS_JSON, "r", encoding="utf-8") as f:
+        questions = json.load(f)["spurningar"]
+
+    for q in questions:
+        session.add(Question(
+            category_id=category_map[q["category"]],
+            question=q["question"],
+            proposed_answer=q.get("proposed_answer"),
+            image_ref=q.get("image_ref"),
+            answer=bool(q["answer"]),
+            explanation=q["explanation"],
+            difficulty=DifficultyLevel.MEDIUM,
+        ))
+    session.commit()
+    print(f"Loaded {len(questions)} questions from {QUESTIONS_IS_JSON.name}")
+    return len(questions)
+
+
 def load_road_signs_from_csv(session: Session) -> int:
     """Load road signs from the CSV file."""
     signs_loaded = 0
@@ -226,6 +251,7 @@ def main():
     with SyncSessionLocal(sync_engine) as session:
         category_map = load_categories_from_json(session)
         load_questions_from_json(session, category_map)
+        load_icelandic_questions(session, category_map)
         load_road_signs_from_csv(session)
         update_category_question_counts(session)
 

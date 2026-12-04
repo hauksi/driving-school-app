@@ -4,7 +4,7 @@
 Source: the official text of Regulation 250/2024 on island.is, where every
 image is labelled "Merki <number>". The pictures are saved as
 src/frontend/public/signs/<code>.jpg for each code in the sign catalogue and
-each image_ref used by a question.
+each image_ref used by a question (both question files).
 
     python3 src/scripts/fetch_sign_images.py
 """
@@ -47,7 +47,7 @@ def find(code, images):
     code = PREFERRED.get(code, code)
     for label in (code, f"{code}.1", f"{code}.11", f"{code}.a", f"{code}1",
                   f"{code} lóðrétt", f"{code} fyrra", f"{code} fyrri",
-                  f"{code}.1 fyrra", f"{code}.2", f"{code}.31"):
+                  f"{code}.1 fyrra", f"{code} fyrsta", f"{code}.2", f"{code}.31"):
         if label in images:
             return images[label]
     return None
@@ -58,6 +58,8 @@ def wanted_codes():
         codes = {row["code"] for row in csv.DictReader(f)}
     with open(ROOT / "data" / "icelandic_driving_theory_test.json", encoding="utf-8") as f:
         codes |= {q["image_ref"] for q in json.load(f)["sample_questions"] if q.get("image_ref")}
+    with open(ROOT / "data" / "questions_is.json", encoding="utf-8") as f:
+        codes |= {q["image_ref"] for q in json.load(f)["spurningar"] if q.get("image_ref")}
     return sorted(codes)
 
 

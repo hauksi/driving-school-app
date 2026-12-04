@@ -34,6 +34,7 @@ const Exam = () => {
       await dispatch(fetchRandomQuestions({
         category: selectedCategory,
         count: 50,
+        exam: true,
       })).unwrap()
 
       navigate('/quiz/exam')

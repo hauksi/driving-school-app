@@ -14,6 +14,7 @@ import {
 } from '../store/slices/testSessionSlice'
 import { formatTime } from '../utils/helpers'
 import QuestionImage from '../components/QuestionImage'
+import ProposedAnswer from '../components/ProposedAnswer'
 
 const Quiz = () => {
   const navigate = useNavigate()
@@ -270,6 +271,8 @@ const Quiz = () => {
 
               {/* Question Image */}
               <QuestionImage imageRef={currentQuestion.image_ref} />
+
+              <ProposedAnswer answer={currentQuestion.proposed_answer} className="mb-6" />
 
               {/* Answer Options */}
               <div className="space-y-3 mb-6">

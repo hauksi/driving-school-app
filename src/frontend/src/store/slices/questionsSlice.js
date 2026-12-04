@@ -33,32 +33,21 @@ export const fetchQuestions = createAsyncThunk(
 
 export const fetchRandomQuestions = createAsyncThunk(
   'questions/fetchRandomQuestions',
-  async ({ category, count = 10, difficulty }, { rejectWithValue, getState }) => {
+  async ({ category, count = 10, exam = false }, { rejectWithValue, getState }) => {
     try {
-      const params = new URLSearchParams()
+      const params = new URLSearchParams({ count })
       if (category) params.append('category', category)
-      if (difficulty) params.append('difficulty', difficulty)
-      params.append('page_size', count)
-      // Get a random page for variety
-      const totalResponse = await api.get(`/questions?${params.toString()}`)
-      const total = totalResponse.data.total
-      if (total === 0) return { questions: [], total: 0 }
-      const randomPage = Math.floor(Math.random() * Math.ceil(total / count)) + 1
-      params.append('page', randomPage)
-      const response = await api.get(`/questions?${params.toString()}`)
-      // The API returns a page in database order; shuffle it so each quiz
-      // differs, and attach the (Icelandic) category name, which the API
-      // does not include, for the quiz badge and the per-category results.
+      if (exam) params.append('exam', 'true')
+      // The API returns the questions already shuffled.
+      const response = await api.get(`/questions/random?${params.toString()}`)
+      // Attach the (Icelandic) category name, which the API does not
+      // include, for the quiz badge and the per-category results.
       const names = Object.fromEntries(
         (getState().questions.categories || []).map((c) => [c.id, c.name_icelandic])
       )
-      const questions = [...response.data.questions]
-      for (let i = questions.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1))
-        ;[questions[i], questions[j]] = [questions[j], questions[i]]
-      }
+      const questions = response.data
       return {
-        ...response.data,
+        total: questions.length,
         questions: questions.map((q) => ({ ...q, category: q.category || names[q.category_id] })),
       }
     } catch (error) {

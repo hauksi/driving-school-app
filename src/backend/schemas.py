@@ -21,6 +21,7 @@ class CategoryBase(BaseModel):
 class CategoryResponse(CategoryBase):
     id: int
     question_count: int
+    exam_count: int = 0
     created_at: datetime
     updated_at: datetime
     
@@ -41,6 +42,7 @@ class QuestionBase(BaseModel):
     category_id: int
     question: str
     image_ref: Optional[str] = None
+    proposed_answer: Optional[str] = None
     answer: bool
     explanation: str
     difficulty: DifficultyLevel = DifficultyLevel.MEDIUM

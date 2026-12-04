@@ -85,7 +85,24 @@ Myndir af umferðarmerkjum eru í `src/frontend/public/signs/`. Þær eru sótta
 cd src/backend
 python3 build_road_signs.py   # endurbyggir merkjasafnið (CSV + JSON-blokk)
 python3 build_bank.py         # endurbyggir spurningabankann og CSV-útflutning
+python3 build_questions_is.py # býr til data/questions_is.json (íslenskar rétt/rangt-spurningar)
 ```
+
+Spurningarnar í appinu koma úr tveimur skrám:
+
+- `data/icelandic_driving_theory_test.json`: upprunalegu 50 spurningarnar
+  (íslenskur texti í `data/translations_is.json`).
+- `data/questions_is.json`: 205 íslenskar spurningar sem `build_questions_is.py`
+  býr til úr opinberum dæmum á island.is og 200 spurninga krossaspurningabankanum
+  í `src/driving-db/questions.json`. Hver krossaspurning verður að spurningu með
+  tillögu að svari sem nemandinn metur rétta eða ranga. Lagfæringar og
+  útilokaðar spurningar eru skráðar í skriftunni.
+
+Prófæfing dregur 50 spurningar með sömu skiptingu á flokka og raunverulega
+prófið (12 úr Umferðarmerkjum 1, 6 úr Umferðarmerkjum 2 o.s.frv.).
+
+Eftir að spurningum með nýjum merkjum er bætt við skal keyra
+`python3 src/scripts/fetch_sign_images.py` til að sækja myndirnar.
 
 ## Athugasemd um `src/scripts/`
 
