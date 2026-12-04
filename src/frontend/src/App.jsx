@@ -1,16 +1,14 @@
 import React, { useEffect } from 'react'
 import { Routes, Route, Navigate } from 'react-router-dom'
 import { useAppSelector, useAppDispatch } from './hooks/useRedux'
-import { fetchCurrentUser, setInitialized } from './store/slices/authSlice'
 import { fetchCategories } from './store/slices/questionsSlice'
 import { fetchRoadSignSeries } from './store/slices/roadSignsSlice'
 import { onOnlineStatusChange, isPWAInstalled } from './utils/pwa'
-import { setOffline, setInstallPrompt, openModal } from './store/slices/uiSlice'
+import { setOffline, setInstallPrompt } from './store/slices/uiSlice'
 
 import Header from './components/Header'
 import Navigation from './components/Navigation'
 import Footer from './components/Footer'
-import AuthModal from './components/AuthModal'
 
 import Home from './pages/Home'
 import Practice from './pages/Practice'
@@ -20,55 +18,12 @@ import Results from './pages/Results'
 import Progress from './pages/Progress'
 import RoadSigns from './pages/RoadSigns'
 
-// Protected route wrapper. Waits for the initial auth hydration to finish
-// (`initialized`) before deciding whether to redirect, so that a valid session
-// is not bounced to Home while `fetchCurrentUser()` is still in flight.
-const ProtectedRoute = ({ children }) => {
-  const dispatch = useAppDispatch()
-  const { isAuthenticated, initialized } = useAppSelector((state) => state.auth)
-
-  useEffect(() => {
-    if (initialized && !isAuthenticated) {
-      dispatch(openModal('login'))
-    }
-  }, [initialized, isAuthenticated, dispatch])
-
-  if (!initialized) {
-    return (
-      <div className="min-h-screen flex items-center justify-center bg-secondary-50">
-        <div className="text-center">
-          <svg className="animate-spin h-12 w-12 text-primary-600 mx-auto mb-4" viewBox="0 0 24 24">
-            <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" fill="none" />
-            <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
-          </svg>
-          <p className="text-secondary-600">Hleð…</p>
-        </div>
-      </div>
-    )
-  }
-
-  if (!isAuthenticated) {
-    return <Navigate to="/" replace />
-  }
-
-  return children
-}
-
 function App() {
   const dispatch = useAppDispatch()
-  const { token } = useAppSelector((state) => state.auth)
-  const { modals, showInstallPrompt } = useAppSelector((state) => state.ui)
+  const { showInstallPrompt } = useAppSelector((state) => state.ui)
 
   // Initialize app
   useEffect(() => {
-    // Check if user is already logged in
-    if (token) {
-      dispatch(fetchCurrentUser())
-    } else {
-      // No token to validate — auth hydration is already complete.
-      dispatch(setInitialized())
-    }
-    
     // Load initial data
     dispatch(fetchCategories())
     dispatch(fetchRoadSignSeries())
@@ -96,7 +51,7 @@ function App() {
       window.removeEventListener('beforeinstallprompt', handleBeforeInstallPrompt)
       window.removeEventListener('appinstalled', handleAppInstalled)
     }
-  }, [dispatch, token])
+  }, [dispatch])
 
   return (
     <div className="App min-h-screen flex flex-col">
@@ -108,52 +63,15 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/practice" element={<Practice />} />
           <Route path="/exam" element={<Exam />} />
-          <Route 
-            path="/quiz/*" 
-            element={
-              <ProtectedRoute>
-                <Quiz />
-              </ProtectedRoute>
-            } 
-          />
-          <Route 
-            path="/results" 
-            element={
-              <ProtectedRoute>
-                <Results />
-              </ProtectedRoute>
-            } 
-          />
-          <Route 
-            path="/progress" 
-            element={
-              <ProtectedRoute>
-                <Progress />
-              </ProtectedRoute>
-            } 
-          />
+          <Route path="/quiz/*" element={<Quiz />} />
+          <Route path="/results" element={<Results />} />
+          <Route path="/progress" element={<Progress />} />
           <Route path="/road-signs" element={<RoadSigns />} />
-          <Route path="/login" element={<Navigate to="/" replace />} />
-          <Route path="/register" element={<Navigate to="/" replace />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
 
       <Footer />
-
-      {/* Modals */}
-      {modals.login && (
-        <AuthModal 
-          mode="login" 
-          onSwitchMode={() => dispatch({ type: 'ui/openModal', payload: 'register' })}
-        />
-      )}
-      {modals.register && (
-        <AuthModal 
-          mode="register" 
-          onSwitchMode={() => dispatch({ type: 'ui/openModal', payload: 'login' })}
-        />
-      )}
 
       {/* PWA Install Prompt */}
       {showInstallPrompt && !isPWAInstalled() && (

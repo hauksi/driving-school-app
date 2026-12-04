@@ -3,14 +3,12 @@ import { useNavigate, useSearchParams } from 'react-router-dom'
 import { useAppSelector, useAppDispatch } from '../hooks/useRedux'
 import { fetchCategories, fetchRandomQuestions } from '../store/slices/questionsSlice'
 import { fetchOverallProgress } from '../store/slices/progressSlice'
-import { openModal } from '../store/slices/uiSlice'
 
 const Practice = () => {
   const dispatch = useAppDispatch()
   const navigate = useNavigate()
   const { categories, isLoading: questionsLoading } = useAppSelector((state) => state.questions)
   const { overall } = useAppSelector((state) => state.progress)
-  const { isAuthenticated } = useAppSelector((state) => state.auth)
   const [searchParams] = useSearchParams()
   // The progress page links here as /practice?category=<id>; preselect it.
   const [selectedCategory, setSelectedCategory] = useState(() => {
@@ -22,18 +20,11 @@ const Practice = () => {
 
   useEffect(() => {
     dispatch(fetchCategories())
-    // Progress is per-user; only ask for it when signed in (it 401s otherwise).
-    if (isAuthenticated) dispatch(fetchOverallProgress())
-  }, [dispatch, isAuthenticated])
+    dispatch(fetchOverallProgress())
+  }, [dispatch])
 
   const handleStartPractice = async () => {
     if (isStarting) return
-    // Quizzes save answers to the user's account, so ask them to sign in first
-    // instead of navigating to a protected route that bounces them home.
-    if (!isAuthenticated) {
-      dispatch(openModal('login'))
-      return
-    }
     setIsStarting(true)
     try {
       await dispatch(fetchRandomQuestions({

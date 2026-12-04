@@ -1,13 +1,10 @@
 import React from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { useAppSelector, useAppDispatch } from '../hooks/useRedux'
-import { closeSidebar, openModal } from '../store/slices/uiSlice'
-import { logout as logoutUser } from '../store/slices/authSlice'
 
 const Header = () => {
   const location = useLocation()
   const dispatch = useAppDispatch()
-  const { user, isAuthenticated } = useAppSelector((state) => state.auth)
   const { isSidebarOpen } = useAppSelector((state) => state.ui)
 
   const navLinks = [
@@ -17,11 +14,6 @@ const Header = () => {
     { path: '/progress', label: 'Framvinda', icon: 'bar-chart-2' },
     { path: '/road-signs', label: 'Umferðarmerki', icon: 'signpost' },
   ]
-
-  const handleLogout = () => {
-    dispatch(logoutUser())
-    dispatch(closeSidebar())
-  }
 
   return (
     <header className="bg-white border-b border-secondary-200 sticky top-0 z-40">
@@ -70,40 +62,6 @@ const Header = () => {
             ))}
           </nav>
 
-          {/* Right side - user actions */}
-          <div className="flex items-center gap-3">
-            {isAuthenticated ? (
-              <div className="flex items-center gap-3">
-                <div className="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-lg bg-secondary-50">
-                  <div className="w-8 h-8 rounded-full bg-primary-100 flex items-center justify-center text-primary-700 font-medium">
-                    {user?.email?.charAt(0).toUpperCase()}
-                  </div>
-                  <span className="text-sm text-secondary-700">{user?.email}</span>
-                </div>
-                <button
-                  onClick={handleLogout}
-                  className="btn-ghost text-sm"
-                >
-                  Skrá út
-                </button>
-              </div>
-            ) : (
-              <div className="flex items-center gap-2">
-                <button
-                  onClick={() => dispatch(openModal('login'))}
-                  className="btn-ghost text-sm hidden sm:block"
-                >
-                  Skrá inn
-                </button>
-                <button
-                  onClick={() => dispatch(openModal('register'))}
-                  className="btn-primary text-sm"
-                >
-                  Nýskráning
-                </button>
-              </div>
-            )}
-          </div>
         </div>
       </div>
     </header>

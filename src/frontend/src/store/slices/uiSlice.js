@@ -9,8 +9,6 @@ const initialState = {
   showInstallPrompt: false,
   notifications: [],
   modals: {
-    login: false,
-    register: false,
     sessionComplete: false,
     questionReview: false,
   },
@@ -55,12 +53,6 @@ const uiSlice = createSlice({
       state.notifications = state.notifications.filter((n) => n.id !== action.payload)
     },
     openModal: (state, action) => {
-      // Only one auth modal at a time: switching login <-> register used to
-      // stack both dialogs on top of each other.
-      if (action.payload === 'login' || action.payload === 'register') {
-        state.modals.login = false
-        state.modals.register = false
-      }
       state.modals[action.payload] = true
     },
     closeModal: (state, action) => {

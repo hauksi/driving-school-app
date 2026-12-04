@@ -194,6 +194,13 @@ Q += [
      "Scene safety comes first to prevent further casualties.", "First aid: scene safety"),
 ]
 
+# Road-sign pictures (src/frontend/public/signs/<code>.jpg), by question index.
+IMAGE_REFS = {
+    0: "100.1", 1: "204", 2: "156", 3: "206", 4: "202", 5: "306.0", 6: "370",
+    7: "372", 8: "334", 9: "402.3", 10: "330.1", 11: "116.1", 12: "516.1",
+    13: "760.1", 14: "544", 15: "540", 16: "526", 17: "552.1",
+}
+
 # --- sanity checks -----------------------------------------------------------
 assert len(Q) == 50, len(Q)
 
@@ -204,11 +211,11 @@ cats_seq = ([C1] * 12 + [C2] * 6 + [C3] * 4 + [C4] * 4 + [C5] * 2 + [C6] * 2 +
 assert len(cats_seq) == len(Q)
 counts = Counter(cats_seq)
 assert counts == Counter(DECLARED), (counts, DECLARED)
-for (question, answer, explanation, source), cat in zip(Q, cats_seq):
+for idx, ((question, answer, explanation, source), cat) in enumerate(zip(Q, cats_seq)):
     questions.append({
         "category": cat,
         "question": question,
-        "image_ref": None,
+        "image_ref": IMAGE_REFS.get(idx),
         "answer": answer,
         "explanation": explanation,
         "source": source,

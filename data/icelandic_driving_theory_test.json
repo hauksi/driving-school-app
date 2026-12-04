@@ -2268,7 +2268,7 @@
     {
       "category": "Traffic signs 1",
       "question": "A red-bordered triangle showing a single bend to the right (warning sign 100.1) warns of a dangerous bend to the right ahead.",
-      "image_ref": null,
+      "image_ref": "100.1",
       "answer": true,
       "explanation": "Sign 100.1 is a warning sign (100-series) meaning 'dangerous bend right'.",
       "source": "Regulation 250/2024 warning sign 100.1 ('Hættuleg beygja')"
@@ -2276,7 +2276,7 @@
     {
       "category": "Traffic signs 1",
       "question": "The STOP sign (priority sign 204) only requires you to slow down; you do not have to come to a complete stop.",
-      "image_ref": null,
+      "image_ref": "204",
       "answer": false,
       "explanation": "The STOP sign requires a complete stop and giving way.",
       "source": "Regulation 250/2024 priority sign 204 ('Stöðvunarskylda' — must come to a complete stop and give way)"
@@ -2284,7 +2284,7 @@
     {
       "category": "Traffic signs 1",
       "question": "A red-bordered triangle with the symbol '!' (sign 156, 'other danger') warns of a danger for which no specific sign exists.",
-      "image_ref": null,
+      "image_ref": "156",
       "answer": true,
       "explanation": "Sign 156 flags a danger without a specific symbol.",
       "source": "Regulation 250/2024 warning sign 156 ('Önnur hætta')"
@@ -2292,7 +2292,7 @@
     {
       "category": "Traffic signs 1",
       "question": "Priority sign 206 ('Aðalbraut') tells the driver they are on a priority road and have priority over crossing traffic.",
-      "image_ref": null,
+      "image_ref": "206",
       "answer": true,
       "explanation": "206 marks a priority road.",
       "source": "Regulation 250/2024 priority sign 206 ('Aðalbraut')"
@@ -2300,7 +2300,7 @@
     {
       "category": "Traffic signs 1",
       "question": "The Give-Way sign 202 ('Biðskylda') means you have priority over traffic on the intersecting road.",
-      "image_ref": null,
+      "image_ref": "202",
       "answer": false,
       "explanation": "Give-Way means you must yield to traffic on the intersecting road.",
       "source": "Regulation 250/2024 priority sign 202 ('Biðskylda')"
@@ -2308,7 +2308,7 @@
     {
       "category": "Traffic signs 1",
       "question": "Prohibitory sign 306.0 ('all traffic prohibited') means no vehicle of any kind is permitted to enter.",
-      "image_ref": null,
+      "image_ref": "306.0",
       "answer": true,
       "explanation": "306.0 closes the road to all vehicles.",
       "source": "Regulation 250/2024 prohibitory sign 306.0 ('Allur akstur bannaður')"
@@ -2316,7 +2316,7 @@
     {
       "category": "Traffic signs 1",
       "question": "Prohibitory sign 370 ('no stopping') prohibits a vehicle from stopping, even briefly.",
-      "image_ref": null,
+      "image_ref": "370",
       "answer": true,
       "explanation": "370 bans stopping altogether.",
       "source": "Regulation 250/2024 prohibitory sign 370 ('Bannað að stöðva ökutæki')"
@@ -2324,7 +2324,7 @@
     {
       "category": "Traffic signs 1",
       "question": "Prohibitory sign 372 ('no parking') also prohibits stopping briefly to set down or pick up a passenger.",
-      "image_ref": null,
+      "image_ref": "372",
       "answer": false,
       "explanation": "A no-parking sign still permits brief stops; it is the no-stopping sign (370) that bans even brief stops.",
       "source": "Regulation 250/2024 prohibitory signs 370 vs 372"
@@ -2332,7 +2332,7 @@
     {
       "category": "Traffic signs 1",
       "question": "Prohibitory sign 334 ('no overtaking') prohibits overtaking for all vehicles.",
-      "image_ref": null,
+      "image_ref": "334",
       "answer": true,
       "explanation": "334 bans overtaking of motor vehicles.",
       "source": "Regulation 250/2024 prohibitory sign 334 ('Framúrakstur bannaður')"
@@ -2340,7 +2340,7 @@
     {
       "category": "Traffic signs 1",
       "question": "Mandatory sign 402 ('Akstursstefnumerki') requires the driver to continue straight ahead.",
-      "image_ref": null,
+      "image_ref": "402.3",
       "answer": true,
       "explanation": "402 is the mandatory direction-of-travel sign.",
       "source": "Regulation 250/2024 mandatory sign 402 ('Akstursstefnumerki')"
@@ -2348,7 +2348,7 @@
     {
       "category": "Traffic signs 1",
       "question": "Prohibitory sign 330 ('Beygja bönnuð') prohibits turning right at the junction.",
-      "image_ref": null,
+      "image_ref": "330.1",
       "answer": true,
       "explanation": "330 is the 'no turn' sign; the direction prohibited is shown by the symbol.",
       "source": "Regulation 250/2024 prohibitory sign 330 ('Beygja bönnuð')"
@@ -2356,7 +2356,7 @@
     {
       "category": "Traffic signs 1",
       "question": "Warning sign 116.1 ('slippery road') belongs to the prohibitory series, so a driver is forbidden to enter the road.",
-      "image_ref": null,
+      "image_ref": "116.1",
       "answer": false,
       "explanation": "116.1 is a warning sign, not a prohibition; it warns the road may be slippery.",
       "source": "Regulation 250/2024 warning sign 116.1 ('Sleipur vegur')"
@@ -2364,7 +2364,7 @@
     {
       "category": "Traffic signs 2",
       "question": "Special-regulation sign 516 ('Gangbraut') marks a pedestrian crossing (zebra crossing).",
-      "image_ref": null,
+      "image_ref": "516.1",
       "answer": true,
       "explanation": "516 identifies a marked pedestrian crossing.",
       "source": "Regulation 250/2024 special-regulation sign 516 ('Gangbraut')"
@@ -2372,7 +2372,7 @@
     {
       "category": "Traffic signs 2",
       "question": "Service sign 760 (emergency services) points drivers to first aid, a hospital, a pharmacy and the police.",
-      "image_ref": null,
+      "image_ref": "760.1",
       "answer": true,
       "explanation": "760 groups emergency-service facilities: first aid, health centre, pharmacy, police, emergency telephone, fire extinguisher and emergency shelter.",
       "source": "Regulation 250/2024 service sign 760 ('Þjónustumerki neyðarþjónustu')"
@@ -2380,7 +2380,7 @@
     {
       "category": "Traffic signs 2",
       "question": "Special-regulation sign 544 ('Þéttbýli', built-up area) indicates that the general urban speed limit of 50 km/h applies.",
-      "image_ref": null,
+      "image_ref": "544",
       "answer": true,
       "explanation": "Entering a built-up area sets the default 50 km/h limit.",
       "source": "Regulation 250/2024 special-regulation sign 544 ('Þéttbýli'); speed_limits.urban_kmh=50"
@@ -2388,7 +2388,7 @@
     {
       "category": "Traffic signs 2",
       "question": "Special-regulation sign 540 ('Vistgata', living street) indicates a street where traffic may drive at up to 50 km/h.",
-      "image_ref": null,
+      "image_ref": "540",
       "answer": false,
       "explanation": "A living street / home zone has a 15 km/h limit with pedestrian priority.",
       "source": "Regulation 250/2024 special-regulation sign 540 ('Vistgata'); speed_limits.living_street_kmh=15"
@@ -2396,7 +2396,7 @@
     {
       "category": "Traffic signs 2",
       "question": "Special-regulation sign 526 ('Einstefna') indicates a one-way street.",
-      "image_ref": null,
+      "image_ref": "526",
       "answer": true,
       "explanation": "526 marks a one-way street.",
       "source": "Regulation 250/2024 special-regulation sign 526 ('Einstefna')"
@@ -2404,7 +2404,7 @@
     {
       "category": "Traffic signs 2",
       "question": "A blue rectangular sign with a white 'P' means that parking is prohibited.",
-      "image_ref": null,
+      "image_ref": "552.1",
       "answer": false,
       "explanation": "A blue 'P' sign indicates parking is permitted; prohibition would be a red-bordered sign.",
       "source": "Regulation 250/2024 special-regulation sign 552.1 ('Bifreiðastæði')"
